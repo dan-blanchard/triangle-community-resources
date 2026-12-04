@@ -674,5 +674,41 @@
   "source_url": "https://orangecountync.gov/3009/Library",
   "notes": "Opened 2025. Free public parking on levels 1–3 of the deck.",
   "checked": "2026-11-10"
+ },
+ {
+  "name": "Borrowing Kitchen Project – Free Kitchen Equipment Lending (Rogers Road Community Center)",
+  "city": "Chapel Hill",
+  "categories": [
+   "Borrow Things"
+  ],
+  "org_type": "public",
+  "description": "Free loans of cookware kits, an electric hot plate and wok, food scale, immersion blender, Instant Pot, mixing bowls and blender, each with a recipe card. Run by NC Cooperative Extension, Orange County, at two community centers.",
+  "address": "Rogers Road (RENA) Community Center, 101 Edgar St, Chapel Hill, NC 27516",
+  "url": "https://orange.ces.ncsu.edu/2025/09/borrowingkitchen/",
+  "phone": "919-918-2822",
+  "hours": "",
+  "access": "Open to local residents. Check out in person at the community center front desk; sign a waiver. Up to two items at a time for one week, first come, first served. Return to the same site in the original box.",
+  "cost": "free",
+  "source_url": "https://orange.ces.ncsu.edu/2025/09/borrowingkitchen/",
+  "checked": "2026-12-01",
+  "notes": "Pilot program. Call before visiting, since front desk hours may differ from the Extension office."
+ },
+ {
+  "name": "Borrowing Kitchen Project – Free Kitchen Equipment Lending (Cedar Grove Community Center)",
+  "city": "Hillsborough",
+  "categories": [
+   "Borrow Things"
+  ],
+  "org_type": "public",
+  "description": "Free loans of cookware kits, an electric hot plate and wok, food scale, immersion blender, Instant Pot, mixing bowls and blender, each with a recipe card. Run by NC Cooperative Extension, Orange County, at two community centers.",
+  "address": "Cedar Grove Community Center, 5800 NC Hwy 86 N, Hillsborough, NC 27278",
+  "url": "https://orange.ces.ncsu.edu/2025/09/borrowingkitchen/",
+  "phone": "919-245-2640",
+  "hours": "",
+  "access": "Open to local residents. Check out in person at the community center front desk; sign a waiver. Up to two items at a time for one week, first come, first served. Return to the same site in the original box.",
+  "cost": "free",
+  "source_url": "https://orange.ces.ncsu.edu/2025/09/borrowingkitchen/",
+  "checked": "2026-12-01",
+  "notes": "Pilot program. Call before visiting, since front desk hours may differ from the Extension office."
  }
 ]
