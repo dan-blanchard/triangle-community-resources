@@ -674,5 +674,24 @@
   "source_url": "https://orangecountync.gov/3009/Library",
   "notes": "Opened 2025. Free public parking on levels 1–3 of the deck.",
   "checked": "2026-11-10"
+ },
+ {
+  "name": "Orange County Extension – Kitchen Equipment Borrowing (Cedar Grove Community Center)",
+  "city": "Hillsborough",
+  "categories": [
+   "Borrow Things",
+   "Food"
+  ],
+  "org_type": "public",
+  "description": "Free pilot lending library of kitchen tools (Instant Pot, blender and more), each loaned with a recipe card.",
+  "address": "5800 NC Hwy 86 N, Hillsborough, NC 27278",
+  "url": "https://orange.ces.ncsu.edu/2025/09/borrowingkitchen/",
+  "phone": "(919) 245-2640",
+  "hours": "",
+  "access": "Borrow up to 2 items for one week, first-come first-served; sign a waiver at the front desk",
+  "cost": "free",
+  "source_url": "https://orange.ces.ncsu.edu/2025/09/borrowingkitchen/",
+  "checked": "2026-12-15",
+  "notes": "Pilot program from NC Cooperative Extension, Orange County; also offered at Rogers Road Community Center. Return items to the same location in their original box. Call to confirm availability."
  }
 ]

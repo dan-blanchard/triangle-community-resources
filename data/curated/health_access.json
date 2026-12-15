@@ -33,7 +33,7 @@
   "access": "Accepts Medicaid and uninsured patients. New child patients come to the first visit with a parent or legal guardian. Interpretation available, including for people with hearing loss.",
   "cost": "sliding_scale",
   "source_url": "https://dconc.gov/Public-Health/Clinical-Services/Dental-Services/Dental-Clinic",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "Uninsured fees are on a sliding scale by income and family size. Other adults are referred to Lincoln Community Health Center. The county's Tooth Ferry mobile unit visits schools."
  },
  {
@@ -51,7 +51,7 @@
   "access": "Same-day and scheduled STI appointments; walk-ins accepted for testing (9 am–noon) but appointments encouraged. Family planning, vaccines and TB care need an appointment.",
   "cost": "some_free",
   "source_url": "https://www.wake.gov/departments-government/public-health/health-clinics/sexually-transmitted-infections-clinic",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "STI services are free except HPV treatment; insurance is billed if you have it. Free at-home STI test kits (chlamydia, gonorrhea, HIV, syphilis, trichomoniasis) can be picked up at the Public Health Center pharmacy Mon–Fri 8:30 am–5 pm; no appointment or personal information needed. Family planning (IUDs, implant, shot, pill, patch, ring, condoms) and vaccines offer self-pay discounts by income; vaccines are priced per shot (flu $30) and free for eligible kids through VFC. TB medicines free; $25 chest interview. STI/HIV testing and treatment and home test kits are free; family planning and vaccines have fees with income-based discounts."
  },
  {
@@ -70,7 +70,7 @@
   "access": "Appointments required for all visits.",
   "cost": "sliding_scale",
   "source_url": "https://www.wake.gov/departments-government/public-health/health-clinics/dental-clinic",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "Fees based on family income; Medicaid and NC Health Choice accepted. Smiles for Wake: FREE cleanings for uninsured Wake County children ages 0–20, by appointment."
  },
  {
@@ -88,7 +88,7 @@
   "access": "Call to confirm clinic hours and book.",
   "cost": "some_free",
   "source_url": "https://www.wake.gov/departments-government/public-health/health-clinics/sexually-transmitted-infections-clinic",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "STI services free except HPV treatment. Free at-home STI test kits (chlamydia, gonorrhea, HIV, syphilis, trichomoniasis) can be picked up here Mon–Fri 8:30 am–5 pm; no appointment or personal information needed. Family planning and vaccines offer self-pay discounts by income. Medicaid applications also handled here. STI testing and at-home test kits are free; family planning and vaccines are charged based on income."
  },
  {
@@ -106,7 +106,7 @@
   "access": "Clinic by appointment only.",
   "cost": "some_free",
   "source_url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/eastern-regional-center",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "STI services free except HPV treatment. Free at-home STI test kits (chlamydia, gonorrhea, HIV, syphilis, trichomoniasis) can be picked up here Mon–Fri 8:30 am–5 pm; no appointment or personal information needed. Family planning and vaccines offer self-pay discounts by income. STI testing and treatment and home test kits are free; family planning and vaccines have fees with income-based discounts."
  },
  {
@@ -124,7 +124,7 @@
   "access": "Clinic by appointment only.",
   "cost": "some_free",
   "source_url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/northern-regional-center",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "STI services free except HPV treatment. Free at-home STI test kits (chlamydia, gonorrhea, HIV, syphilis, trichomoniasis) can be picked up here Mon–Fri 8:30 am–5 pm; no appointment or personal information needed. Family planning and vaccines offer self-pay discounts by income. STI testing and at-home test kits are free; family planning and vaccines are charged based on income."
  },
  {
@@ -143,7 +143,7 @@
   "access": "Call to make an appointment.",
   "cost": "some_free",
   "source_url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/southern-regional-center",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "STI services free except HPV treatment. Free at-home STI test kits (chlamydia, gonorrhea, HIV, syphilis, trichomoniasis) can be picked up here Mon–Fri 8:30 am–5 pm; no appointment or personal information needed. Family planning and vaccines offer self-pay discounts by income. STI testing and treatment and home test kits are free; other visits and vaccines have fees, with income-based discounts."
  },
  {
@@ -161,7 +161,7 @@
   "access": "Open to the public.",
   "cost": "free",
   "source_url": "https://www.wake.gov/departments-government/health-human-services/public-health-and-medical-services/hiv-hepatitis-c-and-sexually-transmitted-disease-std-information/wake-county-hiv-std-hep-c-community-program/testing-locations-and-condom-sites",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "Wake also offers free testing at Dorcas Ministries, 187 High House Rd, Cary, 1st Tuesday 10 am–noon. Questions: HIV.STDoutreach@wake.gov. The county lists the center's ZIP as both 27511 and 27513."
  },
  {
@@ -180,7 +180,7 @@
   "access": "Call for an appointment (press 2). Family planning is confidential.",
   "cost": "sliding_scale",
   "source_url": "https://orangecountync.gov/919/Clinic---Medical",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "STI tests, counseling and treatment are free (except HIV treatment); ask about PrEP and PEP. Family planning fees are based on income; Medicaid and Family Planning Medicaid accepted. Free or low-cost breast and cervical cancer screening for uninsured people under 250% of poverty. Primary care is only for family planning, prenatal and child health patients ($20 minimum, then sliding fee). Free vaccines for eligible children (VFC); no travel vaccines. Free interpreters."
  },
  {
@@ -199,7 +199,7 @@
   "access": "Call for an appointment (press 2). Family planning is confidential.",
   "cost": "sliding_scale",
   "source_url": "https://orangecountync.gov/919/Clinic---Medical",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "STI tests, counseling and treatment are free (except HIV treatment); ask about PrEP and PEP. Family planning fees are based on income; Medicaid and Family Planning Medicaid accepted. Free or low-cost breast and cervical cancer screening for uninsured people under 250% of poverty. Primary care is only for family planning, prenatal and child health patients ($20 minimum, then sliding fee). Free vaccines for eligible children (VFC); no travel vaccines. Free interpreters."
  },
  {
@@ -218,7 +218,7 @@
   "access": "By appointment only; no walk-ins. Spanish interpreters on staff.",
   "cost": "sliding_scale",
   "source_url": "https://orangecountync.gov/818",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "Fees based on income; minimum $40 per visit. Accepts Medicaid and private dental insurance. A mobile dental clinic is at Southern Human Services Center (2501 Homestead Rd, Chapel Hill) some days; call to book."
  },
  {
@@ -237,7 +237,7 @@
   "access": "You need a scheduled appointment. For people who live in NC or SC or have an appointment there; no income requirements. Call the Monday before your appointment and leave one message.",
   "cost": "free",
   "source_url": "https://www.carolinaabortionfund.org/funding",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "Usually can't cover the full cost but helps find other funding. Doesn't fund every clinic. Minors seeking judicial bypass: If/When/How Repro Legal Helpline 844-868-2812. Email hello@carolinaabortionfund.org. Spanish page available."
  },
  {
@@ -256,7 +256,7 @@
   "access": "Referral-based: ask your clinic or abortion fund to refer you; a coordinator contacts you within 24–48 hours.",
   "cost": "free",
   "source_url": "https://brigidalliance.org/need-support/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "National organization; helpful when care past North Carolina's limits means traveling out of state."
  },
  {
@@ -274,7 +274,7 @@
   "access": "Referral from a primary care provider at Lincoln Community Health Center (or other free clinics by arrangement). Must have lived in Durham 6 months, income under 200% of poverty, uninsured and not eligible for affordable coverage.",
   "cost": "free",
   "source_url": "https://projectaccessdurham.org/projects/donated-specialty-care-network/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "Prescriptions from specialty visits can be filled at Lincoln Pharmacy for a small copay."
  },
  {
@@ -293,7 +293,7 @@
   "access": "For Durham County residents; bring proof of Durham address (ID, bill, shelter letter, lease, etc.). No prescription or appointment needed; someone can pick up for you.",
   "cost": "free",
   "source_url": "https://projectaccessdurham.org/projects/health-equipment-loan-program/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-15",
   "notes": "Loans last 90 days and can be renewed. Ring the doorbell once. Closed some holidays in 2026 (Nov 27, Dec 25). Email help@projectaccessdurham.org."
  },
  {
