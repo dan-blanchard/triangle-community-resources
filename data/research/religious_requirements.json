@@ -1655,5 +1655,237 @@
   "evidence": "Round Table: \"Provides a food pantry, snack lunches and hospitality\" Tue/Thu afternoons; no documentation or appointment needed. Pullen calendar describes it for people experiencing homelessness or food insecurity. No religious content mentioned.",
   "evidence_url": "https://www.foodpantries.org/li/pullen_memorial_baptist_church_27605",
   "checked": "2026-11-10"
+ },
+ {
+  "name": "Durham Community Fridge – St. Joseph's Episcopal Church",
+  "city": "Durham",
+  "verdict": "no_requirement_found",
+  "evidence": "Run by a secular mutual aid group; open to anyone, no religious conditions mentioned.",
+  "evidence_url": "https://durhamcommunityfridges.com/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Durham Community Fridge – Braggtown Baptist Church",
+  "city": "Durham",
+  "verdict": "no_requirement_found",
+  "evidence": "Run by a secular mutual aid group; open to anyone, no religious conditions mentioned.",
+  "evidence_url": "https://durhamcommunityfridges.com/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Rolling Hills – Raleigh Dream Center mobile pantry",
+  "city": "Durham",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Feed-Well Fridge – Cedar Grove United Methodist Church",
+  "city": "Pittsboro",
+  "verdict": "no_requirement_found",
+  "evidence": "Fridge network run by a nonprofit of volunteers; shoppers take any food; states no discrimination based on religion. Host church only provides the site.",
+  "evidence_url": "https://feedwellfridges.org/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Feed-Well Fridge – CORA Food Pantry",
+  "city": "Pittsboro",
+  "verdict": "no_requirement_found",
+  "evidence": "Fridge network run by a nonprofit of volunteers; shoppers take any food; states no discrimination based on religion. Host church only provides the site.",
+  "evidence_url": "https://feedwellfridges.org/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Feed-Well Fridge – Evergreen United Methodist Church",
+  "city": "Chapel Hill",
+  "verdict": "no_requirement_found",
+  "evidence": "Fridge network run by a nonprofit of volunteers; shoppers take any food; states no discrimination based on religion. Host church only provides the site.",
+  "evidence_url": "https://feedwellfridges.org/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Parrish Manor – Raleigh Dream Center mobile pantry",
+  "city": "Garner",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Raleigh Dream Center",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Boundary Village – Raleigh Dream Center mobile pantry",
+  "city": "Cary",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Buffaloe Mobile Home Park – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Casa De Luna Apartments – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Foxhall Village – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Laurel Crossing Apartments – Raleigh Dream Center mobile pantry",
+  "city": "Knightdale",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "McMakin – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Neuse Estates – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "New Hope Village 1 – Raleigh Dream Center mobile pantry",
+  "city": "Wake Forest",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "New Hope Village 2 – Raleigh Dream Center mobile pantry",
+  "city": "Wake Forest",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Orchard Pointe – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Overlooke Apartments – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Raleigh Millbank Apartments – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "River of Raleigh Church – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Rush Metropolitan Church – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Shady Acres – Raleigh Dream Center mobile pantry",
+  "city": "Knightdale",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Stonecrest Apartments – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "The Bridges – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "The Oaks – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Treetop Apartments – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Washington Terrace – Raleigh Dream Center mobile pantry",
+  "city": "Raleigh",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Granite Acres – Raleigh Dream Center mobile pantry",
+  "city": "Rolesville",
+  "verdict": "optional_offered",
+  "evidence": "Program page says the pantry is \"a tool for us to... share the good news of the gospel\"; volunteers sign a Statement of Faith. No stated condition on receiving food.",
+  "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "checked": "2026-12-15"
  }
 ]
