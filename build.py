@@ -428,7 +428,7 @@ def _same_owner(a: str, b: str) -> bool:
 
 STALE_DAYS = 90
 REPO = "https://github.com/dan-blanchard/triangle-community-resources"
-SITE_URL = "https://dan-blanchard.github.io/triangle-community-resources/"
+SITE_URL = "https://trianglecommunityresources.org/"
 
 
 def checked_age_days(e: dict, today: dt.date) -> int | None:
