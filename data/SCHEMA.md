@@ -45,6 +45,7 @@ formerly (optional): "Old name|Old town" when you rename, move or split an entry
 upcoming (optional): one-off event dates, as [{"date": "2027-01-09", "text": "Cary: Kirk of Kildaire"}] (text is
   optional). The build adds the next few to the notes as "Upcoming: ..." and drops each once it passes. Put event
   dates here, not in notes or hours. When none are left, the entry goes on the build-review issue.
-org_type: mutual_aid | cooperative | community_org | nonprofit | faith_based | public
+org_type: mutual_aid | cooperative | community_org | nonprofit | faith_based | public | business (only for
+  something free that a business lets anyone use, such as overnight parking; see README "Inclusion criteria")
 cost: free | some_free | pay_what_you_can | sliding_scale | low_cost_membership (some_free: several services, some free and some paid; say which in notes)
 checked: YYYY-MM-DD date the entry was last confirmed against a live 2025+ page (update it whenever you re-verify)

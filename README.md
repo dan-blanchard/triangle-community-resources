@@ -149,7 +149,8 @@ aligned with reproductive rights and LGBTQ+ inclusion: crisis pregnancy centers 
 anti-abortion or anti-LGBTQ providers (e.g. conversion therapy) are excluded (`data/exclude.json`). Mutual aid,
 co-ops, and grassroots groups are tagged green and can be picked in the Type filter. Each town is listed A–Z. Excluded:
 paid thrift and retail stores, for-profit businesses, and programs that require religious
-participation.
+participation. The exception is something free that a business lets anyone use, such as overnight
+parking (`org_type: business`).
 
 **"Faith-based" tag** (what "Hide faith-based" hides): the group running the service is a
 congregation or a religious ministry. A program merely hosted in a church (e.g. a community
