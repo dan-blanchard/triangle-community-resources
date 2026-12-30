@@ -57,8 +57,8 @@
  },
  "AIDS Community Residence Association, Inc.|Durham": {
   "cost": "sliding_scale",
-  "notes": "Rent is 30% of adjusted gross income.",
-  "_why": "Cost checked 2026-11-10: https://www.acradurham.org/our-housing.html"
+  "notes": "Rent is 30% of adjusted gross income. Its Fitts-Powell apartments allow one pet per household, with a deposit.",
+  "_why": "Cost checked 2026-11-10: https://www.acradurham.org/our-housing.html Pets checked 2026-12-30, same page"
  },
  "Durham Housing Authority (DHA)|Durham": {
   "cost": "sliding_scale",
