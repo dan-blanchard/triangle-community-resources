@@ -58,10 +58,7 @@
   {
     "name": "SPCA Wake – Microchip & Vaccine Wellness Clinics",
     "upcoming": [
-      {
-        "date": "2027-01-30",
-        "text": "300 Petfinder Lane, Raleigh; registration not open yet as of Dec 30"
-      }
+     {"date": "2027-01-30", "text": "300 Petfinder Lane, Raleigh; registration not open yet as of Dec 30"}
     ],
     "city": "Raleigh",
     "categories": [
@@ -304,10 +301,7 @@
   {
     "name": "Orange County Animal Services – Spay/Neuter Assistance",
     "upcoming": [
-      {
-        "date": "2027-01-20",
-        "text": "rabbit spay/neuter"
-      }
+     {"date": "2027-01-20", "text": "rabbit spay/neuter"}
     ],
     "city": "Chapel Hill",
     "categories": [
@@ -328,18 +322,10 @@
   {
     "name": "Orange County Animal Services – Low-Cost Vaccine & Microchip Clinic (Chapel Hill)",
     "upcoming": [
-      {
-        "date": "2027-02-27"
-      },
-      {
-        "date": "2027-04-10"
-      },
-      {
-        "date": "2027-09-18"
-      },
-      {
-        "date": "2027-11-13"
-      }
+     {"date": "2027-02-27"},
+     {"date": "2027-04-10"},
+     {"date": "2027-09-18"},
+     {"date": "2027-11-13"}
     ],
     "city": "Chapel Hill",
     "categories": [
@@ -360,34 +346,13 @@
   {
     "name": "Orange County Animal Services – Rabies & Microchip Clinic (Hillsborough)",
     "upcoming": [
-      {
-        "date": "2027-01-22",
-        "text": "Efland Cheeks Community Park, 117 Richmond Rd, Efland"
-      },
-      {
-        "date": "2027-03-19",
-        "text": "Caldwell Community Building, 7607 NC-157, Rougemont"
-      },
-      {
-        "date": "2027-05-21",
-        "text": "Fairview Park"
-      },
-      {
-        "date": "2027-06-04",
-        "text": "Orange Mobile Home Estates, 1500 Old NC-10, Hillsborough"
-      },
-      {
-        "date": "2027-08-27",
-        "text": "Antioch Baptist Church, 1707 White Cross Rd, Chapel Hill"
-      },
-      {
-        "date": "2027-10-15",
-        "text": "Timbers Manufactured Home Community, 1058 Timbers Dr, Hillsborough"
-      },
-      {
-        "date": "2027-12-10",
-        "text": "Fairview Park"
-      }
+     {"date": "2027-01-22", "text": "Efland Cheeks Community Park, 117 Richmond Rd, Efland"},
+     {"date": "2027-03-19", "text": "Caldwell Community Building, 7607 NC-157, Rougemont"},
+     {"date": "2027-05-21", "text": "Fairview Park"},
+     {"date": "2027-06-04", "text": "Orange Mobile Home Estates, 1500 Old NC-10, Hillsborough"},
+     {"date": "2027-08-27", "text": "Antioch Baptist Church, 1707 White Cross Rd, Chapel Hill"},
+     {"date": "2027-10-15", "text": "Timbers Manufactured Home Community, 1058 Timbers Dr, Hillsborough"},
+     {"date": "2027-12-10", "text": "Fairview Park"}
     ],
     "city": "Hillsborough",
     "categories": [
