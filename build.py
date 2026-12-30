@@ -35,7 +35,7 @@ from markupsafe import Markup, escape
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
-from sources import common, cws, curated, dcia, geocode, logos, opendata, orange_ext  # noqa: E402
+from sources import common, cws, curated, dcia, events, geocode, logos, opendata, orange_ext  # noqa: E402
 
 SOURCES = [curated, dcia, cws, orange_ext, opendata.durham, opendata.wake, opendata.chatham]  # curated first: it wins when merging duplicates
 TZ = ZoneInfo("America/New_York")
@@ -136,6 +136,8 @@ def _merge(a: dict, b: dict) -> None:
         a["region_wide"] = True
     if b.get("formerly"):
         a.setdefault("formerly", b["formerly"])
+    if b.get("upcoming"):
+        a.setdefault("upcoming", b["upcoming"])
     if a.get("lat") is None and b.get("lat") is not None:
         a["lat"], a["lon"] = b["lat"], b["lon"]
     if b.get("checked") and b["checked"] > a.get("checked", ""):
@@ -428,7 +430,7 @@ def _same_owner(a: str, b: str) -> bool:
 
 STALE_DAYS = 90
 REPO = "https://github.com/dan-blanchard/triangle-community-resources"
-SITE_URL = "https://dan-blanchard.github.io/triangle-community-resources/"
+SITE_URL = "https://trianglecommunityresources.org/"
 
 
 def checked_age_days(e: dict, today: dt.date) -> int | None:
@@ -600,6 +602,15 @@ def main() -> int:
         e["region_wide"] = e.get("region_wide") is True and not no_single_place  # the flag is for town listings
         e["serves_region"] = e["region_wide"] or no_single_place
 
+    # Event dates: show the ones still to come. Prose that promises a date already past can't be
+    # fixed automatically, so it goes on the review list.
+    past_dates = []
+    for e in entries:
+        label = f"{e['name']} ({e['city']})"
+        if events.add_upcoming(e, now.date()):
+            past_dates.append(f"{label}: every date in its `upcoming` list has passed")
+        past_dates += [f"{label}: \"{s}\"" for s in events.expired(e, now.date())]
+
     # Coordinates: from the source feed when it has them, else the Census geocoder (cached).
     for e in entries:
         if geocode.query_for(e) is None:
@@ -673,7 +684,7 @@ def main() -> int:
     STATE.write_text(json.dumps(state, indent=1, sort_keys=True))
 
     stale_day = any(m.get("stale_parts") or m.get("error") for m in source_meta)
-    review = review_items(entries, dropped, source_names, outdated, unused, state, launch, now.date(), stale_day)
+    review = review_items(entries, dropped, source_names, outdated, unused, state, launch, now.date(), stale_day, past_dates)
     write_review(review)
     STATE.write_text(json.dumps(state, indent=1, sort_keys=True))  # review_items records excluded names
 
@@ -781,8 +792,10 @@ def exclusion_items(entries, dropped, state, today, stale_day) -> dict[str, list
     return out
 
 
-def review_items(entries, dropped, source_names, outdated, unused, state, launch, today, stale_day=False) -> dict[str, list[str]]:
+def review_items(entries, dropped, source_names, outdated, unused, state, launch, today, stale_day=False, past_dates=()) -> dict[str, list[str]]:
     out: dict[str, list[str]] = exclusion_items(entries, dropped, state, today, stale_day)
+    if past_dates:
+        out["Dates that have passed but still read as upcoming (update the entry in data/curated/ or data/overrides.json; list event dates under `upcoming`)"] = list(past_dates)
     if outdated:
         out["Corrections skipped because the source changed (check whether ours is still needed, then update or delete it in data/overrides.json)"] = outdated
     if unused:

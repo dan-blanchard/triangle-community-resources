@@ -1871,5 +1871,21 @@
   "evidence": "Pantry page says it is \"a tool for us to be able to build relationships and share the good news of the gospel\"; no condition of receiving food stated.",
   "evidence_url": "https://raleighdreamcenter.org/mobilefoodpantry/",
   "checked": "2026-12-01"
+ },
+ {
+  "name": "Durham Community Fridge – St. Joseph's Episcopal Church",
+  "city": "Durham",
+  "verdict": "no_requirement_found",
+  "evidence": "Run by a secular mutual aid group; open to anyone, no religious conditions mentioned.",
+  "evidence_url": "https://durhamcommunityfridges.com/",
+  "checked": "2026-12-15"
+ },
+ {
+  "name": "Durham Community Fridge – Braggtown Baptist Church",
+  "city": "Durham",
+  "verdict": "no_requirement_found",
+  "evidence": "Run by a secular mutual aid group; open to anyone, no religious conditions mentioned.",
+  "evidence_url": "https://durhamcommunityfridges.com/",
+  "checked": "2026-12-15"
  }
 ]

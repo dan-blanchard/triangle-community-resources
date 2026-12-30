@@ -43,7 +43,7 @@
    "Health Care & Harm Reduction"
   ],
   "org_type": "public",
-  "description": "Main county health clinics: STI and HIV testing and treatment, PrEP, birth control and family planning, vaccines, and TB evaluation and treatment.",
+  "description": "Main county health clinics: free STI and HIV testing and treatment, PrEP, hepatitis C treatment, birth control and family planning, cancer screening, vaccines, and TB evaluation and treatment.",
   "address": "200 Swinburne St, Raleigh, NC 27610",
   "url": "https://www.wake.gov/departments-government/public-health/health-clinics",
   "phone": "(919) 250-1120",
@@ -52,7 +52,7 @@
   "cost": "some_free",
   "source_url": "https://www.wake.gov/departments-government/public-health/health-clinics/sexually-transmitted-infections-clinic",
   "checked": "2026-12-01",
-  "notes": "STI services are free except HPV treatment; insurance is billed if you have it. Free walk-in evening HIV/STI testing Tue and Thu 5:30-7:30 pm. Walk-ins for daytime testing 9 am-noon, appointments encouraged. Call (919) 250-1120 for family planning, vaccine and TB appointments and fees."
+  "notes": "STI services are free except HPV treatment; insurance is billed if you have it. Free at-home STI test kits, while supplies last (call first): pick up at the Public Health Center pharmacy Mon–Fri 8:30 am–5 pm, no appointment or personal information needed. Family planning is self-pay or insurance, with possible discounts by income. Vaccines are priced per shot and free for eligible kids through VFC. TB medicines are free."
  },
  {
   "name": "Wake County Public Health Center – Children's Dental Clinic & Smiles for Wake",
@@ -80,7 +80,7 @@
    "Health Care & Harm Reduction"
   ],
   "org_type": "public",
-  "description": "North Raleigh county regional center offering STI testing and treatment, family planning and vaccines, plus a monthly free HIV/STI testing day.",
+  "description": "North Raleigh county regional center offering STI testing and treatment, family planning and vaccines, plus free at-home STI test kits and a monthly free HIV/STI testing day.",
   "address": "5809 Departure Dr, Raleigh, NC 27616",
   "url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/departure-regional-center",
   "phone": "(919) 431-4000",
@@ -89,7 +89,7 @@
   "cost": "some_free",
   "source_url": "https://www.wake.gov/departments-government/public-health/health-clinics/sexually-transmitted-infections-clinic",
   "checked": "2026-12-01",
-  "notes": "STI services are free except HPV treatment. Monthly free HIV/STI testing 2nd Monday, 2-4 pm. Call (919) 431-4000 about clinic services and fees."
+  "notes": "STI services are free except HPV treatment. Free at-home STI test kits, while supplies last (call first): pick up here Mon–Fri 8:30 am–5 pm, no appointment or personal information needed. Free community HIV/STI testing 2nd Monday, 2–4 pm. Family planning is self-pay or insurance, with possible discounts by income. Medicaid applications are also handled here. Clinic questions: (919) 431-4000."
  },
  {
   "name": "Wake County Eastern Regional Center – Public Health Clinic",
@@ -98,7 +98,7 @@
    "Health Care & Harm Reduction"
   ],
   "org_type": "public",
-  "description": "County regional center for eastern Wake (Knightdale, Wendell, Zebulon) offering STI testing and treatment, family planning and vaccines.",
+  "description": "County regional center for eastern Wake (Knightdale, Wendell, Zebulon) offering STI testing and treatment, family planning and vaccines, plus free at-home STI test kits.",
   "address": "1002 Dogwood Dr, Zebulon, NC 27597",
   "url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/eastern-regional-center",
   "phone": "(919) 404-3900",
@@ -107,7 +107,7 @@
   "cost": "some_free",
   "source_url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/eastern-regional-center",
   "checked": "2026-12-01",
-  "notes": "Clinic is by appointment only. Call (919) 404-3900 about services and fees."
+  "notes": "STI services are free except HPV treatment. Free at-home STI test kits, while supplies last (call first): pick up here Mon–Fri 8:30 am–5 pm, no appointment or personal information needed. Family planning is self-pay or insurance, with possible discounts by income. Clinic questions: (919) 404-3900."
  },
  {
   "name": "Wake County Northern Regional Center – Public Health Clinic",
@@ -116,7 +116,7 @@
    "Health Care & Harm Reduction"
   ],
   "org_type": "public",
-  "description": "County regional center for north Raleigh, Wake Forest and Rolesville offering STI testing and treatment, family planning and vaccines, and a monthly free testing day.",
+  "description": "County regional center for north Raleigh, Wake Forest and Rolesville offering STI testing and treatment, family planning and vaccines, free at-home STI kits and a monthly free testing day.",
   "address": "350 E Holding Ave, Wake Forest, NC 27587",
   "url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/northern-regional-center",
   "phone": "(919) 562-6300",
@@ -125,7 +125,7 @@
   "cost": "some_free",
   "source_url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/northern-regional-center",
   "checked": "2026-12-01",
-  "notes": "Clinic is by appointment only. Free community HIV/STI testing 4th Tuesday, 9-11 am. Call (919) 562-6300 about services and fees."
+  "notes": "STI services are free except HPV treatment. Free at-home STI test kits, while supplies last (call first): pick up here Mon–Fri 8:30 am–5 pm, no appointment or personal information needed. Free community HIV/STI testing 4th Tuesday, 9–11 am. Family planning is self-pay or insurance, with possible discounts by income. Clinic questions: (919) 562-6300."
  },
  {
   "name": "Wake County Southern Regional Center – Public Health Clinic",
@@ -135,7 +135,7 @@
    "Kids & Families"
   ],
   "org_type": "public",
-  "description": "County regional clinic for southern Wake: prenatal care, pediatrics (0-20), HIV/STI testing and treatment, vaccines, and family planning and birth control.",
+  "description": "County regional clinic for southern Wake: prenatal care, pediatrics (0–20), HIV/STI testing and treatment, vaccines, and family planning and birth control, plus free at-home STI kits.",
   "address": "130 N Judd Pkwy NE, Fuquay-Varina, NC 27526",
   "url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/southern-regional-center",
   "phone": "(919) 557-2501",
@@ -144,7 +144,7 @@
   "cost": "some_free",
   "source_url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/southern-regional-center",
   "checked": "2026-12-01",
-  "notes": "Free community HIV/STI testing 4th Monday, 9-11 am. Call (919) 557-2501 to schedule clinic visits and ask about fees."
+  "notes": "STI services are free except HPV treatment. Free at-home STI test kits, while supplies last (call first): pick up here Mon–Fri 8:30 am–5 pm, no appointment or personal information needed. Free community HIV/STI testing 4th Monday, 9–11 am. Family planning is self-pay or insurance, with possible discounts by income. Clinic questions: (919) 557-2501."
  },
  {
   "name": "Wake County free HIV/STI testing – Western Human Services Center (monthly)",
@@ -161,7 +161,7 @@
   "access": "Open to the public.",
   "cost": "free",
   "source_url": "https://www.wake.gov/departments-government/health-human-services/public-health-and-medical-services/hiv-hepatitis-c-and-sexually-transmitted-disease-std-information/wake-county-hiv-std-hep-c-community-program/testing-locations-and-condom-sites",
-  "checked": "2026-12-01",
+  "checked": "2026-12-30",
   "notes": "Wake also offers free testing at Dorcas Ministries, 187 High House Rd, Cary, 1st Tuesday 10 am-noon. Questions: HIV.STDoutreach@wake.gov."
  },
  {
@@ -172,7 +172,7 @@
    "Kids & Families"
   ],
   "org_type": "public",
-  "description": "County health clinic: vaccines, checkups, family planning and birth control, prenatal care, STI services, nutrition counseling and diabetes management.",
+  "description": "County health clinic: free STI testing and treatment, PrEP/PEP, birth control and family planning, emergency contraception, cancer screening, vaccines, prenatal and child health.",
   "address": "Whitted Human Services Center, 300 W Tryon St, Hillsborough, NC 27278",
   "url": "https://orangecountync.gov/919/Clinic---Medical",
   "phone": "(919) 245-2400",
@@ -180,8 +180,8 @@
   "access": "Call for an appointment (press 2). Family planning is confidential.",
   "cost": "sliding_scale",
   "source_url": "https://orangecountync.gov/919/Clinic---Medical",
-  "checked": "2026-12-01",
-  "notes": "Call 919-245-2400 and press 2 for appointments. Call for fee information; the county does not list prices online."
+  "checked": "2026-11-10",
+  "notes": "STI tests, counseling and treatment are free (except HIV treatment); ask about PrEP and PEP. Family planning fees are based on income; Medicaid and Family Planning Medicaid accepted. Free or low-cost breast and cervical cancer screening for uninsured people under 250% of poverty. Primary care is only for family planning, prenatal and child health patients ($20 minimum, then sliding fee). Free vaccines for eligible children (VFC); no travel vaccines. Free interpreters."
  },
  {
   "name": "Orange County Health Department – Chapel Hill Clinic (Southern Human Services)",
@@ -191,7 +191,7 @@
    "Kids & Families"
   ],
   "org_type": "public",
-  "description": "County health clinic: vaccines, checkups, family planning and birth control, prenatal care, STI services, nutrition counseling and diabetes management.",
+  "description": "County health clinic: free STI testing and treatment, PrEP/PEP, birth control and family planning, emergency contraception, cancer screening, vaccines, prenatal and child health.",
   "address": "Southern Human Services Center, 2501 Homestead Rd, Chapel Hill, NC 27516",
   "url": "https://orangecountync.gov/919/Clinic---Medical",
   "phone": "(919) 245-2400",
@@ -199,8 +199,8 @@
   "access": "Call for an appointment (press 2). Family planning is confidential.",
   "cost": "sliding_scale",
   "source_url": "https://orangecountync.gov/919/Clinic---Medical",
-  "checked": "2026-12-01",
-  "notes": "Call 919-245-2400 and press 2 for appointments. Call for fee information; the county does not list prices online."
+  "checked": "2026-11-10",
+  "notes": "STI tests, counseling and treatment are free (except HIV treatment); ask about PrEP and PEP. Family planning fees are based on income; Medicaid and Family Planning Medicaid accepted. Free or low-cost breast and cervical cancer screening for uninsured people under 250% of poverty. Primary care is only for family planning, prenatal and child health patients ($20 minimum, then sliding fee). Free vaccines for eligible children (VFC); no travel vaccines. Free interpreters."
  },
  {
   "name": "Orange County Health Department – Dental Clinic",
@@ -210,7 +210,7 @@
    "Kids & Families"
   ],
   "org_type": "public",
-  "description": "Dental care at the Hillsborough clinic: cleanings, exams, fillings and other services, billed by income.",
+  "description": "Dental care for Orange County residents of all ages: cleanings, exams, fillings, sealants, simple extractions, infant oral care and prenatal cleanings.",
   "address": "Whitted Human Services Center, 300 W Tryon St, Hillsborough, NC 27278",
   "url": "https://orangecountync.gov/818",
   "phone": "(919) 245-2435",
@@ -218,7 +218,7 @@
   "access": "By appointment only; no walk-ins. Spanish interpreters on staff.",
   "cost": "sliding_scale",
   "source_url": "https://orangecountync.gov/818",
-  "checked": "2026-12-01",
+  "checked": "2026-12-30",
   "notes": "Fees based on income; minimum $40 per visit. Accepts Medicaid and private dental insurance. The mobile dental clinic visits schools, community groups and health fairs, and is at Southern Human Services Center (2501 Homestead Rd, Chapel Hill) some days; call ahead. To schedule the mobile clinic, call (919) 245-2041."
  },
  {
@@ -293,8 +293,8 @@
   "access": "For Durham County residents; bring proof of Durham address (ID, bill, shelter letter, lease, etc.). No prescription or appointment needed; someone can pick up for you.",
   "cost": "free",
   "source_url": "https://projectaccessdurham.org/projects/health-equipment-loan-program/",
-  "checked": "2026-12-01",
-  "notes": "Loans last 90 days and can be renewed. Ring the doorbell once. Closed Dec 25 and Jan 1, 2027. Email help@projectaccessdurham.org."
+  "checked": "2026-12-30",
+  "notes": "Loans last 90 days and can be renewed. Ring the doorbell once. Closed on some holidays; the site lists the dates. Email help@projectaccessdurham.org."
  },
  {
   "name": "Wake Smiles",
@@ -554,8 +554,7 @@
   "name": "Uplift Laundry Truck – Free Laundry Assistance & Monthly Laundry Events",
   "city": "Triangle-wide",
   "categories": [
-   "Showers",
-   "Laundry & Hygiene"
+   "Showers, Laundry & Hygiene"
   ],
   "org_type": "nonprofit",
   "description": "Free mobile laundry service and hygiene supplies for people in need. Offers a rapid-response laundry plan for individuals and families and holds monthly free laundry events.",
@@ -566,15 +565,14 @@
   "access": "Laundry assistance is for residents of Durham, Raleigh/Wake County, and Chapel Hill/Carrboro. Contact them directly or through a local organization; check the Monthly Laundry Events page for event dates and locations.",
   "cost": "free",
   "source_url": "https://www.upliftlaundrytruck.org/laundry-assistance",
-  "checked": "2026-12-01",
+  "checked": "2026-12-30",
   "notes": "Email joshuacarr@upliftlaundrytruck.org. The address is the office, not a drop-in laundromat."
  },
  {
   "name": "Diaper Bank of NC – Period Pantry (Durham)",
   "city": "Durham",
   "categories": [
-   "Showers",
-   "Laundry & Hygiene",
+   "Showers, Laundry & Hygiene",
    "Free Stuff"
   ],
   "org_type": "nonprofit",
@@ -586,7 +584,7 @@
   "access": "Open to anyone who needs period products; no forms or appointments.",
   "cost": "free",
   "source_url": "https://www.ncdiaperbank.org/period-pantry",
-  "checked": "2026-12-01",
+  "checked": "2026-12-30",
   "notes": "Email info@ncdiaperbank.org. Hours are not posted, so call or email ahead."
  },
  {
@@ -604,7 +602,7 @@
   "access": "Household income at or below 250% of the federal poverty level; not on Medicaid/Health Choice or any plan with vision coverage; one use per 12 months. Patients are matched with a participating doctor after a screening by Prevent Blindness NC or a partner agency, first come, first served.",
   "cost": "free",
   "source_url": "https://nc.preventblindness.org/donor-docs-donation-program/",
-  "checked": "2026-12-01",
+  "checked": "2026-12-30",
   "notes": "Statewide program. Use the contact form at nc.preventblindness.org/contact-us/ to ask about screenings near you. Program year runs August 1 to July 31."
  }
 ]

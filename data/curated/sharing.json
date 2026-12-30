@@ -529,7 +529,7 @@
   "access": "Open to all; you don't have to bring anything to take something",
   "cost": "free",
   "source_url": "https://circulartriangle.org/events",
-  "notes": "2026 events in Durham, Raleigh, Hillsborough and Chapel Hill, including a teen swap at Chapel Hill Public Library on Nov 21, 2026. Its bimonthly Raleigh swaps at RUMAH ended in Aug 2026 because RUMAH is moving.",
+  "notes": "Check the events page for dates. Its bimonthly Raleigh swaps at RUMAH ended in Aug 2026 because RUMAH is moving.",
   "checked": "2026-11-10"
  },
  {
@@ -627,7 +627,7 @@
   "access": "Open to all; check social media for events",
   "cost": "free",
   "source_url": "https://www.visitraleigh.com/listing/raleigh-united-mutual-aid-hub/78229/",
-  "notes": "Email contact.rumah@gmail.com; Instagram/Facebook @raleighunitedmutualaidhub. VisitRaleigh lists a Nov 13–15, 2026 event at this address, but Circular Triangle said in Aug 2026 that RUMAH is moving. Confirm the location before visiting.",
+  "notes": "Email contact.rumah@gmail.com; Instagram/Facebook @raleighunitedmutualaidhub. Circular Triangle said in Aug 2026 that RUMAH is moving. Confirm the location before visiting.",
   "checked": "2026-11-10"
  },
  {
@@ -691,6 +691,9 @@
  },
  {
   "name": "Repair Café NC",
+  "upcoming": [
+   {"date": "2027-01-09", "text": "Cary: Kirk of Kildaire Presbyterian, 200 High Meadow Dr."}
+  ],
   "city": "Triangle-wide",
   "categories": [
    "Make & Fix"
@@ -704,7 +707,7 @@
   "access": "Open to the public; bring your broken item",
   "cost": "free",
   "source_url": "https://repaircafenc.org/upcoming-events/",
-  "notes": "Upcoming: Hillsborough, Sat Nov 14, 2026 (Whitted Human Services Center, 300 W. Tryon St.) and Cary, Sat Jan 9, 2027 (Kirk of Kildaire Presbyterian, 200 High Meadow Dr.). Past events were also held at the Seymour Center in Chapel Hill and in Durham. Some locations don't take CRT TVs, weapons, gas engines, microwaves or compressed-gas items. Contact info@repaircafenc.org; Facebook /RepairCafeNC.",
+  "notes": "Past events were held at the Whitted Human Services Center in Hillsborough, the Seymour Center in Chapel Hill and in Durham. Some locations don't take CRT TVs, weapons, gas engines, microwaves or compressed-gas items. Contact info@repaircafenc.org; Facebook /RepairCafeNC.",
   "checked": "2026-11-11"
  }
 ]

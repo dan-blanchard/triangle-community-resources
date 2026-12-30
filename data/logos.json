@@ -1,7 +1,7 @@
 {
 "5520.sites.ecatholic.com": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "acluofnorthcarolina.org": {
 "file": "acluofnorthcarolina.org.png",
@@ -11,11 +11,11 @@
 },
 "acradurham.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "adanc.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "agingforwarddurham.org": {
 "file": "agingforwarddurham.org.png",
@@ -41,6 +41,12 @@
 "src": "https://images.squarespace-cdn.com/content/v1/5246c03be4b0faa97473eb48/1501879809461-8THIW2FPO7QE1N77OB10/favicon.ico?format=100w",
 "checked": "2026-11-10"
 },
+"alphapiepizza.com": {
+"file": "alphapiepizza.com.png",
+"fp": "a42c77e79c3e753f5f67ef42f7766e9130e7a089",
+"src": "https://i0.wp.com/alphapiepizza.com/wp-content/uploads/2025/01/cropped-alpha-pie.png?fit=180%2C180&ssl=1",
+"checked": "2026-12-18"
+},
 "amityumc.org": {
 "file": "amityumc.org.png",
 "fp": "fa5329f1a004cd89781b81a15f3620ce04797951",
@@ -55,15 +61,17 @@
 },
 "apeximm.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "apexnc.org": {
-"file": null,
-"checked": "2026-11-14"
+"file": "apexnc.org.png",
+"fp": "b15a9cd51488742e4fe4414a9b426d2b03672f1b",
+"src": "https://apexnc.org/images/favicon.ico",
+"checked": "2026-12-15"
 },
 "apsofdurham.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "asaptogether.org": {
 "file": "asaptogether.org.png",
@@ -77,9 +85,15 @@
 "src": "https://asaptogether.org/favicon.ico?favicon.137b4b50.ico",
 "checked": "2026-11-10"
 },
+"basicneeds.unc.edu": {
+"file": "basicneeds.unc.edu.png",
+"fp": "ce68e95586e564e9b06c7791431679b5ae4d94d3",
+"src": "https://eadn-wc03-16985027.nxedge.io/wp-content/uploads/2026/01/cropped-Interlocking_NC_CarolinaBlue_Navy_square-180x180.png",
+"checked": "2026-12-04"
+},
 "believersunitedforprogress.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "beyondfences.org": {
 "file": "beyondfences.org.png",
@@ -119,7 +133,7 @@
 },
 "caare-inc.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "calvaryfaith.com": {
 "file": "calvaryfaith.com.png",
@@ -135,11 +149,11 @@
 },
 "capitalareancworks.com": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "carolinaabortionfund.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "carolinaliteracy.org": {
 "file": "carolinaliteracy.org.png",
@@ -155,7 +169,7 @@
 },
 "carrboronc.gov": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "catholiccharitiesraleigh.org": {
 "file": "catholiccharitiesraleigh.org.png",
@@ -165,7 +179,7 @@
 },
 "ccfhnc.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "celebracioncristiana.org": {
 "file": "celebracioncristiana.org.png",
@@ -179,11 +193,13 @@
 },
 "chapelhill.porchcommunities.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "chapelhillnc.gov": {
-"file": null,
-"checked": "2026-11-10"
+"file": "chapelhillnc.gov.png",
+"fp": "f81e684c12804379b9486128c4affe56dceb0bdf",
+"src": "https://www.chapelhillnc.gov/files/ocfavicon/Town/apple-touch-icon.png",
+"checked": "2026-12-11"
 },
 "chapelhillpubliclibrary.org": {
 "file": "chapelhillpubliclibrary.org.png",
@@ -193,7 +209,7 @@
 },
 "chartreuse-contrabass-k4xf.squarespace.com": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "chathamalliance.org": {
 "file": "chathamalliance.org.png",
@@ -233,7 +249,7 @@
 },
 "ciraleigh.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "circulartriangle.org": {
 "file": "circulartriangle.org.png",
@@ -261,7 +277,7 @@
 },
 "cwsdurham.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "cwsrdu.org": {
 "file": null,
@@ -281,7 +297,7 @@
 },
 "dconc.gov": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "dfstrianglenc.org": {
 "file": "dfstrianglenc.org.png",
@@ -303,7 +319,7 @@
 },
 "dpfc.net": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "dpi.nc.gov": {
 "file": "dpi.nc.gov.png",
@@ -319,7 +335,7 @@
 },
 "dukememorial.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "durham.ces.ncsu.edu": {
 "file": "durham.ces.ncsu.edu.png",
@@ -329,7 +345,7 @@
 },
 "durhambeyondpolicing.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "durhambikecoop.org": {
 "file": "durhambikecoop.org.png",
@@ -339,7 +355,7 @@
 },
 "durhamcommunityfridges.com": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "durhamcountylibrary.org": {
 "file": "durhamcountylibrary.org.png",
@@ -373,7 +389,7 @@
 },
 "durhamnc.gov": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "durhamspanishnc.adventistchurch.org": {
 "file": "durhamspanishnc.adventistchurch.org.png",
@@ -383,11 +399,11 @@
 },
 "durhamtech.edu": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "earlyyearsnc.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "elcentronc.org": {
 "file": "elcentronc.org.png",
@@ -419,7 +435,7 @@
 },
 "emanuelfoodpantry.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "empowermentinc.org": {
 "file": "empowermentinc.org.png",
@@ -429,11 +445,11 @@
 },
 "endhunger.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "endhungerdurham.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "fairhousingnc.org": {
 "file": "fairhousingnc.org.png",
@@ -461,7 +477,7 @@
 },
 "fivecountyspayneuter.com": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "fmfnc.org": {
 "file": "fmfnc.org.png",
@@ -561,7 +577,7 @@
 },
 "guerrerodejesucristo.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "guides.lib.unc.edu": {
 "file": "guides.lib.unc.edu.png",
@@ -583,7 +599,7 @@
 },
 "hawriverbaptistchurch.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "healing-transitions.org": {
 "file": "healing-transitions.org.png",
@@ -593,7 +609,7 @@
 },
 "hillsboroughadventist.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "hillsidenc.org": {
 "file": "hillsidenc.org.png",
@@ -603,11 +619,11 @@
 },
 "hispanicliaison.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "hopehousewf.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "hoperenovations.org": {
 "file": "hoperenovations.org.png",
@@ -629,11 +645,11 @@
 },
 "ifcweb.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "immigrationlawhelp.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "instepp.org": {
 "file": "instepp.org.png",
@@ -661,7 +677,7 @@
 },
 "justacleanhouse.com": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "justicemattersnc.org": {
 "file": "justicemattersnc.org.png",
@@ -695,11 +711,11 @@
 },
 "kramden.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "law.campbell.edu": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "law.unc.edu": {
 "file": "law.unc.edu.png",
@@ -745,7 +761,7 @@
 },
 "lincolnchc.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "mapping.littlefreepantry.org": {
 "file": "mapping.littlefreepantry.org.png",
@@ -755,19 +771,19 @@
 },
 "mariamclinic.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "martinstreetbaptist.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "med.unc.edu": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "medassist.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "medicaid.ncdhhs.gov": {
 "file": "medicaid.ncdhhs.gov.png",
@@ -777,11 +793,13 @@
 },
 "morefood.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "morrisvillenc.gov": {
-"file": null,
-"checked": "2026-11-10"
+"file": "morrisvillenc.gov.png",
+"fp": "945e2d20cd5836cdeadf0f1265993604d048a388",
+"src": "https://www.morrisvillenc.gov/files/ocfavicon/Town/apple-touch-icon.png",
+"checked": "2026-12-11"
 },
 "mowdurham.org": {
 "file": "mowdurham.org.png",
@@ -797,7 +815,7 @@
 },
 "mtzionamehillsborough.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "nami-wake.org": {
 "file": "nami-wake.org.png",
@@ -819,7 +837,7 @@
 },
 "nc.freelegalanswers.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "nc211.org": {
 "file": "nc211.org.png",
@@ -887,7 +905,7 @@
 },
 "neighborup.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "northraleighministries.com": {
 "file": "northraleighministries.com.png",
@@ -897,11 +915,11 @@
 },
 "oakcitycares.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "ocimnc.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "ocrcc.org": {
 "file": "ocrcc.org.png",
@@ -911,7 +929,7 @@
 },
 "opentableministry.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "orangecountync.gov": {
 "file": "orangecountync.gov.png",
@@ -921,7 +939,7 @@
 },
 "orangehabitat.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "orangesmartstart.org": {
 "file": "orangesmartstart.org.png",
@@ -937,7 +955,7 @@
 },
 "oxfordhousenc.com": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "piedmonthealth.org": {
 "file": "piedmonthealth.org.png",
@@ -959,11 +977,11 @@
 },
 "preservehome.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "projectaccessdurham.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "promiseresourcenetwork.org": {
 "file": "promiseresourcenetwork.org.png",
@@ -997,7 +1015,7 @@
 },
 "raleighnc.gov": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "raleightaxaide.com": {
 "file": "raleightaxaide.com.png",
@@ -1013,7 +1031,7 @@
 },
 "recyclery.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "refugeecommunitypartnership.org": {
 "file": "refugeecommunitypartnership.org.png",
@@ -1035,11 +1053,11 @@
 },
 "refugeesupportcenter.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "renacommunitycenter.com": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "repaircafenc.org": {
 "file": "repaircafenc.org.png",
@@ -1179,11 +1197,11 @@
 },
 "straighttalksupportgroup.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "tablenc.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "taxaide.aarpfoundation.org": {
 "file": null,
@@ -1191,27 +1209,27 @@
 },
 "tfsnc.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "thedcrc.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "thehotline.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "triangledisability.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "trianglemutualaid.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "triareaministry.com": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "trosainc.org": {
 "file": "trosainc.org.png",
@@ -1263,7 +1281,7 @@
 },
 "volunteercaregiving.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "wake.gov": {
 "file": "wake.gov.png",
@@ -1291,7 +1309,7 @@
 },
 "wakesmartstart.org": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 },
 "wakesmiles.org": {
 "file": "wakesmiles.org.png",
@@ -1331,6 +1349,6 @@
 },
 "wpumc.com": {
 "file": null,
-"checked": "2026-11-10"
+"checked": "2026-12-11"
 }
 }
