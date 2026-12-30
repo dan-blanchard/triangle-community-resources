@@ -958,5 +958,23 @@
     "source_url": "https://www.empowermentinc.org/program-and-services",
     "checked": "2026-11-10",
     "notes": "The group's M.O.M. Emergency Utility Fund (Orange County residents, bills up to $500, once every 12 months) had no funds available when checked. Hours are from https://www.empowermentinc.org/contact."
+  },
+  {
+    "name": "Overnight parking at stores (ask the manager first)",
+    "city": "Triangle-wide",
+    "categories": [
+      "Housing & Shelter"
+    ],
+    "org_type": "community_org",
+    "description": "Some store parking lots let people stay overnight in a vehicle if they ask first. This isn't a safe-parking program: there's no staff or security for overnight guests, and each store decides.",
+    "address": "",
+    "url": "https://maps.campendium.com/us/garner-nc/services/cabelas-garner",
+    "phone": "",
+    "hours": "Usually one night at a time; ask the store",
+    "access": "Ask customer service or the manager before you park, and follow posted signs. Without permission you can be told to leave or towed.",
+    "cost": "free",
+    "source_url": "https://maps.campendium.com/us/garner-nc/services/cabelas-garner",
+    "checked": "2026-12-30",
+    "notes": "Best lead: Cabela's, 201 Cabela Dr, Garner. Travelers report that staff allow RVs overnight with permission from customer service; ask whether cars are OK too. Walmart varies by store, and reports for Raleigh stores conflict. These are traveler reports, not store policies. For shelter or housing help, call 211."
   }
 ]
