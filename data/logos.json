@@ -647,6 +647,10 @@
 "file": null,
 "checked": "2026-12-11"
 },
+"immigrationadvocates.org": {
+"file": null,
+"checked": "2026-12-29"
+},
 "immigrationlawhelp.org": {
 "file": null,
 "checked": "2026-12-11"
@@ -839,6 +843,12 @@
 "file": null,
 "checked": "2026-12-11"
 },
+"nc.preventblindness.org": {
+"file": "nc.preventblindness.org.png",
+"fp": "0ee2c055ab15420a828eb206a99c186dfbb3ee06",
+"src": "https://preventblindness.org/wp-content/uploads/fbrfg/apple-touch-icon.png",
+"checked": "2026-12-29"
+},
 "nc211.org": {
 "file": "nc211.org.png",
 "fp": "289621e4cbeea970ce56a3a2395a99e7a636104e",
@@ -930,6 +940,12 @@
 "opentableministry.org": {
 "file": null,
 "checked": "2026-12-11"
+},
+"orange.ces.ncsu.edu": {
+"file": "orange.ces.ncsu.edu.png",
+"fp": "1d7fadc03ef454151db0322f2641db46adf09118",
+"src": "https://cdn.ncsu.edu/brand-assets/favicons/apple-touch-icon.png",
+"checked": "2026-12-29"
 },
 "orangecountync.gov": {
 "file": "orangecountync.gov.png",
@@ -1248,6 +1264,12 @@
 "fp": "55b96fa08d312547e1a3f15b4f62363af0a6acb2",
 "src": "https://unitedchurch.org/wp-content/uploads/2024/07/cropped-favicon01-180x180.jpg",
 "checked": "2026-11-10"
+},
+"upliftlaundrytruck.org": {
+"file": "upliftlaundrytruck.org.png",
+"fp": "78f863468fd043182953a9f04176ce5d0aa8a3c5",
+"src": "https://images.squarespace-cdn.com/content/v1/6467dedd933e4c0788394c60/9c47c53d-30cc-4f4f-bba3-20baeea30917/favicon.ico",
+"checked": "2026-12-29"
 },
 "urbanmin.org": {
 "file": "urbanmin.org.png",
