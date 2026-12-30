@@ -58,7 +58,10 @@
   {
     "name": "SPCA Wake – Microchip & Vaccine Wellness Clinics",
     "upcoming": [
-     {"date": "2027-01-30", "text": "300 Petfinder Lane, Raleigh; registration not open yet as of Dec 30"}
+      {
+        "date": "2027-01-30",
+        "text": "300 Petfinder Lane, Raleigh; registration not open yet as of Dec 30"
+      }
     ],
     "city": "Raleigh",
     "categories": [
@@ -301,7 +304,10 @@
   {
     "name": "Orange County Animal Services – Spay/Neuter Assistance",
     "upcoming": [
-     {"date": "2027-01-20", "text": "rabbit spay/neuter"}
+      {
+        "date": "2027-01-20",
+        "text": "rabbit spay/neuter"
+      }
     ],
     "city": "Chapel Hill",
     "categories": [
@@ -322,10 +328,18 @@
   {
     "name": "Orange County Animal Services – Low-Cost Vaccine & Microchip Clinic (Chapel Hill)",
     "upcoming": [
-     {"date": "2027-02-27"},
-     {"date": "2027-04-10"},
-     {"date": "2027-09-18"},
-     {"date": "2027-11-13"}
+      {
+        "date": "2027-02-27"
+      },
+      {
+        "date": "2027-04-10"
+      },
+      {
+        "date": "2027-09-18"
+      },
+      {
+        "date": "2027-11-13"
+      }
     ],
     "city": "Chapel Hill",
     "categories": [
@@ -346,13 +360,34 @@
   {
     "name": "Orange County Animal Services – Rabies & Microchip Clinic (Hillsborough)",
     "upcoming": [
-     {"date": "2027-01-22", "text": "Efland Cheeks Community Park, 117 Richmond Rd, Efland"},
-     {"date": "2027-03-19", "text": "Caldwell Community Building, 7607 NC-157, Rougemont"},
-     {"date": "2027-05-21", "text": "Fairview Park"},
-     {"date": "2027-06-04", "text": "Orange Mobile Home Estates, 1500 Old NC-10, Hillsborough"},
-     {"date": "2027-08-27", "text": "Antioch Baptist Church, 1707 White Cross Rd, Chapel Hill"},
-     {"date": "2027-10-15", "text": "Timbers Manufactured Home Community, 1058 Timbers Dr, Hillsborough"},
-     {"date": "2027-12-10", "text": "Fairview Park"}
+      {
+        "date": "2027-01-22",
+        "text": "Efland Cheeks Community Park, 117 Richmond Rd, Efland"
+      },
+      {
+        "date": "2027-03-19",
+        "text": "Caldwell Community Building, 7607 NC-157, Rougemont"
+      },
+      {
+        "date": "2027-05-21",
+        "text": "Fairview Park"
+      },
+      {
+        "date": "2027-06-04",
+        "text": "Orange Mobile Home Estates, 1500 Old NC-10, Hillsborough"
+      },
+      {
+        "date": "2027-08-27",
+        "text": "Antioch Baptist Church, 1707 White Cross Rd, Chapel Hill"
+      },
+      {
+        "date": "2027-10-15",
+        "text": "Timbers Manufactured Home Community, 1058 Timbers Dr, Hillsborough"
+      },
+      {
+        "date": "2027-12-10",
+        "text": "Fairview Park"
+      }
     ],
     "city": "Hillsborough",
     "categories": [
@@ -444,5 +479,33 @@
     "source_url": "https://www.chathamanimalrescue.org/spay-neuter-resources/",
     "checked": "2026-11-10",
     "notes": "Use the voucher at participating Chatham County vets. CARE covers extra costs for pets in heat or pregnant. When funding allows, it runs no-co-pay campaigns ('3 for FREE'). In 2025, 379 surgeries were done through Lillie's Fund. $20 co-pay per pet covers surgery, vaccines, pain medicine and an optional microchip."
+  },
+  {
+    "name": "NC State Veterinary Medicine – Community Access Program (mobile vet clinics)",
+    "upcoming": [
+      {
+        "date": "2027-01-14",
+        "text": "Durham: Animal Protection Society of Durham, 2117 E Club Blvd, 9:30 am–2 pm; sign-up due to open in early January"
+      },
+      {
+        "date": "2027-01-21",
+        "text": "Chatham County, 9:30 am–2 pm; place not set yet, sign-up opens about 10 days before"
+      }
+    ],
+    "city": "Triangle-wide",
+    "categories": [
+      "Pet Care"
+    ],
+    "org_type": "public",
+    "description": "Mobile clinics for cats and dogs whose owners have trouble getting to or paying for a vet: checkups, vaccines, heartworm and tick tests, and care for minor illness and injuries.",
+    "address": "",
+    "url": "https://cvm.ncsu.edu/nc-state-community-access-program/",
+    "phone": "(919) 513-6786",
+    "hours": "Set dates around central North Carolina; see the program page",
+    "access": "Appointment required unless a clinic is listed as walk-in. Sign up online; sign-up usually opens about 10 days before each clinic. Usually up to 2 pets per owner. Dogs on a leash, cats in a carrier.",
+    "cost": "pay_what_you_can",
+    "source_url": "https://cvm.ncsu.edu/nc-state-community-access-program/",
+    "checked": "2026-12-30",
+    "notes": "Pay what you can; $10 per pet is suggested. No emergency care, surgery or ongoing treatment of chronic illness."
   }
 ]
