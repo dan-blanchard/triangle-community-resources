@@ -1113,5 +1113,10 @@
  "End Hunger Durham|Triangle-wide": {
   "city": "Durham",
   "_why": "Set 2026-11-14: a Durham County pantry directory with no walk-in location (checked endhungerdurham.org); county-wide listings go under the county's main town."
+ },
+ "Raleigh Rescue Mission|Raleigh": {
+  "url": "https://www.raleighrescue.org/",
+  "notes": "No pets at either location: the men's downtown campus here, or The Garden, 1820 Uplift Ave, Knightdale.",
+  "_why": "Pet policy and locations from the mission's staff by email, 2026-12-30. Source has no website."
  }
 }
