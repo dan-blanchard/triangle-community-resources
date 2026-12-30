@@ -57,6 +57,9 @@
   },
   {
     "name": "SPCA Wake – Microchip & Vaccine Wellness Clinics",
+    "upcoming": [
+     {"date": "2027-01-30", "text": "300 Petfinder Lane, Raleigh; registration not open yet as of Dec 30"}
+    ],
     "city": "Raleigh",
     "categories": [
       "Pet Care"
@@ -66,7 +69,7 @@
     "address": "300 Petfinder Lane, Raleigh, NC 27603 (SPCA Wake Resource Center, Learning Center entrance)",
     "url": "https://spcawake.org/wellness",
     "phone": "(919) 772-2326",
-    "hours": "Periodic Saturday clinics. Next clinic: Saturday, Nov 21, 2026.",
+    "hours": "Periodic Saturday clinics",
     "access": "Register online for a time slot (one form per pet). Owned pets only, up to 4 pets per household. Cats must be in a carrier and dogs on a leash.",
     "cost": "low_cost_membership",
     "source_url": "https://spcawake.org/wellness",
@@ -297,6 +300,9 @@
   },
   {
     "name": "Orange County Animal Services – Spay/Neuter Assistance",
+    "upcoming": [
+     {"date": "2027-01-20", "text": "rabbit spay/neuter"}
+    ],
     "city": "Chapel Hill",
     "categories": [
       "Pet Care"
@@ -311,10 +317,16 @@
     "cost": "free",
     "source_url": "https://www.orangecountync.gov/360/Spay-Neuter",
     "checked": "2026-11-10",
-    "notes": "If you don't qualify, ask about low-cost options. Rabbit spay/neuter events need a reservation: spay $150, neuter $120 (email petclinic@orangecountync.gov). 2026 dates: Nov 13, Dec 23. Income rule source: https://orangecountync.gov/3578/Spay-Neuter-OverviewStatistics"
+    "notes": "If you don't qualify, ask about low-cost options. Rabbit spay/neuter events need a reservation: spay $150, neuter $120 (email petclinic@orangecountync.gov). Income rule source: https://orangecountync.gov/3578/Spay-Neuter-OverviewStatistics"
   },
   {
     "name": "Orange County Animal Services – Low-Cost Vaccine & Microchip Clinic (Chapel Hill)",
+    "upcoming": [
+     {"date": "2027-02-27"},
+     {"date": "2027-04-10"},
+     {"date": "2027-09-18"},
+     {"date": "2027-11-13"}
+    ],
     "city": "Chapel Hill",
     "categories": [
       "Pet Care"
@@ -324,7 +336,7 @@
     "address": "1601 Eubanks Road, Chapel Hill, NC 27516",
     "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
     "phone": "(919) 942-7387",
-    "hours": "Saturday mornings 9am–12pm, several times a year (2026: Feb 21, Jun 27, Nov 14)",
+    "hours": "Saturday mornings 9am–12pm, several times a year",
     "access": "Orange County residency not required. No appointment is mentioned; expect a wait. Dogs on a leash, cats in carriers (one per carrier). Cash or card.",
     "cost": "low_cost_membership",
     "source_url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
@@ -333,21 +345,30 @@
   },
   {
     "name": "Orange County Animal Services – Rabies & Microchip Clinic (Hillsborough)",
+    "upcoming": [
+     {"date": "2027-01-22", "text": "Efland Cheeks Community Park, 117 Richmond Rd, Efland"},
+     {"date": "2027-03-19", "text": "Caldwell Community Building, 7607 NC-157, Rougemont"},
+     {"date": "2027-05-21", "text": "Fairview Park"},
+     {"date": "2027-06-04", "text": "Orange Mobile Home Estates, 1500 Old NC-10, Hillsborough"},
+     {"date": "2027-08-27", "text": "Antioch Baptist Church, 1707 White Cross Rd, Chapel Hill"},
+     {"date": "2027-10-15", "text": "Timbers Manufactured Home Community, 1058 Timbers Dr, Hillsborough"},
+     {"date": "2027-12-10", "text": "Fairview Park"}
+    ],
     "city": "Hillsborough",
     "categories": [
       "Pet Care"
     ],
     "org_type": "public",
-    "description": "Weekday evening pop-up clinics with $10 rabies vaccines and $35 microchips.",
+    "description": "Friday afternoon pop-up clinics around Orange County with $10 rabies vaccines. The Fairview Park dates also have $35 microchips.",
     "address": "Fairview Park, 195 Torian St, Hillsborough, NC",
     "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
     "phone": "(919) 942-7387",
-    "hours": "Wednesdays 3–6pm on set dates (2026: Apr 15, Aug 5, Oct 7)",
+    "hours": "Fridays on set dates: usually 4–6pm, 3–5pm in January and December",
     "access": "Orange County residency not required. Dogs on a leash, cats in carriers. Cash or card.",
     "cost": "low_cost_membership",
     "source_url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
     "checked": "2026-11-10",
-    "notes": "Rabies and microchips only; free distemper vaccines are offered only at the Chapel Hill clinics. Check the page for 2027 dates. Rabies vaccine $10; microchip $35."
+    "notes": "The place changes by date. Microchips and 3-year rabies shots are only at the Fairview Park dates; free distemper vaccines are only at the Chapel Hill clinics. Rabies vaccine $10; microchip $35."
   },
   {
     "name": "Orange County Animal Services – Pet Support (housing & keeping pets)",
