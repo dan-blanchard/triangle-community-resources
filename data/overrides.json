@@ -421,14 +421,14 @@
  },
  "Southside Church of Christ|Durham": {
   "_if": {
-   "hours": "Thursday: 6-8pm; Saturday: 11am-1pm",
+   "hours": "Saturday: 10-11am",
    "access": "drive thru",
    "notes": ""
   },
   "hours": "1st, 3rd & 4th Wed 9:45–11 am; 1st Sat 9–11 am (produce only)",
   "access": "Arrive early",
   "notes": "Schedule is from End Hunger Durham's Feb 2026 pantry list; call to confirm before going.",
-  "_why": "Checked 2026-11-10: End Hunger Durham's dated 2/25/2026 list shows Wed/1st-Sat schedule, not Thu 6–8 / Sat 11–1. Church site silent; FeedAM 'closed' flag unconfirmed. https://www.endhungerdurham.org/wp-content/uploads/2026/02/EHD-Pantry-Directory-English-02252026.pdf"
+  "_why": "Checked 2026-11-10: End Hunger Durham's dated 2/25/2026 list shows Wed/1st-Sat schedule, not Thu 6–8 / Sat 11–1. Church site silent; FeedAM 'closed' flag unconfirmed. https://www.endhungerdurham.org/wp-content/uploads/2026/02/EHD-Pantry-Directory-English-02252026.pdf Re-checked 2026-12-01: the same EHD list (re-read) still shows this schedule; the source now lists Saturday 10-11am only, so _if was updated."
  },
  "Grace Outreach Ministry|Durham": {
   "_if": {
