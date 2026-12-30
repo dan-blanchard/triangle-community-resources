@@ -343,7 +343,7 @@ article.r.flash{outline:3px solid var(--accent);outline-offset:2px}
   <p>What's included: free or pay-what-you-can resources open to the community. Mutual aid and community-run groups are tagged green; pick Mutual aid, Co-op or Community group under "Any type" to see just those. Paid thrift stores, for-profit businesses and programs that require religious participation are left out.</p>
   <p>Something wrong, closed, or missing? <a href="{{ repo }}/issues/new?template=report-change.yml">Report a change</a> or <a href="{{ repo }}/issues/new?template=suggest-resource.yml">suggest a resource</a>. Reports are public on GitHub, so don't include personal details.</p>
   <p><svg class="pride" viewBox="0 0 30 20" width="22" height="15" aria-hidden="true"><rect width="30" height="3.34" y="0" fill="#E40303"/><rect width="30" height="3.34" y="3.33" fill="#FF8C00"/><rect width="30" height="3.34" y="6.66" fill="#FFED00"/><rect width="30" height="3.34" y="10" fill="#008026"/><rect width="30" height="3.34" y="13.33" fill="#004DFF"/><rect width="30" height="3.34" y="16.66" fill="#750787"/><polygon points="0,0 6,0 16,10 6,20 0,20" fill="#000"/><polygon points="0,0 4,0 14,10 4,20 0,20" fill="#613915"/><polygon points="0,0 2,0 12,10 2,20 0,20" fill="#5BCEFA"/><polygon points="0,0 10,10 0,20" fill="#F5A9B8"/><polygon points="0,2 8,10 0,18" fill="#FFF"/><polygon points="0,4 6,10 0,16" fill="#FFD800"/><circle cx="2" cy="10" r="1.6" fill="none" stroke="#7902AA" stroke-width=".55"/></svg> <strong>LGBTQIA+ affirming</strong> appears only when we found evidence: an LGBTQ+-focused group, an explicit LGBTQ+ welcome or affirming statement, a nondiscrimination policy covering both sexual orientation and gender identity, or a listing in an affirming-congregation directory. Tap "why?" next to the badge to see the evidence. No badge means "not confirmed", not "unwelcoming".</p>
-  <p>Share this page: <a href="flyer.html">printable flyer with QR code</a> · <a href="qr.png" download>QR code image</a></p>
+  <p>Share this page: <a href="flyer.html" referrerpolicy="origin">printable flyer with QR code</a> · <a href="qr.png" download>QR code image</a></p>
   <p>Download the data: <a href="resources.csv">CSV</a> · <a href="resources.json">JSON</a></p>
   <p>Map: <a href="https://leafletjs.com">Leaflet</a>, tiles &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Locations come from the source lists or the <a href="https://geocoding.geo.census.gov/">US Census geocoder</a> (some via OpenStreetMap Nominatim). Confidential locations are never mapped.</p>
 </div></footer>
@@ -530,7 +530,23 @@ article.r.flash{outline:3px solid var(--accent);outline-offset:2px}
   }
   const jumpLinks = Object.fromEntries($$('#jump a').map(a => [a.hash.slice(1), a]));
 
+  // ---- stats: count each filter as someone turns it on (never what they type in the search box) ----
+  // Filters already on when the page loads, from a shared link, aren't counted.
+  let counted = null;
+  function countFilters() {
+    const on = new Set([
+      ...[...towns].map(v => 'town: ' + v), ...[...needs].map(v => 'need: ' + v),
+      ...[...types].map(v => 'type: ' + v), ...[...costs].map(v => 'cost: ' + v),
+      nf.checked && 'hide faith-based', lg.checked && 'LGBTQIA+ affirming', nw.checked && 'new', view === 'map' && 'map view',
+    ].filter(Boolean));
+    if (counted && window.goatcounter && goatcounter.count) {  // absent if blocked or not loaded yet
+      on.forEach(f => { if (!counted.has(f)) goatcounter.count({event: true, path: 'filter ' + f, title: 'Filter: ' + f}); });
+    }
+    counted = on;
+  }
+
   function apply() {
+    countFilters();
     buildSearch();
     let shown = 0, regionShown = 0;
     $$('section.city').forEach(sc => {
@@ -674,7 +690,8 @@ article.r.flash{outline:3px solid var(--accent);outline-offset:2px}
   setView(view);
 })();
 </script>
-<script data-goatcounter="https://dan-blanchard.goatcounter.com/count"
+<script data-goatcounter="https://trianglecommunityresources.goatcounter.com/count"
+        data-goatcounter-settings='{"path": "/"}'
         async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
