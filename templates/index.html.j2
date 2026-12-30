@@ -532,16 +532,20 @@ article.r.flash{outline:3px solid var(--accent);outline-offset:2px}
 
   // ---- stats: count each filter as someone turns it on (never what they type in the search box) ----
   // Filters already on when the page loads, from a shared link, aren't counted.
-  let counted = null;
+  let counted = null, early = [];  // early: filters picked before count.js was ready
+  function sendFilter(f) {
+    if (early) early.push(f);
+    else if (window.goatcounter && goatcounter.count) goatcounter.count({event: true, path: 'filter ' + f, title: 'Filter: ' + f});
+  }
+  // "load" waits for count.js, or for it to fail if it's blocked
+  window.addEventListener('load', () => { const fs = early; early = null; fs.forEach(sendFilter); });
   function countFilters() {
     const on = new Set([
       ...[...towns].map(v => 'town: ' + v), ...[...needs].map(v => 'need: ' + v),
       ...[...types].map(v => 'type: ' + v), ...[...costs].map(v => 'cost: ' + v),
       nf.checked && 'hide faith-based', lg.checked && 'LGBTQIA+ affirming', nw.checked && 'new', view === 'map' && 'map view',
     ].filter(Boolean));
-    if (counted && window.goatcounter && goatcounter.count) {  // absent if blocked or not loaded yet
-      on.forEach(f => { if (!counted.has(f)) goatcounter.count({event: true, path: 'filter ' + f, title: 'Filter: ' + f}); });
-    }
+    if (counted) on.forEach(f => { if (!counted.has(f)) sendFilter(f); });
     counted = on;
   }
 
