@@ -206,7 +206,7 @@
     "cost": "low_cost_membership",
     "source_url": "https://www.kidznotes.org/future-students",
     "checked": "2026-11-10",
-    "notes": "Registration for new students is closed now; the Nucleo page says spring-semester registration reopens in November 2026. Optional electives cost $25. Kidznotes also runs the Mozart violin program for 1st–2nd graders at partner schools, with priority for families eligible for free or reduced lunch. Office: 1309 Halley St., Durham."
+    "notes": "New students can only register at certain times; check the Nucleo page for spring-semester registration. Optional electives cost $25. Kidznotes also runs the Mozart violin program for 1st–2nd graders at partner schools, with priority for families eligible for free or reduced lunch. Office: 1309 Halley St., Durham."
   },
   {
     "name": "Boys & Girls Clubs of Wake County – Raleigh Clubs",
@@ -282,6 +282,19 @@
   },
   {
     "name": "Museum of Life and Science – Durham Community Days (free admission)",
+    "upcoming": [
+     {"date": "2027-01-10"},
+     {"date": "2027-01-29"},
+     {"date": "2027-02-07"},
+     {"date": "2027-02-27"},
+     {"date": "2027-03-04"},
+     {"date": "2027-03-16"},
+     {"date": "2027-04-07"},
+     {"date": "2027-04-18"},
+     {"date": "2027-05-09"},
+     {"date": "2027-05-19"},
+     {"date": "2027-06-21"}
+    ],
     "city": "Durham",
     "categories": [
       "Kids & Families",
@@ -292,7 +305,7 @@
     "address": "433 W. Murray Ave., Durham, NC 27704",
     "url": "https://www.lifeandscience.org/visit/tickets/",
     "phone": "(919) 220-5429",
-    "hours": "10am–5pm on Community Days. Remaining 2026 dates: Tue Nov 17, Wed Dec 2, Sun Dec 13.",
+    "hours": "10am–5pm on Community Days.",
     "access": "Durham County residents with current proof of a Durham address. Every adult must show Durham residency, and each adult can bring up to five children. Visitors without proof pay regular admission.",
     "cost": "free",
     "source_url": "https://www.lifeandscience.org/visit/tickets/",
