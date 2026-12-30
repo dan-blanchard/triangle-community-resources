@@ -53,7 +53,8 @@
  },
  "Families Moving Forward|Durham": {
   "cost": "free",
-  "_why": "Cost checked 2026-11-10: https://dconc.gov/Public-Health1/Documents/SubstanceUseandAddiction/Housing-Options-for-People-with-SUD-12125.pdf"
+  "notes": "The shelter isn't set up to take pets. Ask about its policy on trained service dogs.",
+  "_why": "Cost checked 2026-11-10: https://dconc.gov/Public-Health1/Documents/SubstanceUseandAddiction/Housing-Options-for-People-with-SUD-12125.pdf Pets: from its staff by email, 2026-12-30."
  },
  "AIDS Community Residence Association, Inc.|Durham": {
   "cost": "sliding_scale",
@@ -1113,5 +1114,10 @@
  "End Hunger Durham|Triangle-wide": {
   "city": "Durham",
   "_why": "Set 2026-11-14: a Durham County pantry directory with no walk-in location (checked endhungerdurham.org); county-wide listings go under the county's main town."
+ },
+ "Raleigh Rescue Mission|Raleigh": {
+  "url": "https://www.raleighrescue.org/",
+  "notes": "No pets at either location: the men's downtown campus here, or The Garden, 1820 Uplift Ave, Knightdale.",
+  "_why": "Pet policy and locations from the mission's staff by email, 2026-12-30. Source has no website."
  }
 }
