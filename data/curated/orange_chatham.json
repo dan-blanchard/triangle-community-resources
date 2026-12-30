@@ -205,7 +205,7 @@
   "access": "Regular beds are by referral through the Orange County Housing Helpline. For cold-weather beds, call IFC directly.",
   "cost": "free",
   "source_url": "https://www.ifcweb.org/programs/community-house/",
-  "notes": "Open to admitted residents only. Orange County has no same-day shelter, so call the Helpline early.",
+  "notes": "Open to admitted residents only. For a regular bed, call the Helpline early; Orange County has no same-day shelter except in cold weather.",
   "checked": "2026-11-10"
  },
  {
@@ -235,7 +235,7 @@
    "Legal & Immigration"
   ],
   "org_type": "public",
-  "description": "Single entry point for shelter referrals (Coordinated Entry), eviction diversion with free legal help for people with a court summons, affordable-rental listings and referrals. It also runs cold-weather cots from Nov 1 to Mar 31 on nights forecast below 32°F.",
+  "description": "Single entry point for shelter referrals (Coordinated Entry), eviction diversion with free legal help for people with a court summons, affordable-rental listings and referrals. On nights at or below 32°F from Nov 1 to Mar 31, the county also opens a walk-in cold-weather shelter (listed separately).",
   "address": "Southern Human Services Center, 2501 Homestead Rd, Chapel Hill, NC 27516",
   "url": "https://orangecountync.gov/3706/Housing-Helpline",
   "phone": "(919) 245-2655",
@@ -243,8 +243,27 @@
   "access": "Free. Interpretation in 200+ languages. Email housinghelp@orangecountync.gov anytime.",
   "cost": "free",
   "source_url": "https://orangecountync.gov/3706/Housing-Helpline",
-  "notes": "Orange County has no same-day shelter. The shelter-list interview takes about 45 minutes, in person or by phone. The Helpline does not do housing searches. Cold-weather cots are first-come, first-served.",
+  "notes": "Orange County has no same-day shelter except the cold-weather ones. The shelter-list interview takes about 45 minutes, in person or by phone. The Helpline does not do housing searches.",
   "checked": "2026-11-10"
+ },
+ {
+  "name": "Orange County Cold Weather Shelter (freezing nights only)",
+  "city": "Chapel Hill",
+  "categories": [
+   "Housing & Shelter",
+   "Pet Care"
+  ],
+  "org_type": "public",
+  "description": "Walk-in overnight shelter for men, women and families, open only on nights at or below 32°F from Nov 1 to Mar 31. Cots, blankets, dinner and breakfast.",
+  "address": "828 Martin Luther King Jr. Blvd, Chapel Hill, NC 27516",
+  "url": "https://www.orangecountync.gov/3542/Cold-Weather-Shelter",
+  "phone": "(919) 245-2490",
+  "hours": "7 pm–7 am on nights at or below 32°F, Nov–Mar; doors lock at midnight",
+  "access": "Walk in. Call or check the web page to see which nights it's open, or text COLDCOTS to 888777 for alerts.",
+  "cost": "free",
+  "source_url": "https://www.orangecountync.gov/3542/Cold-Weather-Shelter",
+  "notes": "Pets: county staff told us in Dec 2026 that a pet is OK if it has a carrier to stay in. The written policy mentions only well-behaved service and emotional support animals, so call first.",
+  "checked": "2026-12-30"
  },
  {
   "name": "Community Empowerment Fund (CEF)",
