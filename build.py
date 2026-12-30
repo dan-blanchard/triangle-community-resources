@@ -49,6 +49,7 @@ SITE = ROOT / "site"
 ORG_TYPE_LABEL = {
     "mutual_aid": "Mutual aid", "cooperative": "Co-op", "community_org": "Community group",
     "nonprofit": "Nonprofit", "faith_based": "Faith-based", "public": "Public",
+    "business": "Business",
 }
 COST_LABEL = {
     "free": "Free", "pay_what_you_can": "Pay what you can", "sliding_scale": "Sliding scale",
