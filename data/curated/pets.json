@@ -444,5 +444,33 @@
     "source_url": "https://www.chathamanimalrescue.org/spay-neuter-resources/",
     "checked": "2026-11-10",
     "notes": "Use the voucher at participating Chatham County vets. CARE covers extra costs for pets in heat or pregnant. When funding allows, it runs no-co-pay campaigns ('3 for FREE'). In 2025, 379 surgeries were done through Lillie's Fund. $20 co-pay per pet covers surgery, vaccines, pain medicine and an optional microchip."
+  },
+  {
+    "name": "NC State Veterinary Medicine – Community Access Program (mobile vet clinics)",
+    "upcoming": [
+      {
+        "date": "2027-01-14",
+        "text": "Durham: Animal Protection Society of Durham, 2117 E Club Blvd, 9:30 am–2 pm; sign-up due to open in early January"
+      },
+      {
+        "date": "2027-01-21",
+        "text": "Chatham County, 9:30 am–2 pm; place not set yet, sign-up opens about 10 days before"
+      }
+    ],
+    "city": "Triangle-wide",
+    "categories": [
+      "Pet Care"
+    ],
+    "org_type": "public",
+    "description": "Mobile clinics for cats and dogs whose owners have trouble getting to or paying for a vet: checkups, vaccines, heartworm and tick tests, and care for minor illness and injuries.",
+    "address": "",
+    "url": "https://cvm.ncsu.edu/nc-state-community-access-program/",
+    "phone": "(919) 513-6786",
+    "hours": "Set dates around central North Carolina; see the program page",
+    "access": "Appointment required unless a clinic is listed as walk-in. Sign up online; sign-up usually opens about 10 days before each clinic. Usually up to 2 pets per owner. Dogs on a leash, cats in a carrier.",
+    "cost": "pay_what_you_can",
+    "source_url": "https://cvm.ncsu.edu/nc-state-community-access-program/",
+    "checked": "2026-12-30",
+    "notes": "Pay what you can; $10 per pet is suggested. No emergency care, surgery or ongoing treatment of chronic illness."
   }
 ]
