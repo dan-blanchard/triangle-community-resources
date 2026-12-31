@@ -158,7 +158,7 @@
   "access": "Walk-in; adults experiencing homelessness",
   "cost": "free",
   "source_url": "https://www.wake.gov/departments-government/housing-affordability-community-revitalization/find-services/second-street-place",
-  "notes": "Second Street Place (5010 Second St, Raleigh 27609, normally 24/7) closed for renovation in April 2026. The county aimed to reopen it by December, but its page still listed the closure on Dec 30, 2026. Until then, the Women's Center runs the drop-in shelter at 3211 Bramer Dr (hours are from wcwc.org/gethelp). Call 211 to check which site is open.",
+  "notes": "Second Street Place (5010 Second St, Raleigh 27609, normally 24/7) closed for renovation in April 2026, and we haven't seen an announcement that it's open again. Until then, the Women's Center runs the drop-in shelter at 3211 Bramer Dr (hours are from wcwc.org/gethelp). Call 211 to check which site is open.",
   "checked": "2026-11-10"
  },
  {
@@ -461,7 +461,8 @@
   "city": "Raleigh",
   "categories": [
    "Domestic & Sexual Violence",
-   "Housing & Shelter"
+   "Housing & Shelter",
+   "Pet Care"
   ],
   "org_type": "nonprofit",
   "description": "Domestic violence and sexual assault services: 24-hour crisis line, emergency shelter, the Solace Center (24/7 sexual assault forensic exams), court advocacy for protective orders, counseling and housing case management.",
@@ -472,7 +473,7 @@
   "access": "Confidential; walk-ins welcome during office hours",
   "cost": "free",
   "source_url": "https://interactofwake.org/immediate-support/",
-  "notes": "Spanish line: 844-203-8896. Email gethelp@interactofwake.org (answered weekdays). Solace Center services are free whatever the circumstances.",
+  "notes": "If you stay in the shelter, InterAct can arrange for your pet to be boarded at a confidential location, and you can visit any time. Ask when you call. Spanish line: 844-203-8896. Email gethelp@interactofwake.org (answered weekdays). Solace Center services are free whatever the circumstances.",
   "checked": "2026-11-10"
  },
  {
