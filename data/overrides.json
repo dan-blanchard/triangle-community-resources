@@ -12,7 +12,7 @@
   "notes": "The church used to take the first 20 people in line and to open with a short welcome and prayer. Its current page doesn't mention either.",
   "address": "2601 Hillsborough Rd, Durham, NC 27705",
   "description": "Help with past-due rent, electricity or water bills",
-  "hours": "Wednesdays, doors open at 7 am; help is given from about 9:30 to 11:30 am. Closed for the holidays until January 6, 2027.",
+  "hours": "Wednesdays, doors open at 7 am; help is given from about 9:30 to 11:30 am.",
   "access": "Come in person, and come early. Bring a photo ID and a copy of the past-due bill. Call (919) 286-3596 for a recorded message on what help is available.",
   "url": "https://www.greystonechurch.com/serve",
   "checked": "2027-01-01",
@@ -653,11 +653,11 @@
   "_why": "Checked 2026-11-10: Searches for the name, address 1118 S East St, and phone 919-743-0086 found no church site, directory, or pantry listing beyond our Wake map source."
  },
  "Gethsemane SDA Church|Raleigh": {
+  "notes": "Other lists give different times (Thursday afternoons, or the 2nd Saturday). The church's own number is (919) 833-8526. Call before going.",
+  "_why": "Checked 2026-11-10: Aggregators give Thu 3-6/Thu 1-2 and 919-833-8526; IFFS 2023 guide gave 2nd Sat 12:30-2:30. No church site; not in IFFS 2026 guides. No clear winner. https://feedam.org/resource/8863 Looked up, not confirmed 2027-01-01: https://www.gethsemanesdachurch.org/outreach",
   "_if": {
    "notes": ""
-  },
-  "notes": "Other listings give different days and times (Thursday afternoons, or the 2nd Saturday) and phone (919) 833-8526; call to confirm before going.",
-  "_why": "Checked 2026-11-10: Aggregators give Thu 3-6/Thu 1-2 and 919-833-8526; IFFS 2023 guide gave 2nd Sat 12:30-2:30. No church site; not in IFFS 2026 guides. No clear winner. https://feedam.org/resource/8863"
+  }
  },
  "Emanuel Tabernacle Holiness|Durham": {
   "_if": {
@@ -772,11 +772,17 @@
   "_why": "Checked 2026-11-10: Only aggregators (FeedAM/Plentiful, imported Apr 2026) found; no church site or 2026 guide listing. Closure unconfirmed. https://feedam.org/resource/181825"
  },
  "St. James Church|Raleigh": {
+  "url": "https://www.stjamesraleigh.org/food-pantry",
+  "checked": "2027-01-01",
+  "_why": "Checked 2026-11-10: No church site or 2026 guide listing found; aggregators (foodpantries.org) conflict with each other and with ours. https://www.foodpantries.org/li/nc_27604_st-james-food-pantry Checked 2027-01-01: https://www.stjamesraleigh.org/food-pantry",
   "_if": {
-   "notes": ""
-  },
-  "notes": "Other listings give different days and times (some say Tue–Thu only); call to confirm before going.",
-  "_why": "Checked 2026-11-10: No church site or 2026 guide listing found; aggregators (foodpantries.org) conflict with each other and with ours. https://www.foodpantries.org/li/nc_27604_st-james-food-pantry"
+   "notes": "",
+   "hours": "Monday-Thursday 9:30 am - 1:30 pm",
+   "address": "3808 St. James Church Rd., Raleigh, NC, 27604",
+   "phone": "(919) 876-5796",
+   "access": "",
+   "description": "Food Pantry"
+  }
  },
  "Rush Metropolitan Church|Raleigh": {
   "name": "Rush Metropolitan Church – Raleigh Dream Center mobile pantry",
@@ -790,15 +796,19 @@
   "_why": "Checked 2026-11-10 against https://raleighdreamcenter.org/resources/: the feed's 876-4446 is a typo for RDC's 867-4446; schedule per RDC's own stop list."
  },
  "Abundant Life Cathedral|Raleigh": {
+  "phone": "(919) 231-4388",
+  "hours": "4th Sat 8–9 am (drive-through); Mon & Wed 11 am–noon (indoor pantry, Building B)",
+  "notes": "The indoor pantry closes on some holidays, such as Veterans Day and Martin Luther King Jr. Day. In November the drive-through moves to the 3rd Saturday. Call about December.",
+  "checked": "2027-01-01",
+  "_why": "Checked 2026-11-10: Food Shuttle guide (updated 10/23/26) lists 4th Sat 8–9am drive-through plus Mon/Wed 11–12 indoor, phone 919-231-4388. https://foodshuttle.org/Find%20Food/2026%20Holiday%20Food%20Resources%20Guide_Lynette%20DuCharme.pdf Checked 2027-01-01: https://foodshuttle.org/Find%20Food/2026%20Holiday%20Food%20Resources%20Guide_Lynette%20DuCharme.pdf",
   "_if": {
    "phone": "(919) 539-3420",
    "hours": "4th Saturday of each month, 9am-10am; HOLIDAY CHANGES: November and December will be the 3rd Saturdays",
-   "notes": ""
-  },
-  "phone": "(919) 231-4388",
-  "hours": "4th Sat 8–9 am (drive-through); Mon & Wed 11 am–noon (indoor pantry, Building B)",
-  "notes": "Holiday changes: November's drive-through is the 3rd Saturday, 8–9 am; call about December. Indoor pantry closed Nov 11 and Jan 18.",
-  "_why": "Checked 2026-11-10: Food Shuttle guide (updated 10/23/26) lists 4th Sat 8–9am drive-through plus Mon/Wed 11–12 indoor, phone 919-231-4388. https://foodshuttle.org/Find%20Food/2026%20Holiday%20Food%20Resources%20Guide_Lynette%20DuCharme.pdf"
+   "notes": "",
+   "address": "4400 Old Poole Rd, Raleigh, NC 27610",
+   "access": "",
+   "description": "Food Pantry"
+  }
  },
  "Crabtree Valley Baptist Church|Raleigh": {
   "notes": "Open most Wednesdays, so call first in a holiday week.",
@@ -822,11 +832,19 @@
   "_why": "Checked 2026-11-10: No church website, 2026 guide, or current aggregator listing for the pantry; only an old undated Wake list. Church directories give a different address. https://churcheslist.com/hephzibah-baptist-church-5"
  },
  "State St. Community Church|Raleigh": {
+  "hours": "3rd Sat 11 am–12:30 pm",
+  "access": "You can also call to arrange a pick-up during the week.",
+  "url": "https://statestreetcommunitychurch.org/outreach-2/",
+  "checked": "2027-01-01",
+  "_why": "Checked 2026-11-10: No church site or 2026 guide listing. Plentiful lists the pantry (no hours); an undated Wake list gives different days. https://directory.plentiful.org/north-carolina/raleigh Checked 2027-01-01: https://statestreetcommunitychurch.org/outreach-2/",
   "_if": {
-   "notes": ""
-  },
-  "notes": "An older county list gives 2nd & 4th Mondays 6:30–7:30 pm; call to confirm before going.",
-  "_why": "Checked 2026-11-10: No church site or 2026 guide listing. Plentiful lists the pantry (no hours); an undated Wake list gives different days. https://directory.plentiful.org/north-carolina/raleigh"
+   "notes": "",
+   "hours": "3rd Sat 11:00 am - 12:30pm & as needed",
+   "address": "1200 S State St, Raleigh, NC 27610",
+   "phone": "(919) 828-3746",
+   "access": "",
+   "description": "Food Pantry"
+  }
  },
  "Extended Hands Mobile Market at St John United Holy Church|Zebulon": {
   "hours": "2nd Thu 10 am (December: 1st Thu)",
@@ -902,11 +920,11 @@
   }
  },
  "Bethlehem Baptist Church|Raleigh": {
+  "notes": "This pantry may have ended. The church's calendar hasn't shown one since early 2024. Call before going.",
+  "_why": "Checked 2026-11-10: No church site found. Plentiful and an undated WCPSS/Wake list agree on 2nd & 4th Thursdays, conflicting with our Tue/Thu 11–2. https://directory.plentiful.org/north-carolina/raleigh/bethlehem-baptist-church-ae5840e2 Looked up, not confirmed 2027-01-01: https://calendar.google.com/calendar/ical/bethlehembaptistraleigh%40gmail.com/public/basic.ics",
   "_if": {
    "notes": ""
-  },
-  "notes": "Other listings give 2nd & 4th Thursdays (one says 7–8 pm); call to confirm before going.",
-  "_why": "Checked 2026-11-10: No church site found. Plentiful and an undated WCPSS/Wake list agree on 2nd & 4th Thursdays, conflicting with our Tue/Thu 11–2. https://directory.plentiful.org/north-carolina/raleigh/bethlehem-baptist-church-ae5840e2"
+  }
  },
  "First Worldwide Ministries|Raleigh": {
   "_if": {
@@ -1223,11 +1241,20 @@
   }
  },
  "Sure Promise Christian Church|Raleigh": {
-  "_if": {
-   "phone": "(919) 758-0843"
-  },
   "phone": "(919) 890-5639",
-  "_why": "Checked 2026-11-10: Church's own contact page lists (919) 890-5639; directories give two other numbers (758-0843, 809-8862). Pantry hours unconfirmed. https://surepromisechristianchurch.snappages.site/contact"
+  "hours": "Some Saturdays 11 am–1 pm; call for the next date",
+  "notes": "In 2026 it gave out food on five Saturdays, and announced each one on its website calendar only days ahead.",
+  "url": "https://www.surepromisechurch.org/contact",
+  "checked": "2027-01-01",
+  "_why": "Checked 2026-11-10: Church's own contact page lists (919) 890-5639; directories give two other numbers (758-0843, 809-8862). Pantry hours unconfirmed. https://surepromisechristianchurch.snappages.site/contact Checked 2027-01-01: https://www.surepromisechurch.org/contact",
+  "_if": {
+   "phone": "(919) 758-0843",
+   "hours": "Every other Saturday, 11:00 am to 1:00 pm",
+   "address": "4301 Pearl Rd, Raleigh, NC 27610",
+   "access": "",
+   "description": "Food Pantry",
+   "notes": ""
+  }
  },
  "Brooks Avenue Church of Christ|Raleigh": {
   "notes": "The church's website and its December and January calendars don't mention a pantry, so it may have ended. Call before going.",
@@ -1551,12 +1578,21 @@
   }
  },
  "Helping Hands Mission|Raleigh": {
-  "_if": {
-   "notes": ""
-  },
   "name": "Helping Hand Mission",
-  "notes": "A fire on March 1, 2026 badly damaged its main building and destroyed boxed food (ABC11). We found no reopening date, so call before going.",
-  "_why": "Checked 2026-11-11: Name and fire https://abc11.com/post/fire-damages-helping-hand-mission-raleigh-rock-quarry-road/18664884/"
+  "notes": "The building is still being repaired after a fire in March 2026. It is helping people again but asks everyone to call before coming.",
+  "description": "Free groceries for families who need them",
+  "hours": "Call first",
+  "url": "https://www.helpinghandmission.com/help",
+  "checked": "2027-01-01",
+  "_why": "Checked 2026-11-11: Name and fire https://abc11.com/post/fire-damages-helping-hand-mission-raleigh-rock-quarry-road/18664884/ Checked 2027-01-01: https://www.helpinghandmission.com/help",
+  "_if": {
+   "notes": "",
+   "hours": "Wednesday-Friday 10-1 pm",
+   "address": "623 Rock Quarry Rd., Raleigh, NC, 27610",
+   "phone": "(919) 829-8048",
+   "access": "",
+   "description": "Prepared Meal"
+  }
  },
  "The Nest - Beltline Center Wake Technical Community College|Raleigh": {
   "name": "Wake Tech – The Nest student food pantry (Beltline Center)",
@@ -2373,6 +2409,7 @@
   }
  },
  "Oxford House|Durham": {
+  "description": "Shared houses for people in recovery from alcohol or drug use. Residents run each house together, hold its offices for six months at a time, and take part in a recovery program. Anyone who uses alcohol or drugs again has to leave right away.",
   "cost": "unknown",
   "address": "",
   "phone": "(336) 840-5603",
@@ -3131,9 +3168,9 @@
   "hours": "Tue and Thu 1–1:45 pm, by appointment",
   "access": "For Wake County residents, once every three months. Call for an appointment. Bring proof that you live in the county, your photo ID, and one form of ID for each other person in your household.",
   "notes": "There are also free evening meals in the same building, Mon–Fri 4:30–5:30 pm.",
-  "url": "https://southernusa.salvationarmy.org/wake/food-pantry",
+  "url": "https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/hunger/",
   "checked": "2027-01-01",
-  "_why": "Checked 2027-01-01: https://southernusa.salvationarmy.org/wake/food-pantry",
+  "_why": "Checked 2027-01-01: https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/hunger/",
   "_if": {
    "hours": "Tuesday & Thursday 1pm-3pm",
    "address": "1863 Capital Blvd, Raleigh, NC 27604",
@@ -3290,6 +3327,165 @@
    "access": "",
    "description": "Food Pantry",
    "notes": ""
+  }
+ },
+ "Grace Christian Church|Raleigh": {
+  "access": "Drive-through only: stay in your car. The church asks you to register ahead on its website.",
+  "url": "https://www.gracechristianchurchnc.org/community-news",
+  "checked": "2027-01-01",
+  "unconfirmed": [
+   "hours"
+  ],
+  "_why": "Checked 2027-01-01: https://www.gracechristianchurchnc.org/community-news",
+  "_if": {
+   "hours": "4th Sat 9am-12pm quarterly ( Jan, April, July & Oct)",
+   "address": "7715 Louisburg Rd, Raleigh, NC 27616",
+   "phone": "(919) 878-8388",
+   "access": "",
+   "description": "Food Pantry"
+  }
+ },
+ "Oak City Baptist Church|Raleigh": {
+  "notes": "The church's website doesn't mention a pantry. If nobody answers the number above, try the church at (919) 839-5869.",
+  "_why": "Looked up, not confirmed 2027-01-01: https://oakcitybaptist.org/contact-us/",
+  "_if": {
+   "notes": ""
+  }
+ },
+ "Wilson Temple|Raleigh": {
+  "name": "Oberlin Road churches drive-through food pantry (Wilson Temple and others)",
+  "address": "St. John's Baptist Church, 1615A Oberlin Rd, Raleigh, NC 27608",
+  "hours": "3rd Sat 10 am–noon",
+  "access": "Drive-through",
+  "notes": "Six churches run this together. Wilson Temple used to have its own pantry on 2nd and 4th Saturdays; its website now lists only this one. The phone number is Wilson Temple's.",
+  "url": "https://wilsontempleumc.org/",
+  "checked": "2027-01-01",
+  "_why": "Checked 2027-01-01: https://wilsontempleumc.org/",
+  "_if": {
+   "hours": "2nd and 4th Saturdays, 11am -1pm; HOLIDAY CHANGES: December dates: 2nd and 3rd Saturdays",
+   "address": "1023 Oberlin Rd, Raleigh, NC 27605",
+   "phone": "(919) 828-9989",
+   "access": "",
+   "description": "Food Pantry",
+   "notes": ""
+  }
+ },
+ "Alliance of AIDS Services|Raleigh": {
+  "hours": "Tue–Thu, by appointment only",
+  "access": "For people living with HIV or at high risk of getting it, including people facing poverty, hunger, homelessness, substance use or interpersonal violence. You can get food once a month. Call for an appointment.",
+  "url": "https://www.aas-c.org/marketplace-pantry",
+  "checked": "2027-01-01",
+  "_why": "Checked 2027-01-01: https://www.aas-c.org/marketplace-pantry",
+  "_if": {
+   "hours": "TWTH 10:00 am - 3pm by appointment, Fridays Walk-ins accepted 10:00 am - 12:00 pm",
+   "address": "3109 Poplarwood Ct Ste 200, Raleigh, NC 27604",
+   "phone": "(919) 834-2437",
+   "access": "",
+   "description": "Food Pantry"
+  }
+ },
+ "Macedonia New Life|Raleigh": {
+  "hours": "Every Thu and 1st and 3rd Sat noon–1 pm; 5th Saturdays too, but call first",
+  "url": "https://www.macedonianewlife.org/",
+  "checked": "2027-01-01",
+  "_why": "Checked 2027-01-01: https://www.macedonianewlife.org/",
+  "_if": {
+   "hours": "Every Thursday from 12-1pm and 1st/3rd/5th Saturday from 12-1pm",
+   "address": "2004 Rock Quarry Rd, Raleigh, NC 27610",
+   "phone": "(919) 832-2784",
+   "access": "",
+   "description": "Food Pantry"
+  }
+ },
+ "Williams Grove Baptist Church|Raleigh": {
+  "url": "https://www.williamsgrovebaptist.org/ministries",
+  "checked": "2027-01-01",
+  "unconfirmed": [
+   "hours"
+  ],
+  "_why": "Checked 2027-01-01: https://www.williamsgrovebaptist.org/ministries",
+  "_if": {
+   "hours": "1st & 4th Sat 10:30 am - 12:30 pm",
+   "address": "735 Rock Quarry Rd, Raleigh, NC 27610",
+   "phone": "(919) 829-1282",
+   "access": "",
+   "description": "Food Pantry"
+  }
+ },
+ "The Ship Outreach & Comm Cntr|Raleigh": {
+  "notes": "Its website doesn't mention this 1st Saturday pantry. It does list weekly community meals and a low-cost grocery that gives out food vouchers, open Tue–Fri 10 am–5 pm and Sat 9 am–1 pm.",
+  "_why": "Looked up, not confirmed 2027-01-01: https://www.shipoutreach.org/programs/",
+  "_if": {
+   "notes": ""
+  }
+ },
+ "Juniper Level|Raleigh": {
+  "hours": "1st and 3rd Thu 9:30–11:30 am",
+  "phone": "(919) 779-6401",
+  "notes": "Call before coming on a 1st Thursday: the church calendar shows only the 3rd. The pantry's own number is (919) 522-8012. A produce truck also comes on the 3rd Monday at 9:30 am.",
+  "url": "https://juniperlevel.org/announcements",
+  "checked": "2027-01-01",
+  "_why": "Checked 2027-01-01: https://juniperlevel.org/announcements",
+  "_if": {
+   "hours": "1st & 3rd Thursday 9:30 am -11:30am",
+   "address": "9104 Sauls Rd, Raleigh, NC 27603",
+   "phone": "(919) 832-5435",
+   "access": "",
+   "description": "Food Pantry",
+   "notes": ""
+  }
+ },
+ "Comunidad Cristiana Hosanna|Raleigh": {
+  "notes": "The church's own number is (919) 834-4122, answered 10 am–2 pm. Its website doesn't mention a pantry.",
+  "_why": "Looked up, not confirmed 2027-01-01: http://www.comunidadch.org/pages.asp?pageid=109251",
+  "_if": {
+   "notes": ""
+  }
+ },
+ "North Haven Ministries Inc|Raleigh": {
+  "hours": "3rd Sat: register from 7:30 am, food given out 10–11 am",
+  "access": "Bring a valid ID that shows your current Wake County address. Only people who have registered are served.",
+  "notes": "There is also a free lunch and a health screening.",
+  "url": "https://northhavenministries.org/whatwedo",
+  "checked": "2027-01-01",
+  "_why": "Checked 2027-01-01: https://northhavenministries.org/whatwedo",
+  "_if": {
+   "hours": "3rd Sat 10 am - 11:00 am",
+   "address": "6620 Six Forks Rd, Raleigh, NC 27615",
+   "phone": "(919) 847-4291",
+   "access": "",
+   "description": "Food Pantry",
+   "notes": ""
+  }
+ },
+ "Fathers Forever|Raleigh": {
+  "address": "3029 Stony Brook Dr, Suite 105, Raleigh, NC 27604",
+  "hours": "Weekly; call for the day (phone answered Mon–Fri 9 am–5 pm)",
+  "url": "https://www.afatherforever.com/allprograms",
+  "checked": "2027-01-01",
+  "_why": "Checked 2027-01-01: https://www.afatherforever.com/allprograms",
+  "_if": {
+   "hours": "Mon - Fri 9:00 am - 5:00 pm",
+   "address": "3029 Stoneybrook Dr Ste 105, Raleigh, NC 27604",
+   "phone": "(919) 779-9905",
+   "access": "",
+   "description": "Food Pantry"
+  }
+ },
+ "Faith Missionary Baptist|Raleigh": {
+  "description": "Emergency food, mainly for children and seniors nearby",
+  "url": "https://faithmissionarybc.org/outreach-and-missionary",
+  "checked": "2027-01-01",
+  "unconfirmed": [
+   "hours"
+  ],
+  "_why": "Checked 2027-01-01: https://faithmissionarybc.org/outreach-and-missionary",
+  "_if": {
+   "hours": "1st & 3rd Wed 10:30-12:00 pm",
+   "address": "908 Suffolk Blvd, Raleigh, NC 27603",
+   "phone": "(919) 779-2509",
+   "access": "",
+   "description": "Food Pantry"
   }
  },
  "Orange County Department on Aging- Passmore Center|Hillsborough": {

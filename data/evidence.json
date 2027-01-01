@@ -147,6 +147,24 @@
    "quote": "Main Office Line & to make an appointment: (919) 250-3320"
   }
  ],
+ "Alliance of AIDS Services|Raleigh": [
+  {
+   "url": "https://www.aas-c.org/marketplace-pantry",
+   "quote": "Tues-Thurs: By Appointment Only"
+  },
+  {
+   "url": "https://www.aas-c.org/marketplace-pantry",
+   "quote": "To make an appointment, please call 919-834-2437"
+  },
+  {
+   "url": "https://www.aas-c.org/marketplace-pantry",
+   "quote": "3109 Poplarwood Ct. Suite 200 Raleigh, NC 27604"
+  },
+  {
+   "url": "https://www.aas-c.org/marketplace-pantry",
+   "quote": "serves People Living with HIV, and those at high risk for contracting HIV including individuals experiencing poverty, food insecurity, homelessness, substance use and interpersonal violence."
+  }
+ ],
  "Alliance of Disability Advocates (Center for Independent Living)|Raleigh": [
   {
    "url": "https://adanc.org/",
@@ -1013,12 +1031,6 @@
    "quote": "http://www.cirnc.org"
   }
  ],
- "Covenant Life Fellowship Church|Raleigh": [
-  {
-   "url": "https://covenantlf.org/location",
-   "quote": "(919) 810-4261"
-  }
- ],
  "Crabtree Valley Baptist Church|Raleigh": [
   {
    "url": "https://crabtreevalleybaptist.org/missions/hope-pantry/",
@@ -1863,7 +1875,33 @@
    "quote": "Supplies are not assured."
   }
  ],
+ "Faith Missionary Baptist|Raleigh": [
+  {
+   "url": "https://faithmissionarybc.org/outreach-and-missionary",
+   "quote": "The Food Ministry helps members and people in the community when financial struggles have left them in an emergency situation."
+  },
+  {
+   "url": "https://faithmissionarybc.org/contact-us",
+   "quote": "908 Suffolk Boulevard, Raleigh, NC, USA"
+  },
+  {
+   "url": "https://faithmissionarybc.org/contact-us",
+   "quote": "(919) 779-2509"
+  }
+ ],
  "Families Moving Forward|Durham": [
+  {
+   "url": "https://fmfnc.org/contact",
+   "quote": "Monday – Friday: 9AM – 6PM"
+  },
+  {
+   "url": "https://fmfnc.org/contact",
+   "quote": "Phone: (919) 683-5878"
+  },
+  {
+   "url": "https://fmfnc.org/contact",
+   "quote": "300 N Queen St, Durham, NC 27701"
+  },
   {
    "url": "https://fmfnc.org/eligibility",
    "quote": "go through a four-step process to be referred for shelter services:"
@@ -1885,6 +1923,24 @@
   {
    "url": "https://www.ccfhnc.org/programs/family-connects-durham/",
    "quote": "either by phone at 919-385-0777 or online"
+  }
+ ],
+ "Fathers Forever|Raleigh": [
+  {
+   "url": "https://www.afatherforever.com/contact",
+   "quote": "3029-105 Stony Brook Road."
+  },
+  {
+   "url": "https://www.afatherforever.com/contact",
+   "quote": "Main Office: (919) 779-9905"
+  },
+  {
+   "url": "https://www.afatherforever.com/allprograms",
+   "quote": "allows us to distribute food weekly to our clients, their children, and the community at large."
+  },
+  {
+   "url": "https://www.afatherforever.com/contact",
+   "quote": "You can also reach us by email or phone from 9 a.m. to 5 p.m. EST, Monday through Friday."
   }
  ],
  "Feed Durham|Durham": [
@@ -2365,6 +2421,24 @@
    "quote": "Riders can call 919-212-7005 to schedule a SmartRide NE trip."
   }
  ],
+ "Grace Christian Church|Raleigh": [
+  {
+   "url": "https://www.gracechristianchurchnc.org/community-news",
+   "quote": "Grace Christian Church, in partnership with the Foodbank of Central & Eastern North Carolina, seeks to serve the community as a distribution center. If you are in need, please register ahead of time so that your pick will go smoothly."
+  },
+  {
+   "url": "https://www.gracechristianchurchnc.org/community-news",
+   "quote": "Distribution Method: Drive-thru, no walk-ups. Please remain in your vehicle."
+  },
+  {
+   "url": "https://www.gracechristianchurchnc.org/contact",
+   "quote": "7715 Louisburg Rd"
+  },
+  {
+   "url": "https://www.gracechristianchurchnc.org/contact",
+   "quote": "Tel: 919-878-8388"
+  }
+ ],
  "Grace Outreach Ministry|Durham": [
   {
    "url": "https://www.endhungerdurham.org/food-pantries/",
@@ -2501,6 +2575,36 @@
   {
    "url": "https://orange.ces.ncsu.edu/foodsecurity/find-food-in-orange-county/",
    "quote": "Primarily Food Pantry; Limited Home Food Delivery"
+  },
+  {
+   "url": "http://jacksoncenter.info",
+   "quote": "919-960-1670"
+  }
+ ],
+ "Helping Hand Mission|Raleigh": [
+  {
+   "url": "https://helpinghandmission.com/help",
+   "quote": "After the March fire, repairs are about 87% complete."
+  },
+  {
+   "url": "https://helpinghandmission.com/help",
+   "quote": "Free groceries for families who need them."
+  },
+  {
+   "url": "https://helpinghandmission.com/help",
+   "quote": "Our programs are free of charge."
+  },
+  {
+   "url": "https://helpinghandmission.com/help",
+   "quote": "Children, teens, elders, people with disabilities, low-income families, people without a home and survivors of disasters."
+  },
+  {
+   "url": "https://helpinghandmission.com/help",
+   "quote": "(919) 829-8048"
+  },
+  {
+   "url": "https://helpinghandmission.com/help",
+   "quote": "623 Rock Quarry Road"
   }
  ],
  "Hillsborough Church of God – Food Pantry|Hillsborough": [
@@ -2877,6 +2981,28 @@
   {
    "url": "https://orange.ces.ncsu.edu/foodsecurity/find-food-in-orange-county/",
    "quote": "336-214-9273"
+  }
+ ],
+ "Juniper Level|Raleigh": [
+  {
+   "url": "https://juniperlevel.org/announcements",
+   "quote": "Food Pantry is held every 1st & 3rd Thursday of the Month from 9:30 am to 11:30 am."
+  },
+  {
+   "url": "https://juniperlevel.org/announcements",
+   "quote": "For more information, please contact Deacon Wilbert Clark at 919-522-8012."
+  },
+  {
+   "url": "https://juniperlevel.org/announcements",
+   "quote": "(919) 779-6401"
+  },
+  {
+   "url": "https://juniperlevel.org/announcements",
+   "quote": "9104 Sauls Rd, Raleigh, NC 27603"
+  },
+  {
+   "url": "https://juniperlevel.org/ministries",
+   "quote": "(free of charge)"
   }
  ],
  "Just A Clean House, Inc.|Durham": [
@@ -3261,6 +3387,16 @@
   {
    "url": "https://mapping.littlefreepantry.org/",
    "quote": "Saint Giles Presbyterian Church Little Free Pantry"
+  }
+ ],
+ "Macedonia New Life|Raleigh": [
+  {
+   "url": "https://www.macedonianewlife.org/ministries",
+   "quote": "2004 Rock Quarry Road"
+  },
+  {
+   "url": "https://www.macedonianewlife.org/ministries",
+   "quote": "Ph: 919-832-2784"
   }
  ],
  "Mariam Clinic|Cary": [
@@ -3945,6 +4081,20 @@
    "quote": "comuníquese al 919-856-2162, los martes de 1:00 a 7:00 p. m. o los jueves desde las 9:00 a. m. hasta las 12:00 del mediodía."
   }
  ],
+ "North Haven Ministries Inc|Raleigh": [
+  {
+   "url": "https://northhavenministries.org/whatwedo",
+   "quote": "On the 3rd Saturday of each month, we provide prayer and counseling, health screening, free lunch, and a grocery cart loaded with food for hundreds of needy guests."
+  },
+  {
+   "url": "https://northhavenministries.org/whatwedo",
+   "quote": "Registration starts at 7:30 AM and we serve registered guests from 10:00 AM to 11:00 AM. A valid ID showing your current Wake County address is required."
+  },
+  {
+   "url": "https://northhavenministries.org/whatwedo",
+   "quote": "6620 Six Forks Road"
+  }
+ ],
  "North Raleigh Ministries|Raleigh": [
   {
    "url": "https://northraleighministries.com/food-assistance/",
@@ -4029,6 +4179,42 @@
   {
    "url": "https://www.endhungerdurham.org/food-pantries/",
    "quote": "Stay in car, Drive-thru, Other requirements. Please call."
+  }
+ ],
+ "Oberlin Road churches drive-through food pantry (Wilson Temple and others)|Raleigh": [
+  {
+   "url": "https://www.whitememorial.org/event/oberlin-road-drive-through-food-pantry",
+   "quote": "Every 3rd Saturday of Every Month"
+  },
+  {
+   "url": "https://www.whitememorial.org/event/oberlin-road-drive-through-food-pantry",
+   "quote": "1615A Oberlin Road"
+  },
+  {
+   "url": "https://wilsontempleumc.org/",
+   "quote": "(919) 828-9989"
+  },
+  {
+   "url": "https://wilsontempleumc.org/",
+   "quote": "1023 Oberlin Road"
+  }
+ ],
+ "Open Door Church Food Pantry|Raleigh": [
+  {
+   "url": "https://opendoorlife.com/food-pantry",
+   "quote": "Hours of operation are Saturdays from 10:30am to noon, with check-in beginning at 10:00am."
+  },
+  {
+   "url": "https://opendoorlife.com/food-pantry",
+   "quote": "(919) 847-6969"
+  },
+  {
+   "url": "https://opendoorlife.com/food-pantry",
+   "quote": "9801 Durant Rd"
+  },
+  {
+   "url": "https://opendoorlife.com/food-pantry",
+   "quote": "Open Door Church's Food Pantry"
   }
  ],
  "Open Door Clinic (Urban Ministries of Wake County)|Raleigh": [
@@ -4645,14 +4831,6 @@
   {
    "url": "https://www.endhungerdurham.org/food-pantries/",
    "quote": "Thursday (2nd & 4th Thurs) | 4:30pm-6:00pm | 984-484-8475 | Stay in car, Drive-thru"
-  },
-  {
-   "url": "https://parktownfoodhub.org/contact-us",
-   "quote": "984-484-8475 (you're welcome to text us!)"
-  },
-  {
-   "url": "https://parktownfoodhub.org/contact-us",
-   "quote": "5123 Revere Road, Durham, North Carolina 27713"
   }
  ],
  "Parrish Manor – Raleigh Dream Center mobile pantry|Garner": [
@@ -4883,6 +5061,10 @@
   {
    "url": "https://www.pullen.org/partnerships-1",
    "quote": "Tuesday and Thursday afternoons. On these days from 1-2 pm, we provide a hot meal and warm hospitality."
+  },
+  {
+   "url": "https://www.pullen.org/volunteer-at-pullen",
+   "quote": "from 1-2 pm, we provide snack lunches and hospitality"
   },
   {
    "url": "https://www.pullen.org",
@@ -5213,27 +5395,27 @@
  ],
  "Salvation Army-Raleigh|Raleigh": [
   {
-   "url": "https://southernusa.salvationarmy.org/wake/food-pantry",
+   "url": "https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/hunger/",
    "quote": "Available Tuesdays & Thursdays 1 - 1:45 PM"
   },
   {
-   "url": "https://southernusa.salvationarmy.org/wake/food-pantry",
+   "url": "https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/hunger/",
    "quote": "To schedule an appointment, call 919-834-6733"
   },
   {
-   "url": "https://southernusa.salvationarmy.org/wake/food-pantry",
+   "url": "https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/hunger/",
    "quote": "1863 Capital Blvd. Raleigh NC 27604"
   },
   {
-   "url": "https://southernusa.salvationarmy.org/wake/food-pantry",
+   "url": "https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/hunger/",
    "quote": "Proof of Wake County residency"
   },
   {
-   "url": "https://southernusa.salvationarmy.org/wake/food-pantry",
+   "url": "https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/hunger/",
    "quote": "Photo I.D. for the applicant"
   },
   {
-   "url": "https://southernusa.salvationarmy.org/wake/food-pantry",
+   "url": "https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/hunger/",
    "quote": "One form of ID for any additional household members"
   }
  ],
@@ -5247,11 +5429,11 @@
    "quote": "Schedule: Friday 10:00 AM - 12:00 PM"
   },
   {
-   "url": "https://southernusa.salvationarmy.org/durham-orange-person/home",
+   "url": "https://www.salvationarmyusa.org/nc/durham/liberty-st-corps/",
    "quote": "Monday–Friday: 9:00 AM–3:00 PM; (Closed for lunch 12:00 PM–1:00 PM); Saturday-Sunday: Closed."
   },
   {
-   "url": "https://southernusa.salvationarmy.org/durham-orange-person/home",
+   "url": "https://www.salvationarmyusa.org/nc/durham/liberty-st-corps/",
    "quote": "+1 (919)688-7306"
   }
  ],
@@ -5283,6 +5465,28 @@
   {
    "url": "https://www.endhungerdurham.org/food-pantries/",
    "quote": "Thursday 11:00am-12:00pm 919-220-2896"
+  }
+ ],
+ "Senior PharmAssist|Durham": [
+  {
+   "url": "https://www.seniorpharmassist.org/our-services",
+   "quote": "The best way to receive any of our services is to call us to make an appointment: 919-688-4772"
+  },
+  {
+   "url": "https://www.seniorpharmassist.org/our-services",
+   "quote": "Direct financial assistance to help reduce medication costs for medicines on our"
+  },
+  {
+   "url": "https://www.seniorpharmassist.org/our-services",
+   "quote": "Any Medicare beneficiary living in Durham City or County."
+  },
+  {
+   "url": "https://www.seniorpharmassist.org/our-services",
+   "quote": "406 Rigsbee Ave, Suite 201 | Durham, NC 27701-2186"
+  },
+  {
+   "url": "https://www.seniorpharmassist.org/our-services",
+   "quote": "Tue 8:30am - 8pm"
   }
  ],
  "Shepherd's Table Soup Kitchen|Raleigh": [
@@ -5459,6 +5663,24 @@
    "quote": "608 Lions Club Road"
   }
  ],
+ "St. James Church|Raleigh": [
+  {
+   "url": "https://www.stjamesraleigh.org/food-pantry",
+   "quote": "Food Pantry Hours: Monday-Thursday 9:30am-1:30pm"
+  },
+  {
+   "url": "https://www.stjamesraleigh.org/food-pantry",
+   "quote": "3808 St. James Church Road, Raleigh, NC 27604"
+  },
+  {
+   "url": "https://www.stjamesraleigh.org/food-pantry",
+   "quote": "Phone: 919.876.5796"
+  },
+  {
+   "url": "https://www.stjamesraleigh.org/food-pantry",
+   "quote": "Bags of non-perishable food items are available for distribution during regular church office hours."
+  }
+ ],
  "St. John United Holy Church – Food Distribution|Chapel Hill": [
   {
    "url": "https://orange.ces.ncsu.edu/foodsecurity/find-food-in-orange-county/",
@@ -5474,14 +5696,6 @@
   }
  ],
  "St. Joseph AME Church|Durham": [
-  {
-   "url": "https://www.stjosephame.org/community-outreach",
-   "quote": "St. Joseph House provides clothing and food services to those in need in the local community every Wednesday between 2:00 - 3:00 PM. St. Joseph House is located adjacent to St. Joseph AME Church at 511 Nash Street."
-  },
-  {
-   "url": "https://www.stjosephame.org/community-outreach",
-   "quote": "2521 Fayetteville Street • Durham, NC 27707 • (919) 683-1379"
-  },
   {
    "url": "https://www.endhungerdurham.org/food-pantries/",
    "quote": "919-683-1379 Arrive early Clothes"
@@ -5519,6 +5733,24 @@
    "quote": "Seeds are available on a first-come basis"
   }
  ],
+ "State St. Community Church|Raleigh": [
+  {
+   "url": "https://statestreetcommunitychurch.org/outreach-2/",
+   "quote": "Our Food Pantry is open on the third Saturday of every month from 11:00 AM to 12:30 PM, serving the Southeast Raleigh community."
+  },
+  {
+   "url": "https://statestreetcommunitychurch.org/outreach-2/",
+   "quote": "you may call to schedule an appointment for pickup during the week."
+  },
+  {
+   "url": "https://statestreetcommunitychurch.org/outreach-2/",
+   "quote": "1200 S State St, Raleigh, NC 27610"
+  },
+  {
+   "url": "https://statestreetcommunitychurch.org/outreach-2/",
+   "quote": "(919) 828-3746"
+  }
+ ],
  "StepUp Durham – Job Readiness & Coaching|Durham": [
   {
    "url": "https://www.stepupdurham.org/step1",
@@ -5543,6 +5775,12 @@
   {
    "url": "https://raleighdreamcenter.org/resources/",
    "quote": "Stonecrest: 3982 Haresnipe Ct, Raleigh"
+  }
+ ],
+ "Sure Promise Christian Church|Raleigh": [
+  {
+   "url": "https://www.surepromisechurch.org/contact",
+   "quote": "Phone: (919) 890-5639"
   }
  ],
  "TROSA|Durham": [
@@ -6433,20 +6671,8 @@
    "quote": "Mondays: 3:30-5:30 PM"
   },
   {
-   "url": "https://wendellbaptistchurch.com/",
-   "quote": "Our food pantry is open on Monday afternoons from 3:30-5:30 pm."
-  },
-  {
    "url": "https://wendellbaptistchurch.com/food-pantry",
    "quote": "Pick up will be at Entrance A off N. Main Street, front parking lot of church."
-  },
-  {
-   "url": "https://wendellbaptistchurch.com/",
-   "quote": "3651 Wendell Boulevard, Wendell, North Carolina 27591"
-  },
-  {
-   "url": "https://wendellbaptistchurch.com/",
-   "quote": "Phone Number: 919-365-4631"
   },
   {
    "url": "https://wendellbaptistchurch.com/food-pantry",
@@ -6569,6 +6795,20 @@
   {
    "url": "https://whiterockbaptistchurch.org/emergency-assistance-ministry/",
    "quote": "A photo ID is required."
+  }
+ ],
+ "Williams Grove Baptist Church|Raleigh": [
+  {
+   "url": "https://www.williamsgrovebaptist.org/ministries",
+   "quote": "Food Bank Ministry"
+  },
+  {
+   "url": "https://www.williamsgrovebaptist.org/ministries",
+   "quote": "735 Rock Quarry Road"
+  },
+  {
+   "url": "https://www.williamsgrovebaptist.org/ministries",
+   "quote": "(919) 829 - 1282"
   }
  ],
  "With Love From Jesus Ministry|Raleigh": [
