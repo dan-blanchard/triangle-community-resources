@@ -49,10 +49,10 @@
   "url": "https://durhamcountylibrary.org/steam-services",
   "phone": "(919) 560-9321",
   "hours": "",
-  "access": "Library card holders (check with the Maker + STEAM desk)",
+  "access": "Durham County Library card holders with full privileges. Email first to set a pickup time during Innovation Lab hours.",
   "cost": "free",
   "source_url": "https://durhamcountylibrary.org/steam-services",
-  "notes": "The kit list wasn't spelled out on the page. Ask Maker + STEAM staff (Maker_STEAM@dconc.gov) what's available. A 2023 WRAL story also covered the library's tool lending and home-repair classes.",
+  "notes": "Email Maker_STEAM@dconc.gov to ask what's available. You can borrow two kits at a time for 21 days, with no renewals. Kits are listed at durhamcountylibrary.org/technology/steam-kits-for-checkout. A 2023 WRAL story also covered the library's tool lending and home-repair classes.",
   "checked": "2026-11-10"
  },
  {
@@ -72,8 +72,8 @@
   "access": "Check out through the library catalog with a library card",
   "cost": "free",
   "source_url": "https://chapelhillpubliclibrary.org/kits-tech",
-  "notes": "The page doesn't spell out eligibility. Call to ask about cards for non-residents.",
-  "checked": "2026-11-10"
+  "notes": "Library cards are free if you live in Orange County, pay property tax to Chapel Hill or the county, or study or work in Chapel Hill-Carrboro City Schools. Everyone else pays $65 a year.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Splat Space (Durham hackerspace)",
@@ -91,7 +91,7 @@
   "access": "Anyone can come to open house; no membership needed. To join, attend two events, then apply with two member sponsors.",
   "cost": "low_cost_membership",
   "source_url": "https://www.meetup.com/splatspace/",
-  "notes": "Active as of Nov 2026, with Saturday open houses and members-only Woodshop Wednesdays on Meetup. Meetup lists memberships at $60/mo full (24/7), $35/mo student and $25/mo associate (event access only).",
+  "notes": "Active as of Nov 2026, with Saturday open houses and members-only Woodshop Wednesdays on Meetup. Meetup lists memberships at $60/mo full (24/7), $35/mo student and $25/mo associate (use the space whenever a full member is there). Members must be 18 or older.",
   "checked": "2026-11-10"
  },
  {
@@ -106,9 +106,9 @@
   "address": "Main Library, 300 N. Roxboro St., Durham, NC 27701",
   "url": "https://durhamcountylibrary.org/steam-services",
   "phone": "(919) 560-9321",
-  "hours": "Typically Tue 1–5pm, Thu 10am–2pm, Fri 1–5pm, Sat 11am–1pm & 3–5pm (depends on staffing; call to confirm)",
-  "access": "Walk in during lab hours; some equipment needs a reservation. Staff help with basics but won't design your project.",
-  "cost": "free",
+  "hours": "Typically Tue 1–5pm, Wed 3–7pm, Thu 10am–2pm, Fri 1–5pm, Sat 11am–1pm & 3–5pm (depends on staffing; call to confirm)",
+  "access": "Walk in during lab hours, but the Cricut and laser cutter are by reservation only, after online training. Staff help with basics but won't design your project.",
+  "cost": "some_free",
   "source_url": "https://durhamcountylibrary.org/steam-services",
   "notes": "Using the space is free, but some equipment and materials have fees (non-refundable). Fees are listed per piece of equipment.",
   "checked": "2026-11-10"
@@ -124,12 +124,12 @@
   "description": "Digital creation and media-digitizing lab. iMacs have Adobe Creative Suite, Blender, Unity, Python, GarageBand and iMovie. There are cassette, record and VHS/miniDV/Hi8 players and photo scanners for digitizing old media. Free tech tutoring and workshops.",
   "address": "100 Library Dr. (lower level), Chapel Hill, NC 27514",
   "url": "https://chapelhillpubliclibrary.org/tech-lab",
-  "phone": "(919) 969-5105",
-  "hours": "During library hours (Mon, Tue, Thu 10am–8pm; Fri–Sun 10am–6pm; check site for Wednesday)",
+  "phone": "(919) 968-2777",
+  "hours": "During library hours (Mon–Thu 10am–8pm; Fri–Sun 10am–6pm)",
   "access": "Book one-on-one tech tutoring online (Spanish sessions available). Help with digitizing media needs a tutoring appointment.",
   "cost": "free",
   "source_url": "https://chapelhillpubliclibrary.org/tech-lab",
-  "notes": "Email techlab@chapelhillnc.gov. The phone number is the tech tutoring line.",
+  "notes": "Email techlab@chapelhillnc.gov. For free interpretation or translation help, call (919) 969-5105.",
   "checked": "2026-11-10"
  },
  {
@@ -144,7 +144,7 @@
   "address": "1612 Acadia St., Durham, NC",
   "url": "https://durhambikecoop.org/",
   "phone": "",
-  "hours": "Per calendar: DIY walk-ins Thu 6:30–8:30pm; 'Need Repair or Need Bike' Sun 3–5pm; other DIY nights and Saturday sessions vary",
+  "hours": "DIY walk-ins Thu 6:30–8:30pm, no sign-up. Guided repairs and beginner sessions are by sign-up on some Tuesdays and Saturdays. The Sunday 'Need Repair or Need Bike' sessions aren't on the January 2027 calendar, so check before you go.",
   "access": "Mostly scheduled sessions; sign up on the co-op's Corsizio calendar. Some sessions fill up or have waitlists.",
   "cost": "low_cost_membership",
   "source_url": "https://durhambikecoop.corsizio.com/",
@@ -168,7 +168,7 @@
   "cost": "free",
   "source_url": "https://raleighcommunitykickstand.org/",
   "notes": "Fiscally sponsored by Oaks & Spokes. Optional donations (~$5 for parts, $20 for a light, $25 for a lock) via Venmo @communitykickstand. Shop storage space address isn't published.",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "ReCYCLEry NC (with Triangle Free Bike Repair)",
@@ -240,7 +240,7 @@
   "access": "Any community member; no UNC affiliation or OneCard required. Up to 5 envelopes.",
   "cost": "free",
   "source_url": "https://guides.lib.unc.edu/library-makerspace/seed-library",
-  "notes": "Guide last updated Jan 30, 2026. The page doesn't give the MakerSpace's building, so check before going.",
+  "notes": "Guide last updated Jan 30, 2026. The MakerSpace is in room 130, on the entrance level of the Undergraduate Library.",
   "checked": "2026-11-10"
  },
  {
@@ -254,11 +254,11 @@
   "address": "Main Library, 137 West Margaret Lane, Hillsborough, NC 27278",
   "url": "https://orangecountync.librarycalendar.com/event/main-library-seed-share-29415",
   "phone": "(919) 245-2525",
-  "hours": "Mid-February through May (2026 season), while supplies last",
+  "hours": "The 2026 season has ended. It usually runs mid-February through May, while supplies last.",
   "access": "Walk in; one packet per month",
   "cost": "free",
   "source_url": "https://orangecountync.librarycalendar.com/event/main-library-seed-share-29415",
-  "notes": "Supported by a Hillsborough Garden Club grant. Seasonal; check for the 2027 season.",
+  "notes": "Supported by a Hillsborough Garden Club grant. 2027 dates aren't posted yet, so call before going.",
   "checked": "2026-11-10"
  },
  {
@@ -324,15 +324,15 @@
    "Food"
   ],
   "org_type": "faith_based",
-  "description": "Volunteer-run organic garden at Apex UMC that grows produce for local food banks (4,800+ lbs donated in a recent year), with pollinator gardens and hands-on sustainability education. Volunteers and teens earning service hours are welcome.",
+  "description": "Volunteer-run organic garden sponsored by Apex UMC that grows produce for local food banks (4,800+ lbs donated in a recent year), with pollinator gardens and hands-on sustainability education. Volunteers and teens earning service hours are welcome.",
   "address": "3109 Tingen Rd., Apex, NC 27502",
   "url": "https://simplegiftsgarden.org/",
   "phone": "(919) 616-6659",
-  "hours": "Saturdays 9am–12pm, early March through late November",
+  "hours": "Saturday mornings March through Thanksgiving, Tuesday evenings during daylight saving time, and Thursday mornings June–September. See the website for times.",
   "access": "Sign up for workdays through the garden's SignUpGenius; drop-ins during Saturday hours",
-  "cost": "free",
+  "cost": "some_free",
   "source_url": "https://simplegiftsgarden.org/",
-  "notes": "Email info@simplegiftsgarden.org. Annual spring open house (Apr 18, 2026). Memberships exist, but fees aren't listed.",
+  "notes": "Email info@simplegiftsgarden.org. Membership is $20 per household per year, with full and partial scholarships. You don't need to join to volunteer, but you must sign a waiver.",
   "checked": "2026-11-10"
  },
  {
@@ -371,7 +371,7 @@
   "cost": "pay_what_you_can",
   "source_url": "https://foodshuttle.org/grow",
   "notes": "Individuals pay what they can for the first box ($25 minimum; full cost $200/bed). Nonprofits and schools pay $150/bed.",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Society of St. Andrew – Triangle Gleaning Network",
@@ -514,6 +514,12 @@
  },
  {
   "name": "Circular Triangle – Clothing Swaps & Mending Circles",
+  "upcoming": [
+   {"date": "2027-01-10", "text": "Durham clothing swap, DSSOLVR, 2–4 pm"},
+   {"date": "2027-01-17", "text": "Hillsborough mending circle, Thread Your Path, 2–4 pm"},
+   {"date": "2027-02-20", "text": "Raleigh clothing swap, RUMAH, 1230 Green St, 2–4 pm"},
+   {"date": "2027-02-21", "text": "Hillsborough mending circle, Thread Your Path, 2–4 pm"}
+  ],
   "city": "Triangle-wide",
   "categories": [
    "Free Stuff",
@@ -525,11 +531,11 @@
   "address": "",
   "url": "https://circulartriangle.org/events",
   "phone": "",
-  "hours": "Recurring: Durham swaps about monthly at DSSOLVR, 630 Rigsbee Ave. (Sundays 2–4pm). Hillsborough mending circles at Thread Your Path, 220 S. Churton St. Other swaps at Durham and Chapel Hill libraries.",
+  "hours": "Recurring: Durham swaps about every other month at DSSOLVR, 630 Rigsbee Ave. (Sundays 2–4pm). Hillsborough mending circles at Thread Your Path, 220 S. Churton St. Other swaps at Durham and Chapel Hill libraries.",
   "access": "Open to all; you don't have to bring anything to take something",
   "cost": "free",
   "source_url": "https://circulartriangle.org/events",
-  "notes": "Check the events page for dates. Its bimonthly Raleigh swaps at RUMAH ended in Aug 2026 because RUMAH is moving.",
+  "notes": "Check the events page for dates. Bring no more than two bags of clean clothes to the Durham swap.",
   "checked": "2026-11-10"
  },
  {
@@ -620,14 +626,14 @@
   ],
   "org_type": "mutual_aid",
   "description": "Community and social center (a sober space) for Raleigh-area mutual aid. Hosts skill-shares, workshops, clothing swaps and mending circles. Serves as a donation collection point, resource distribution center and home base for local collectives.",
-  "address": "415 Hillsborough St, Suite 101, Raleigh, NC 27603",
+  "address": "1230 Green St, Raleigh, NC 27603",
   "url": "https://raleighunitedmutualaidhub.substack.com",
   "phone": "",
   "hours": "",
   "access": "Open to all; check social media for events",
   "cost": "free",
-  "source_url": "https://www.visitraleigh.com/listing/raleigh-united-mutual-aid-hub/78229/",
-  "notes": "Email contact.rumah@gmail.com; Instagram/Facebook @raleighunitedmutualaidhub. Circular Triangle said in Aug 2026 that RUMAH is moving. Confirm the location before visiting.",
+  "source_url": "https://raleighunitedmutualaidhub.substack.com/about",
+  "notes": "Email contact.rumah@gmail.com; Instagram/Facebook @raleighunitedmutualaidhub. It moved from Hillsborough St. to Green St. in September 2026. Check the events calendar before you go.",
   "checked": "2026-11-10"
  },
  {
@@ -692,7 +698,10 @@
  {
   "name": "Repair Café NC",
   "upcoming": [
-   {"date": "2027-01-09", "text": "Cary: Kirk of Kildaire Presbyterian, 200 High Meadow Dr."}
+   {"date": "2027-01-09", "text": "Cary: Kirk of Kildaire Presbyterian, 200 High Meadow Dr."},
+   {"date": "2027-02-06", "text": "Chapel Hill: Seymour Center"},
+   {"date": "2027-03-13", "text": "Hillsborough: Whitted Building"},
+   {"date": "2027-04-03", "text": "North Raleigh United Methodist Church"}
   ],
   "city": "Triangle-wide",
   "categories": [
@@ -704,7 +713,7 @@
   "url": "https://repaircafenc.org/upcoming-events/",
   "phone": "",
   "hours": "Pop-up events a few Saturdays a year, usually 1–5 pm (last check-in 3:30 pm); see the events page for dates and places",
-  "access": "Open to the public; bring your broken item",
+  "access": "Open to the public; bring one broken item per visit",
   "cost": "free",
   "source_url": "https://repaircafenc.org/upcoming-events/",
   "notes": "Past events were held at the Whitted Human Services Center in Hillsborough, the Seymour Center in Chapel Hill and in Durham. Some locations don't take CRT TVs, weapons, gas engines, microwaves or compressed-gas items. Contact info@repaircafenc.org; Facebook /RepairCafeNC.",

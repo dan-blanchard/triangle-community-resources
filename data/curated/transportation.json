@@ -44,14 +44,14 @@
   "org_type": "public",
   "description": "Raleigh's city buses charge $1.25 a ride or $2.50 for a day pass; reduced fare is $0.60 a ride. Several groups ride free or at half fare.",
   "address": "",
-  "url": "https://goraleigh.org/fares",
+  "url": "https://goraleigh.org/fare-faqs/",
   "phone": "919-485-7433 (919-485-RIDE)",
   "hours": "",
-  "access": "Free: seniors 65+ with a valid ID; youth 13–18 enrolled in Youth GoPass; children 12 and under with an adult; adults 19–64 on Medicaid or SNAP/EBT or with household income under $35,000 (Transit Assistance Pass). Half fare: people with a disability (GoRaleigh RF ID card) and Medicare card holders.",
+  "access": "Free after you sign up for a GoPass benefit code: seniors 65+; youth 13–18; children 12 and under with an adult; adults 19–64 on Medicaid or SNAP/EBT or with household income under $35,000 (Transit Assistance Pass). Half fare: people with a disability (GoRaleigh RF ID card) and Medicare card holders.",
   "cost": "some_free",
-  "source_url": "https://goraleigh.org/fares",
+  "source_url": "https://goraleigh.org/fare-faqs/",
   "checked": "2026-11-10",
-  "notes": "Medicare card holders get a reduced-fare ID at the GoRaleigh Station information booth. Other passes are set up online through GoTriangle and the Umo app. Without a pass: one ride $1.25, day pass $2.50, 7-day pass $12, 31-day pass $40 (reduced: $0.60 / $1.25 / $6 / $20). Free for seniors, youth, kids and income-qualified adults (TAP card); others pay $1.25 a ride or $0.60 reduced."
+  "notes": "Medicare card holders get a reduced-fare ID at the GoRaleigh Station information booth. Other passes are set up online through GoTriangle and the Umo app. Without a smartphone you need a GoPass Umo card ($5 in person, $6 by mail). Without a pass: one ride $1.25, day pass $2.50, 7-day pass $12, 31-day pass $40 (reduced: $0.60 / $1.25 / $6 / $20). Free for seniors, youth, kids and income-qualified adults (TAP card); others pay $1.25 a ride or $0.60 reduced."
  },
  {
   "name": "GoCary – fare-free buses",
@@ -62,12 +62,12 @@
   "org_type": "public",
   "description": "All GoCary fixed-route buses in Cary are fare-free through June 30, 2027.",
   "address": "",
-  "url": "https://gocary.org/fares-passes-gocary",
+  "url": "https://gocary.org/fares-and-passes-gocary/",
   "phone": "919-485-7433 (919-485-RIDE)",
   "hours": "",
   "access": "Open to everyone; no pass needed.",
   "cost": "free",
-  "source_url": "https://gocary.org/fares-passes-gocary",
+  "source_url": "https://gocary.org/fares-and-passes-gocary/",
   "checked": "2026-11-10",
   "notes": "GoCary's Ticket Assistance Program helps Cary residents on Medicaid, SSI or SNAP with Door to Door fares; email BetterTransit@GoCary.org."
  },
@@ -80,14 +80,14 @@
   "org_type": "public",
   "description": "Shared-ride, reservation-based van service for people whose disability keeps them from using the bus, and for Cary residents 60 and older. Since April 18, 2026 it also provides ADA paratransit along GoApex Route 1 in Apex.",
   "address": "",
-  "url": "https://gocary.org/about-gocary-door-door-service",
+  "url": "https://gocary.org/about-gocary-door-to-door-service/",
   "phone": "919-481-2020 (reservations: option 3)",
   "hours": "Reservations 7:30 a.m.–4:30 p.m. daily",
-  "access": "Must apply and be approved first; a professional must sign part of the application and decisions take up to 21 days. For people with a disability who can't use fixed-route buses, or Cary residents 60+. Book at least 1 day ahead. Apex riders: ADA trips within 3/4 mile of the GoCary routes and GoApex Route 1, booked 1–7 days ahead.",
+  "access": "Must apply and be approved first; if you qualify through a disability, a health care professional must fill out Part C, and decisions take up to 21 days. For people with a disability who can't use fixed-route buses, or Cary residents 60+. Book at least 1 day ahead. Apex riders: ADA trips within 3/4 mile of the GoCary routes and GoApex Route 1, booked 1–7 days ahead.",
   "cost": "some_free",
-  "source_url": "https://gocary.org/fares-passes-gocary",
-  "checked": "2026-11-10",
-  "notes": "Tier 1 trips (ADA and senior trips within 3/4 mile of GoCary bus routes) are free through June 30, 2027. Tier 2 trips elsewhere in Cary cost $4. Tier 3 medical, education and work trips outside Cary are $6 to Apex or Morrisville; other fares vary. Personal care attendants ride free. People living outside Cary should call GoWake Access at 919-212-7005. Apex details: https://apexnc.org/1703 Trips near bus routes are free for now; other Cary trips $4; medical trips to other towns $6-9."
+  "source_url": "https://gocary.org/fares-and-passes-gocary/",
+  "checked": "2027-01-01",
+  "notes": "Tier 1 trips (ADA and senior trips within 3/4 mile of GoCary bus routes) are free through June 30, 2027. Tier 2 trips elsewhere in Cary cost $4. Tier 3 trips outside Cary are for medical appointments only: $6 to Apex or Morrisville, $7–9 to Raleigh, $8 to Durham, $9 to Chapel Hill. Personal care attendants ride free. People living outside Cary should call GoWake Access at 919-212-7005. Apex details: https://apexnc.org/1703 Trips near bus routes are free for now; other Cary trips $4; medical trips to other towns $6-9."
  },
  {
   "name": "GoRaleigh Access (ADA paratransit)",
@@ -122,7 +122,7 @@
   "access": "Wake, Durham and Orange residents whose disability keeps them from using GoTriangle buses. Trips must start and end within 3/4 mile of an all-day GoTriangle route.",
   "cost": "low_cost_membership",
   "source_url": "https://gotriangle.org/access",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "$5 per one-way trip; a 10-ride punch pass is $50 and a monthly pass is $160. Cash must be exact. Children 12 and under ride free. $5 per one-way trip; 10-ride pass $50; monthly pass $160. Children 12 and under ride free."
  },
  {
@@ -140,7 +140,7 @@
   "access": "Wake County residents who are 60+, have a disability, need rides to work or job interviews, live in or travel to a rural zone, or are on Medicaid. General-public riders call the day before. Medicaid riders book at least 3 business days ahead, or 5 for trips out of county. Have both addresses ready.",
   "cost": "some_free",
   "source_url": "https://www.wake.gov/departments-government/social-services/programs-services/gowake-access-transportation",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Medicaid rides to Medicaid-approved appointments are free; proof of the appointment is required. Gas cards are available for Medicaid trips of 5+ miles one way and must be picked up. Other trips cost $2 within one town or $4 between towns. Non-Medicaid trips depend on space and are first-come, first-served. Chemo and dialysis riders get rides on most holidays. Medicaid walk-in at 220 Swinburne St.: Mon–Thu 9–10:45 a.m. and 2–3:45 p.m., Fri 9–10:45 a.m. Medicaid medical rides are free; other trips cost $2 within a town or $4 between towns."
  },
  {
@@ -154,8 +154,8 @@
   "address": "",
   "url": "https://www.wake.gov/departments-government/social-services/programs-services/gowake-smartride-ne",
   "phone": "919-212-7005",
-  "hours": "",
-  "access": "Open to the general public. Middle and high school students must register with a parent's or guardian's contact information.",
+  "hours": "Mon–Fri 6 am–7 pm",
+  "access": "Open to the general public. Anyone under 18 riding without a guardian must be registered and show ID.",
   "cost": "free",
   "source_url": "https://www.wake.gov/departments-government/social-services/programs-services/gowake-smartride-ne",
   "checked": "2026-11-10",
@@ -177,7 +177,7 @@
   "cost": "free",
   "source_url": "https://www.fuquay-varina.org/508/MicroLinkBus",
   "checked": "2026-11-10",
-  "notes": "The Town of Fuquay-Varina says it is fare-free through January 2027. Request rides in the MicroLink app or by phone. The service area includes Rex Hospital in Holly Springs. GoRaleigh info: https://goraleigh.org/MicroLink"
+  "notes": "The Town of Fuquay-Varina says it is currently fare-free. Request rides in the MicroLink app or by phone. The service area includes Rex Hospital in Holly Springs. GoRaleigh info: https://goraleigh.org/MicroLink"
  },
  {
   "name": "GoRaleigh MicroLink – Rolesville (on-demand rides)",
@@ -212,8 +212,8 @@
   "access": "Open to residents, commuters and visitors. Riders 13+; children 12 and under ride with someone 16 or older and need their own car seat. One companion per booking.",
   "cost": "free",
   "source_url": "https://www.morrisvillenc.gov/Our-Community/Morrisville-Smart-Shuttle",
-  "checked": "2026-11-10",
-  "notes": "Rides are booked only in the Morrisville Smart Shuttle app (phone or desktop). Since November 7, 2026, two wheelchair-accessible minivans run during all service hours. No pets."
+  "checked": "2027-01-01",
+  "notes": "Rides are booked only in the Morrisville Smart Shuttle app (phone or desktop). The town's new wheelchair-accessible minivans are delayed, with no start date yet. No pets."
  },
  {
   "name": "Go Wake Forest microtransit & Reduced Fare Program",
@@ -227,11 +227,11 @@
   "url": "https://www.wakeforestnc.gov/node/6819",
   "phone": "984-342-2319",
   "hours": "Mon–Thu 6 a.m.–9:30 p.m.; Fri 6 a.m.–10:30 p.m.; Sat 8 a.m.–10:30 p.m.; Sun 7 a.m.–7 p.m.",
-  "access": "Open to the public. Reduced fare is for people 65+, people with a mobility-limiting disability, or those enrolled in certain income-based programs (households at or below 50% of the Wake County median income). Children 12 and under ride free. Rides can't be booked ahead.",
+  "access": "Open to the public. Reduced fare is for people 65+, people with a mobility-limiting disability, or those enrolled in certain income-based programs (households at or below 50% of the Wake County median income). Children 12 and under ride free and must be with an adult. Rides can't be booked ahead.",
   "cost": "some_free",
   "source_url": "https://www.wakeforestnc.gov/node/9405",
-  "checked": "2026-11-10",
-  "notes": "Book in the Go Wake Forest app or call 984-342-2319. Apply for reduced fare online or at Town Hall (301 S. Brooks St.); fares can also be paid there. An ADA-accessible van is always in service. The town's own paratransit ended in October 2024; eligible riders can book GoRaleigh Access (919-996-3459) for trips to Raleigh. Kids 12 and under ride free; reduced fare is half price ($1.25–$2.25) for seniors, people with disabilities and income-qualified riders."
+  "checked": "2027-01-01",
+  "notes": "Each additional passenger costs $1.25. Book in the Go Wake Forest app or call 984-342-2319. Apply for reduced fare online or at Town Hall (301 S. Brooks St.); fares can also be paid there. An ADA-accessible van is always in service. The town's own paratransit ended in October 2024; eligible riders can book GoRaleigh Access (919-996-3459) for trips to Raleigh. Kids 12 and under ride free; reduced fare is half price ($1.25–$2.25) for seniors, people with disabilities and income-qualified riders."
  },
  {
   "name": "GoDurham Connect (free on-demand rides in North & East Durham)",
@@ -248,7 +248,7 @@
   "access": "Open to anyone; no qualifications. The trip must start and end in a zone. Riders 12+ may ride alone; younger children need an adult and children under 8 need a car seat. Limit of 60 free rides a month.",
   "cost": "free",
   "source_url": "https://godurhamaccess.org/godurham-connect",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Book by phone, or in the GoDurham ACCESS app or web portal, for the next available ride or up to 3 days ahead. Be ready 15 minutes early. Five or more no-shows or late cancellations in a month can lead to a suspension. Transfer points: Olympic Ave. at Roxboro Rd. (North); Hardee St. at Benning St. and Taylor St. at Driver St. (East)."
  },
  {
@@ -258,7 +258,7 @@
    "Transportation"
   ],
   "org_type": "public",
-  "description": "Door-to-door ADA paratransit in Durham city limits for people whose disability keeps them from using GoDurham buses. Approved riders also qualify for regional trips around the Triangle.",
+  "description": "Curb-to-curb ADA paratransit (door-to-door if you ask) in Durham city limits for people whose disability keeps them from using GoDurham buses. Approved riders also qualify for regional trips around the Triangle.",
   "address": "1911 Fay St., Durham, NC 27704",
   "url": "https://godurhamaccess.org/godurham-access-ada-paratransit",
   "phone": "919-560-1551",
@@ -266,7 +266,7 @@
   "access": "Durham city residents with a disability that keeps them from using fixed-route buses. Two-part application (you plus a doctor or health care provider) and an in-person assessment; review takes up to 21 days. Trips must be within 3/4 mile of a GoDurham stop. Book 1 to 14 days ahead.",
   "cost": "free",
   "source_url": "https://godurhamaccess.org/godurham-access-ada-paratransit",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Fare-free through June 2027. Apply online or call 919-560-1551 for a paper application. Book by phone, app or web portal; trips are first-come, first-served."
  },
  {
@@ -284,8 +284,8 @@
   "access": "Durham County residents who have a disability, are 60+, are 'transportation disadvantaged', or live in a rural part of the county. You must apply first; reviews take about 3 business days. Book 1 to 14 days ahead.",
   "cost": "free",
   "source_url": "https://godurhamaccess.org/durham-county-access",
-  "checked": "2026-11-10",
-  "notes": "Apply online, or call 919-560-1551 to get a paper application in English or Spanish. Book by phone, app or web portal; cancel at least 1 hour ahead (option 2). The site banner says 'GoDurham ACCESS remains fare-free until June 2027'; call to confirm whether that covers county ACCESS trips."
+  "checked": "2027-01-01",
+  "notes": "Apply online, or call 919-560-1551 to get a paper application in English or Spanish. Book by phone, app or web portal; cancel at least 1 hour ahead (option 2). Free to ride until June 30, 2027."
  },
  {
   "name": "Durham County DSS – Medicaid transportation",
@@ -303,7 +303,7 @@
   "access": "Active Medicaid and a phone assessment by a DSS worker. Covers trips in Durham County, Brier Creek and Chapel Hill; other trips need special approval.",
   "cost": "free",
   "source_url": "https://dconc.gov/county-departments/departments-f-z/social-services/aging-and-adult-services/non-emergency-medicaid-transportation",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Call 919-560-8607 for the assessment and to schedule. Per NC Medicaid, the county DSS handles NC Medicaid Direct members; members of a health plan (such as Healthy Blue or Alliance) call their plan instead (see the NC Medicaid NEMT entry)."
  },
  {
@@ -322,7 +322,7 @@
   "access": "Registered Lincoln patients who live in Durham County, have no transportation and can't afford public transit. Request at least 48 hours ahead.",
   "cost": "",
   "source_url": "https://lincolnchc.org/supportive-service/",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Call 919-956-4000 to request a ride 48 hours ahead."
  },
  {
@@ -338,7 +338,7 @@
   "url": "https://www.agingforwarddurham.org/",
   "phone": "919-489-2217",
   "hours": "Mon–Fri 8 a.m.–5 p.m., depending on volunteer availability",
-  "access": "Seniors living independently in Durham County north of I-85 who no longer drive or can't drive to an appointment. Must be able to walk; can't take wheelchair users or rides to procedures after which you can't walk. Up to two family members or caregivers may ride along.",
+  "access": "People 65 or older living independently in Durham County north of I-85 who no longer drive or can't drive to an appointment. Must be able to walk; can't take wheelchair users or rides to procedures after which you can't walk. Up to two family members or caregivers may ride along.",
   "cost": "free",
   "source_url": "https://www.agingforwarddurham.org/faq",
   "checked": "2026-11-10",
@@ -360,7 +360,7 @@
   "cost": "free",
   "source_url": "https://orangecountync.gov/261/Transportation",
   "checked": "2026-11-10",
-  "notes": "Fixed routes went fare-free in January 2026 as a one-year pilot. The county still lists them as free and hasn't announced that fares are coming back. Older adults who need rides while an application is pending can call the Department on Aging at 919-717-1853. OCPT OnDemand app available."
+  "notes": "Fixed routes went fare-free in January 2026 as a one-year pilot. The county still lists them as free and hasn't announced that fares are coming back. Older adults who need rides while an application is pending can call the Department on Aging at 919-717-1853. Same-day OCPT OnDemand rides cost $5 each way (no cash); book in the OnDemand app or at 919-245-2004."
  },
  {
   "name": "Orange County Public Transportation – Demand Response (rural, senior, disability & work rides)",
@@ -373,8 +373,8 @@
   "address": "606 NC 86, Hillsborough, NC 27278",
   "url": "https://orangecountync.gov/1316/Demand-Response-Services",
   "phone": "919-245-2008; TDD/TTY 919-644-3045",
-  "hours": "",
-  "access": "Residents travelling to or from a rural part of Orange County, older adults and people with disabilities, and DSS Work First / workforce clients or job seekers. You must first send in a Client Certification / Service Request form; processing takes about a month (21 business days).",
+  "hours": "Rides weekdays 6:30 am–4:30 pm; reservations Mon–Fri 8 am–3 pm",
+  "access": "Book at least two business days and up to seven days ahead. Residents travelling to or from a rural part of Orange County, older adults and people with disabilities, and DSS Work First / workforce clients or job seekers. You must first send in a Client Certification / Service Request form; processing takes about a month (21 business days).",
   "cost": "some_free",
   "source_url": "https://orangecountync.gov/1316/Demand-Response-Services",
   "checked": "2026-11-10",
@@ -450,7 +450,7 @@
   "access": "Open to all seniors. No reservations; seats are first-come, first-served.",
   "cost": "free",
   "source_url": "https://www.chapelhillnc.gov/Transportation-and-Parking/EZ-Rider/Senior-Shuttle",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Curb-to-curb; up to 4 bags. A schedule PDF is on the page."
  },
  {
@@ -468,8 +468,8 @@
   "access": "Anyone who lives in Chatham County; no referral or application needed. Book In-County rides 48 hours ahead (Monday trips by noon Thursday, Tuesday trips by noon Friday). Transit On Demand is same-day and booked only in the online Trip Portal.",
   "cost": "low_cost_membership",
   "source_url": "https://chathamtransit.org/faqs/",
-  "checked": "2026-11-10",
-  "notes": "Fares go by distance, each way: $2 (0–3 mi), $3 (3.1–5), $4 (5.1–7), $5 (7.1–10), $7 (10.1–13), up to $13 (25.1–27 mi). Pay when boarding; drivers can't make change. Children under 13 ride free with a parent, and one aide or attendant rides free. Out-of-county medical trips are arranged case by case. Transit On Demand in Pittsboro runs Mon–Wed 6 a.m.–6 p.m., Thu 6 a.m.–9 p.m., Fri 6 a.m.–10 p.m., Sat 11 a.m.–10 p.m., Sun 1–6 p.m. In Siler City it runs Mon–Fri 7 a.m.–7 p.m. and costs $5 a ride. Fares by distance, $2 to $13 each way; children under 13 with a parent and one aide ride free."
+  "checked": "2027-01-01",
+  "notes": "Fares go by distance, each way: $2 (0–3 mi), $3 (3.1–5), $4 (5.1–7), $5 (7.1–10), $7 (10.1–13), up to $13 (25.1–27 mi). Pay when boarding; drivers can't make change. Children under 13 ride free with a parent, and one aide or attendant rides free. Out-of-county trips are charged at full cost, which is more than these fares; people 60+ or with a qualifying disability can apply to pay less. Transit On Demand in Pittsboro runs Mon–Wed 6 a.m.–6 p.m., Thu 6 a.m.–9 p.m., Fri 6 a.m.–10 p.m., Sat 11 a.m.–10 p.m., Sun 1–6 p.m. In Siler City it runs Mon–Fri 7 a.m.–7 p.m. and costs $5 a ride. Fares by distance, $2 to $13 each way; children under 13 with a parent and one aide ride free."
  },
  {
   "name": "NC Medicaid – free rides to medical appointments (NEMT)",
@@ -502,11 +502,11 @@
   "url": "https://volunteercaregiving.org/programs/",
   "phone": "919-460-0567",
   "hours": "",
-  "access": "Older adults and adults with disabilities in Wake County. Enroll first through a phone assessment with staff. Must be able to get in and out of a car on your own; canes, walkers and portable oxygen are OK, wheelchairs are not. Book at least 7 days ahead; 1 round trip per week.",
+  "access": "Wake County residents 65+, or 18–64 with a disability. There is a 10-month wait list if you live in Raleigh, Wake Forest, Rolesville, Zebulon, Wendell, Knightdale or Garner. No rides for surgery, sedation, dialysis or chemotherapy, and people on Medicaid can't use it for medical appointments (GoWake Access gives them free rides). Enroll first through a phone assessment with staff. Must be able to get in and out of a car on your own; canes, walkers and portable oxygen are OK, wheelchairs are not. Book at least 7 days ahead; 1 round trip per week.",
   "cost": "free",
   "source_url": "https://volunteercaregiving.org/programs/",
-  "checked": "2026-11-11",
-  "notes": "Call 919-460-0567 to ask for help and enroll. The Center says all its services are free. It is not a general transportation company, and volunteers vary from ride to ride."
+  "checked": "2027-01-01",
+  "notes": "Call 919-460-0567 to ask for help and enroll; you or a health care professional must call, since family members can't refer someone. The Center says all its services are free. It is not a general transportation company, and volunteers vary from ride to ride."
  },
  {
   "name": "American Cancer Society Road To Recovery (free rides to cancer treatment)",
@@ -524,7 +524,7 @@
   "access": "Patients going to a cancer-related medical appointment. A caregiver may need to come along if the patient can't walk without help or is under 18. Call several business days ahead.",
   "cost": "free",
   "source_url": "https://www.cancer.org/support-programs-and-services/road-to-recovery.html",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Call 1-800-227-2345 to check whether rides are available in your area and to book. Availability depends on local volunteer drivers."
  },
  {

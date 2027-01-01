@@ -54,7 +54,7 @@
   "access": "Join through their Signal chats or contact form. No public distribution hub; food is routed through partner groups.",
   "cost": "free",
   "source_url": "https://trianglemutualaid.org/",
-  "notes": "The site says TMA cannot respond directly to individual food requests. Current drop-off points and needs lists are posted on its Instagram.",
+  "notes": "Current drop-off points and needs lists are posted on its Instagram.",
   "checked": "2026-11-10"
  },
  {
@@ -142,7 +142,7 @@
   "address": "IFC Commons, 110 W. Main St, Carrboro, NC 27510",
   "url": "https://www.ifcweb.org/programs/community-kitchen/",
   "phone": "(919) 929-6380 x2000",
-  "hours": "Lunch Mon–Fri 11:15 am–12:30 pm and Sat, Sun & holidays 11:15 am–noon; dinner Mon–Fri 5–5:45 pm",
+  "hours": "Lunch Mon–Fri 11:15 am–12:30 pm and Sat, Sun & holidays 11:15 am–noon; dinner Mon–Fri 5–5:45 pm (no dinner on IFC holidays)",
   "access": "No questions asked; open to anyone",
   "cost": "free",
   "source_url": "https://www.ifcweb.org/programs/community-kitchen/",
@@ -179,11 +179,11 @@
    "Clothing & Household"
   ],
   "org_type": "nonprofit",
-  "description": "No-charge drop-in center with showers, lockers, phones, internet, free Wi-Fi, printers, blankets and clothing vouchers. You can use it as a mailing address. Staff help with getting ID, jobs, housing and medical referrals.",
+  "description": "No-charge drop-in center with showers, lockers, phones, internet, free Wi-Fi, printers, blankets and clothing vouchers. You can use it as a mailing address. A UNC Family Medicine drop-in clinic runs here Tuesdays 10 am–2 pm. Staff help with getting ID, jobs, housing and medical referrals.",
   "address": "IFC Commons, 110 W. Main St, Carrboro, NC 27510",
   "url": "https://www.ifcweb.org/programs/community-navigation/",
   "phone": "(919) 929-6380 x2025",
-  "hours": "Mon–Fri 10 am–6 pm (Thursday hours unclear on IFC's page; call to check). Closed IFC holidays.",
+  "hours": "Mon–Fri 10 am–6 pm, except closed Thu 2–5 pm. Closed IFC holidays.",
   "access": "Drop-in, no charge",
   "cost": "free",
   "source_url": "https://www.ifcweb.org/programs/community-navigation/",
@@ -201,8 +201,8 @@
   "address": "1315 Martin Luther King Jr. Blvd, Chapel Hill, NC 27514",
   "url": "https://www.ifcweb.org/programs/community-house/",
   "phone": "(919) 929-6380 x3000 (cold-weather beds); Housing Helpline (919) 245-2655 (regular beds)",
-  "hours": "Mon–Fri 4 pm–8 am; open 24 hours Sat, Sun and holidays",
-  "access": "Regular beds are by referral through the Orange County Housing Helpline. For cold-weather beds, call IFC directly.",
+  "hours": "Mon–Fri 4 pm–8 am; open 24 hours Sat, Sun and holidays. Cold-weather guests arrive 6–8 pm and leave by 8 am.",
+  "access": "Regular beds are by referral through the Orange County Housing Helpline. For a cold-weather bed, call (919) 929-6380 x3000 from 4 pm each day, November 2 to March 31.",
   "cost": "free",
   "source_url": "https://www.ifcweb.org/programs/community-house/",
   "notes": "Open to admitted residents only. For a regular bed, call the Helpline early; Orange County has no same-day shelter except in cold weather. No pets, including in the cold-weather beds. Service and support animals may be allowed. For a support animal, a letter from a doctor or therapist is enough proof, and it doesn't need special training. Animals should be 35 pounds or less, vaccinated and treated for fleas and ticks. You bring food and bedding and stay with the animal at all times. IFC says it works with people's circumstances, so call and ask.",
@@ -220,8 +220,8 @@
   "address": "2505 Homestead Rd, Chapel Hill, NC 27516",
   "url": "https://www.ifcweb.org/programs/homestart/",
   "phone": "(919) 929-6380 x4000 (cold-weather beds); Housing Helpline (919) 245-2655 (regular beds)",
-  "hours": "",
-  "access": "Regular beds are by referral through the Orange County Housing Helpline. For cold-weather beds, call IFC.",
+  "hours": "Cold-weather guests arrive 6–8 pm and leave by 8 am. Eat dinner before you come.",
+  "access": "Regular beds are by referral through the Orange County Housing Helpline. For a cold-weather bed, call (919) 929-6380 x4000 from 8 am each day, November 2 to March 31.",
   "cost": "free",
   "source_url": "https://www.ifcweb.org/programs/homestart/",
   "notes": "No pets, including in the cold-weather beds. Service and support animals may be allowed. For a support animal, a letter from a doctor or therapist is enough proof, and it doesn't need special training. Animals should be 35 pounds or less, vaccinated and treated for fleas and ticks. You bring food and bedding and stay with the animal at all times. IFC says it works with people's circumstances, so call and ask.",
@@ -279,7 +279,7 @@
   "url": "https://communityempowermentfund.org/",
   "phone": "(919) 200-0233",
   "hours": "Mon, Tue & Thu 10:30 am–12:30 pm & 1:30–4:30 pm; Wed 10:30 am–12:30 pm & 1:30–2:30 pm; closed Fri",
-  "access": "Free membership. Contact info@communityempowermentfund.org.",
+  "access": "Free membership. New members join a wait-list for orientation online or by calling (919) 200-0233. Email info@communityempowermentfund.org.",
   "cost": "free",
   "source_url": "https://communityempowermentfund.org/",
   "notes": "The Chapel Hill office moved to Carrboro in July 2025. The first-time homebuyer program is paused.",
@@ -312,13 +312,13 @@
   "org_type": "community_org",
   "description": "Free student-run dental clinic at the UNC School of Dentistry.",
   "address": "UNC School of Dentistry, 101 Manning Dr, Chapel Hill, NC 27514",
-  "url": "https://www.med.unc.edu/shac/programs/medical-clinic/",
-  "phone": "",
-  "hours": "Select Wednesdays, 6–9 pm",
-  "access": "Walk-in lottery; appointments can't be booked through the medical clinic form",
+  "url": "https://www.med.unc.edu/shac/programs/dental-clinic/",
+  "phone": "(984) 999-1654 (voicemail)",
+  "hours": "Select Wednesdays, 6–9 pm, by appointment only",
+  "access": "Not taking new patients right now. When it is, new patients join through an online interest form. No insurance or income requirements.",
   "cost": "free",
-  "source_url": "https://www.med.unc.edu/shac/programs/medical-clinic/",
-  "notes": "SHAC's site gives two addresses for the dental school: 101 Manning Dr and 120 Dental Cir (Tarrson Hall). Confirm before going.",
+  "source_url": "https://www.med.unc.edu/shac/programs/dental-clinic/",
+  "notes": "The clinic is on the ground floor of Tarrson Hall. In pain? Call UNC dental Urgent Care at (919) 537-3855, Mon–Fri 8 am–5 pm.",
   "checked": "2026-11-10"
  },
  {
@@ -332,7 +332,7 @@
   "address": "IFC Commons, 110 W. Main St, Carrboro, NC 27510",
   "url": "https://med.unc.edu/shac/programs/syringe-services-program",
   "phone": "",
-  "hours": "IFC Carrboro: Mon & Wed 4–5:45 pm. SHAC Dental Clinic (Tarrson Hall, 120 Dental Cir, Chapel Hill): Wed 5:30–8 pm",
+  "hours": "IFC Carrboro: Mon & Wed 4–5:45 pm. SHAC Dental Clinic (Tarrson Hall, 120 Dental Cir, Chapel Hill): Wed 5:30–8 pm, only on select Wednesdays when the dental clinic runs",
   "access": "Free, no questions asked",
   "cost": "free",
   "source_url": "https://med.unc.edu/shac/programs/syringe-services-program",
@@ -387,7 +387,7 @@
   "url": "https://orangecountync.gov/1780/Overdose-Prevention",
   "phone": "(919) 245-2400 (press 2)",
   "hours": "",
-  "access": "Free. The county's 2024 flyer says to call ahead for an appointment.",
+  "access": "Free. For syringes, no appointment or sign-up is needed: ask at the front desk of either clinic, and you don't have to return used ones. Call with questions about naloxone kits.",
   "cost": "free",
   "source_url": "https://orangecountync.gov/1780/Overdose-Prevention",
   "notes": "Per the county's July 2024 harm-reduction flyer, also available at the Whitted Building, 300 W. Tryon St, Hillsborough. That flyer also lists free Narcan vending machines in the lobbies of Southern Human Services and the Orange County Detention Center (1200 US 70 W, Hillsborough). Vending locations were not reconfirmed in 2025–26.",
@@ -409,8 +409,8 @@
   "access": "Adults 18+. Accepts Medicaid Standard and Tailored Plans and uninsured NC residents. Call for bed availability.",
   "cost": "sliding_scale",
   "source_url": "https://freedomhouserecovery.org/services/facility-based-crisis/",
-  "notes": "Freedom House Mobile Crisis Team: (866) 275-9552. Outpatient clinic and admin offices are at 104 New Stateside Dr, Bldg 102 (Mon–Fri 8:30 am–5 pm, (919) 942-2803). Cost for uninsured clients isn't stated, so cost is recorded as sliding scale.",
-  "checked": "2026-11-10"
+  "notes": "Freedom House Mobile Crisis Team: (866) 275-9552. Outpatient clinic: 104 New Stateside Dr, Building 104, Mon–Fri 8:30 am–5 pm (closed 12:30–1 pm), (833) 800-1505, option 2. Freedom House has a sliding fee scale for people at or below 200% of the poverty level; ask how it applies to a crisis stay.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Compass Center for Women and Families",
@@ -448,7 +448,7 @@
   "access": "Free and confidential. Ages 13–17 served, but ongoing services need parental consent.",
   "cost": "free",
   "source_url": "https://ocrcc.org/get-help/helpline/",
-  "notes": "Second office at 210 Cornelius St, Hillsborough. The site still shows an old COVID office-closure notice; call before visiting in person.",
+  "notes": "Offices: Chapel Hill Tue–Fri 9 am–4 pm; 210 Cornelius St, Hillsborough, Mon–Thu 9 am–4 pm. The site still shows an old COVID office-closure notice, so call before visiting in person.",
   "checked": "2026-11-10"
  },
  {
@@ -476,7 +476,7 @@
    "Food"
   ],
   "org_type": "nonprofit",
-  "description": "Choice-style pantry that works like a grocery store: free groceries, fresh produce, frozen foods and proteins, about a week of food per visit. Friday is drive-through, and grocery delivery is available.",
+  "description": "Choice-style pantry that works like a grocery store: free groceries, fresh produce, frozen foods and proteins, about a week of food per visit. Friday is drive-through, and there is limited home delivery for Chatham residents with a medical condition, a disability or no transportation.",
   "address": "40 Camp Dr, Pittsboro, NC 27312",
   "url": "https://www.corafoodpantry.org/",
   "phone": "(919) 542-5020",
@@ -484,7 +484,7 @@
   "access": "Free groceries for anyone in need of food; up to two visits a month",
   "cost": "free",
   "source_url": "https://www.corafoodpantry.org/how-we-serve/choice-food-pantries/",
-  "notes": "Check-in requirements aren't spelled out on the site, so call ahead. It also runs a Siler City pantry, a Mobile Market and kids' programs (SNACK!, CORApacks). A Feed-Well community fridge is on site.",
+  "notes": "You don't need a referral or documents. It also runs a Siler City pantry, a Mobile Market and kids' programs (SNACK!, CORApacks). A Feed-Well community fridge is on site.",
   "checked": "2026-11-10"
  },
  {
@@ -518,10 +518,10 @@
   "url": "https://www.tablenc.org/request-food/",
   "phone": "(919) 636-4860",
   "hours": "Deliveries Tue, Wed or Thu depending on neighborhood",
-  "access": "Request food through the simple, confidential online form",
+  "access": "Families with children from birth through age 20 living in Orange County. No proof of income or immigration status needed. Apply with the online form. There is a wait list, which TABLE said in February 2026 can take 6 to 8 months.",
   "cost": "free",
   "source_url": "https://www.tablenc.org/request-food/",
-  "notes": "Eligibility isn't spelled out on the site. A Town of Chapel Hill flyer describes TABLE as serving families with children in Chapel Hill-Carrboro City Schools. Email info@tablenc.org.",
+  "notes": "Email info@tablenc.org.",
   "checked": "2026-11-10"
  },
  {
@@ -533,15 +533,15 @@
   ],
   "org_type": "community_org",
   "description": "Neighborhood-powered food drive group running a monthly client-choice pantry with fresh food and produce for families with kids. It also stocks about 15 community pantries a month and provides school snacks.",
-  "address": "",
+  "address": "202 S. Greensboro St, Carrboro, NC 27510",
   "url": "https://chapelhill.porchcommunities.org/",
-  "phone": "",
+  "phone": "(919) 338-9505 (call or text)",
   "hours": "",
-  "access": "Families are mostly referred by Chapel Hill-Carrboro City Schools social workers",
+  "access": "Any family with at least one child in the Chapel Hill-Carrboro City Schools district that has trouble affording groceries. Apply online yourself with the shared PORCH and TABLE form at volunteer.tablenc.org/universal-registration, or ask a school social worker. Enrolled families book a time each month to shop or pick up curbside.",
   "cost": "free",
-  "source_url": "https://orange.ces.ncsu.edu/2025/09/porchchapelhillcarrboro/",
-  "notes": "The facility is in Carrboro, but no public street address is posted (mailing address PO Box 16363, Chapel Hill 27516). Email chc@porchcommunities.org. Self-referral isn't confirmed; ask a school social worker.",
-  "checked": "2026-11-10"
+  "source_url": "https://chapelhill.porchcommunities.org/food-for-families-food-assistance-program",
+  "notes": "Park behind the building and enter at the front. Mailing address: PO Box 16363, Chapel Hill 27516. Email chc@porchcommunities.org.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Orange Congregations in Mission (OCIM)",
@@ -555,11 +555,11 @@
   "address": "300 Millstone Dr, Hillsborough, NC 27278",
   "url": "https://www.ocimnc.org/",
   "phone": "(919) 732-6194",
-  "hours": "Office Mon–Fri 9 am–5 pm; thrift shop Tue–Sat 9 am–2 pm",
-  "access": "Call ahead about pantry access. No religious participation required per available sources.",
+  "hours": "Office Mon–Fri 9 am–5 pm (food pickup ends at 4:30 pm); thrift shop Tue–Sat 9 am–2 pm",
+  "access": "The pantry needs a referral from county Social Services, the Health Department (WIC), an Orange County Schools social worker, a mental health case manager or an OCIM member church. No religious participation required per available sources.",
   "cost": "free",
   "source_url": "https://orange.ces.ncsu.edu/2025/09/ocim",
-  "notes": "A 2023 county guide said the pantry was by DSS referral (ext. 18), so confirm by phone. The thrift shop sells goods; it is not free.",
+  "notes": "The thrift shop sells goods; it is not free.",
   "checked": "2026-11-10"
  },
  {
@@ -569,16 +569,16 @@
    "Food"
   ],
   "org_type": "community_org",
-  "description": "Dollar-for-dollar match on SNAP/EBT and NC Farmers Market Nutrition Program benefits (WIC and Senior FMNP) for fresh local food. NC eWIC is accepted.",
+  "description": "Dollar-for-dollar match on SNAP/EBT and NC Farmers Market Nutrition Program benefits (WIC and Senior FMNP) for fresh local food. Families with eWIC can get cash matched.",
   "address": "301 W. Main St, Carrboro, NC 27510",
   "url": "https://www.carrborofarmersmarket.com/",
   "phone": "(919) 280-3326",
-  "hours": "Saturdays 9 am–noon year-round; Wednesdays 3–5 pm in season",
+  "hours": "Saturdays 7 am–noon April–October, 9 am–noon November–March; Wednesdays 3–6 pm April–October",
   "access": "Bring your EBT/WIC card to the market info booth",
   "cost": "free",
   "source_url": "https://www.carrborofarmersmarket.com/",
-  "notes": "The match itself is free; you spend benefits to receive it. Free alternatives are listed above.",
-  "checked": "2026-11-10"
+  "notes": "The match is capped at $25 per customer per visit. The match itself is free; you spend benefits to receive it. Free alternatives are listed above.",
+  "checked": "2027-01-01"
  },
  {
   "name": "El Centro Hispano – Carrboro office",
@@ -594,9 +594,9 @@
   "phone": "(919) 945-0132",
   "hours": "",
   "access": "",
-  "cost": "free",
+  "cost": "",
   "source_url": "https://elcentronc.org/",
-  "notes": "The homepage lists Education & Workforce, Community Assistance and Legal Information but not current Carrboro hours or which immigration services are offered. A 2024 brochure mentions immigration help and know-your-rights workshops. Call first.",
+  "notes": "The homepage lists Education & Workforce, Community Assistance and Legal Information but not current Carrboro hours or which immigration services are offered. A 2025 program list includes legal preparedness forums and clinics, citizenship classes and help with the N-400 citizenship application. Call first to ask about services and any fees.",
   "checked": "2026-11-10"
  },
  {
@@ -611,8 +611,8 @@
   "address": "",
   "url": "https://www.legalaidnc.org/",
   "phone": "1-866-219-5262 (1-866-219-LANC)",
-  "hours": "Helpline Mon–Fri 8:30 am–4 pm",
-  "access": "Apply by phone; online intake (JusticeHub) was down for maintenance when checked",
+  "hours": "Helpline Mon–Fri 9 am–3 pm",
+  "access": "Apply by phone, or online through JusticeHub at legalaidnc.org/justicehub",
   "cost": "free",
   "source_url": "https://www.legalaidnc.org/",
   "notes": "Statewide. Eligibility isn't stated on the homepage, so the helpline screens callers. For eviction court help in Orange County, also try the Orange County Housing Helpline.",
@@ -645,16 +645,16 @@
    "Make & Fix"
   ],
   "org_type": "public",
-  "description": "Free computers, printing and study rooms. The Tech Lab has Macs, creative software and equipment to digitize tapes and records, with free one-on-one tech tutoring (Spanish available). You can borrow tech kits such as Chromebooks, cameras, microphones and projectors, plus kids' nature and sensory kits.",
+  "description": "Free computers, scanning and study rooms; printing costs 15¢ a page in black and white, 50¢ in color. The Tech Lab has Macs, creative software and equipment to digitize tapes and records, with free one-on-one tech tutoring (Spanish available). You can borrow tech kits such as Chromebooks, cameras, microphones and projectors, plus kids' nature and sensory kits.",
   "address": "100 Library Dr, Chapel Hill, NC 27514",
   "url": "https://www.chapelhillpubliclibrary.org/",
   "phone": "(919) 968-2777",
   "hours": "Mon–Thu 10 am–8 pm; Fri–Sun 10 am–6 pm (holiday closures vary)",
-  "access": "Open to all; borrowing requires a library card",
+  "access": "Open to all. Borrowing needs a library card, which is free if you live or pay property tax in Orange County or are a Chapel Hill-Carrboro City Schools student or employee. Everyone else pays $65 a year.",
   "cost": "free",
   "source_url": "https://www.chapelhillpubliclibrary.org/visit-us",
-  "notes": "Served by Chapel Hill Transit routes CL and D. Kit list: chapelhillpubliclibrary.org/kits-tech. Card eligibility rules were not checked.",
-  "checked": "2026-11-10"
+  "notes": "Served by Chapel Hill Transit routes CL and D. Kit list: chapelhillpubliclibrary.org/kits-tech.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Orange County Public Library – Main Library (Seed Share and hotspots)",
@@ -673,8 +673,8 @@
   "access": "Library card needed to borrow; Seed Share is free while supplies last",
   "cost": "free",
   "source_url": "https://orangecountync.gov/1145/Books-DVDs-Hotspots-and-More",
-  "notes": "Seed Share 2026 details: orangecountync.librarycalendar.com/event/main-library-seed-share-29415. Fees apply only to damaged or misused hotspots.",
-  "checked": "2026-11-10"
+  "notes": "The 2026 Seed Share has ended; check the library calendar for 2027 dates. Fees apply for lost or damaged items, such as $150 for a Kindle.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Orange County Public Library – Southern Branch (Drakeford Library Complex)",
@@ -710,7 +710,7 @@
   "access": "Open to local residents. Check out in person at the community center front desk; sign a waiver. Up to two items at a time for one week, first come, first served. Return to the same site in the original box.",
   "cost": "free",
   "source_url": "https://orange.ces.ncsu.edu/2025/09/borrowingkitchen/",
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "notes": "Pilot program. Call before visiting, since front desk hours may differ from the Extension office."
  },
  {
@@ -728,7 +728,7 @@
   "access": "Open to local residents. Check out in person at the community center front desk; sign a waiver. Up to two items at a time for one week, first come, first served. Return to the same site in the original box.",
   "cost": "free",
   "source_url": "https://orange.ces.ncsu.edu/2025/09/borrowingkitchen/",
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "notes": "Pilot program. Call before visiting, since front desk hours may differ from the Extension office."
  }
 ]

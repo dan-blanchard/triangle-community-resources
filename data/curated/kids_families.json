@@ -72,7 +72,7 @@
     "access": "Chatham County children from birth until their 5th birthday. Register online (imaginationlibrary.com/usa/affiliate/NCPCCHATHAMCO/) or with the printable form. Register at least 10 weeks before the child turns 5.",
     "cost": "free",
     "source_url": "https://chathamkids.org/families/imagination-library/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Funded by the NC Legislature and local partners. Main office: (919) 542-7449."
   },
   {
@@ -110,7 +110,7 @@
     "access": "Chatham County families with young children. Families can call themselves or search for child care online. Ch.A.M.P.S. is for Chatham families in need; call for an appointment.",
     "cost": "free",
     "source_url": "https://chathamkids.org/families/findcare/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Ch.A.M.P.S. contact: Steffanny Dubon, bilingual family outreach coordinator, (919) 246-8802 (chathamkids.org/chathams-assistance-for-maternal-and-pediatric-supplies-ch-a-m-p-s/). The partnership is also an official car seat checking station, by appointment at its office; the page doesn't state a cost. Main line (919) 542-7449."
   },
   {
@@ -128,7 +128,7 @@
     "access": "Parents and caregivers of children from birth to 5 who don't attend preschool or child care.",
     "cost": "free",
     "source_url": "https://chathamkids.org/families/kaleidoscope-play-and-learn/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Also meets Thursdays 10–11:30am at Wren Memorial Library in Siler City and Fridays 10–11:30am at Goldston Library. Contact: Jennifer Wood, (919) 548-3382."
   },
   {
@@ -147,7 +147,7 @@
     "access": "Scholarships: Durham or Orange County families with children from birth to 5. Each parent must need full-time care (usually 30+ hours of work or school a week) and be under the income limit (e.g. family of 3: Durham $93,598, Orange $130,715). Families are screened, then invited to apply. The waitlist is ranked by income per family member, with priority for homelessness and teen parents.",
     "cost": "sliding_scale",
     "source_url": "https://www.earlyyearsnc.org/programs/child-care-scholarship-program/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Scholarship line: toll-free 855-EARLY-ED (855-327-5933), familyscholarship@earlyyearsnc.org. Spanish-speaking staff available. Durham office: 1201 S. Briggs Ave., Suite 200, Durham 27703. Main line (919) 967-3272. Child care referrals: earlyyearsnc.org/programs/ccrr/; the page doesn't state whether referrals are free."
   },
   {
@@ -166,8 +166,8 @@
     "access": "All Durham County parents of newborns up to 12 weeks old, regardless of income. No charge. Nurses do not ask about or report residency status. If your baby was born outside Durham, sign up online or by phone.",
     "cost": "free",
     "source_url": "https://www.ccfhnc.org/programs/family-connects-durham/",
-    "checked": "2026-11-10",
-    "notes": "Formerly Durham Connects. Run by the Center for Child & Family Health with Duke, the Durham County Health Department and Durham County DSS. Spanish-speaking nurses or an in-person interpreter are available. Sign up at ccfhnc.org/fcd-sign-up/."
+    "checked": "2027-01-01",
+    "notes": "Formerly Durham Connects. Run by the Center for Child & Family Health with Duke, the Durham County Health Department and Durham County DSS. Some nurses speak Spanish. If no nurse speaks your language, someone at home would need to interpret. Sign up at ccfhnc.org/fcd-sign-up/."
   },
   {
     "name": "Kramden Institute – Free Computers for Students & Low-Cost Computers",
@@ -184,9 +184,9 @@
     "phone": "(919) 293-1133",
     "hours": "",
     "access": "Students: grades K–12 without consistent access to a working home computer. A parent or educator can apply online in English or Spanish; one computer per household; typical wait 2–4 weeks. Adults: below 200% of the poverty level or enrolled in SNAP, Medicaid, disability or similar benefits, with proof of eligibility; wait about 4–8 weeks. Pickup in Durham only, no shipping.",
-    "cost": "free",
+    "cost": "some_free",
     "source_url": "https://kramden.org/kramden-tech-scholars/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Applications for the student and low-income adult programs are closed until January 11, 2027. Adult program: kramden.org/get-tech/computers-for-low-income-adults/. Community sales are open to the public, one Thursday a month, 4–5pm (dates: kramden.org/community-sales-ebay/). Email info@kramden.org."
   },
   {
@@ -206,7 +206,7 @@
     "cost": "low_cost_membership",
     "source_url": "https://www.kidznotes.org/future-students",
     "checked": "2026-11-10",
-    "notes": "New students can only register at certain times; check the Nucleo page for spring-semester registration. Optional electives cost $25. Kidznotes also runs the Mozart violin program for 1st–2nd graders at partner schools, with priority for families eligible for free or reduced lunch. Office: 1309 Halley St., Durham."
+    "notes": "Winter classes begin in January 2027, and the registration form is on the Nucleo page. Optional electives cost $25. Kidznotes also runs the Mozart violin program for 1st–2nd graders at partner schools, with priority for families eligible for free or reduced lunch. Office: 1309 Halley St., Durham."
   },
   {
     "name": "Boys & Girls Clubs of Wake County – Raleigh Clubs",
@@ -237,11 +237,11 @@
     "address": "1320 Shepard School Rd., Zebulon, NC 27597",
     "url": "https://wakejohnstonbgc.org/the-zebulon-boys-girls-club/",
     "phone": "(919) 404-1087",
-    "hours": "Mon–Fri 2:30–8pm during the school year; teacher workdays 8am–6pm",
-    "access": "Youth ages 6–18. Membership is $7.50 a year.",
+    "hours": "Mon–Fri 2:30–8pm during the school year; teacher workdays 8am–6pm; summer Mon–Fri 7:30am–6pm",
+    "access": "New members must be 6–14; current members can renew each year until they finish high school. Membership is $7.50 a year.",
     "cost": "low_cost_membership",
     "source_url": "https://wakejohnstonbgc.org/the-zebulon-boys-girls-club/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "The $7.50 annual fee is listed on wakejohnstonbgc.org."
   },
   {
@@ -256,10 +256,10 @@
     "url": "https://wakejohnstonbgc.org/wake-forest-boys-girls-club/",
     "phone": "(919) 556-7266",
     "hours": "Mon–Fri 2:30–8pm during the school year; teacher workdays 8am–6pm",
-    "access": "Youth ages 6–18. Membership is $7.50 a year.",
+    "access": "New members must be 6–14; current members can renew each year until they finish high school. Membership is $7.50 a year.",
     "cost": "low_cost_membership",
     "source_url": "https://wakejohnstonbgc.org/wake-forest-boys-girls-club/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "The $7.50 annual fee is listed on wakejohnstonbgc.org."
   },
   {
@@ -273,12 +273,12 @@
     "address": "1010 Martin Luther King Jr. Pkwy., Suite 300, Durham, NC 27713",
     "url": "https://www.bgcdoc.org/join/",
     "phone": "(919) 687-4517",
-    "hours": "Weekdays during the school year (after school)",
-    "access": "Youth ages 6–18; 18-year-olds must still be in high school. Durham membership is $10 a year. Apply with the 2026–27 paper application (English or Spanish) and attach the child's last report card.",
+    "hours": "School year: Durham Mon–Fri 2–6 pm; Chapel Hill Mon–Fri 2:30–6 pm",
+    "access": "Youth ages 6–18; 18-year-olds must still be in high school. Durham membership is $10 a year. Apply with the 2026–27 paper application (English or Spanish). Durham takes applications in person only; Chapel Hill also needs the child's latest report card.",
     "cost": "low_cost_membership",
     "source_url": "https://www.bgcdoc.org/join/",
     "checked": "2026-11-10",
-    "notes": "Optional school-bus pickup to the Durham club costs extra ($130 per child, per the application). The Chapel Hill club is at 505 Craig St. (Craig Gomains), Chapel Hill 27516; its application doesn't state the fee, so call to confirm."
+    "notes": "Optional school-bus pickup to the Durham club costs extra ($130 per child, per the application). The Chapel Hill club is at 505 Craig St. (Craig Gomains), Chapel Hill 27516. It has no membership fee; call (984) 999-4484. Summer camp costs extra at both clubs."
   },
   {
     "name": "Museum of Life and Science – Durham Community Days (free admission)",
