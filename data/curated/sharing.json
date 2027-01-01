@@ -410,7 +410,8 @@
   "cost": "free",
   "source_url": "https://triangleonthecheap.com/durham-really-really-free-market/",
   "notes": "Check Instagram for cancellations and time changes.",
-  "checked": "2026-11-10"
+  "checked": "2026-11-10",
+  "unconfirmed": ["all"]
  },
  {
   "name": "Raleigh Really Really Free Market",
@@ -510,7 +511,8 @@
   "cost": "free",
   "source_url": "https://triangleonthecheap.com/free-markets-in-the-triangle/",
   "notes": "No organizer social account was listed, so the URL is the roundup page.",
-  "checked": "2026-11-10"
+  "checked": "2026-11-10",
+  "unconfirmed": ["all"]
  },
  {
   "name": "Circular Triangle – Clothing Swaps & Mending Circles",
@@ -556,7 +558,8 @@
   "cost": "free",
   "source_url": "https://www.wunc.org/show/due-south/2025-05-22/durham-community-fridges",
   "notes": "WUNC (May 2025) lists this as a current site. The address comes from INDY Week coverage. Durham Community Fridges posts fridge contents and location updates on Instagram.",
-  "checked": "2026-11-10"
+  "checked": "2026-11-10",
+  "unconfirmed": ["hours"]
  },
  {
   "name": "Durham Community Fridge – Braggtown Baptist Church",
@@ -576,7 +579,8 @@
   "cost": "free",
   "source_url": "https://www.wunc.org/show/due-south/2025-05-22/durham-community-fridges",
   "notes": "WUNC (May 2025) lists this as a current site. The address and 24/7 access come from the Durham Community Food Resources list.",
-  "checked": "2026-11-10"
+  "checked": "2026-11-10",
+  "unconfirmed": ["hours"]
  },
  {
   "name": "Durham Community Fridge – The Scrap Exchange (Lakewood)",
@@ -596,7 +600,8 @@
   "cost": "free",
   "source_url": "https://www.wunc.org/show/due-south/2025-05-22/durham-community-fridges",
   "notes": "The Scrap Exchange itself is a nonprofit creative reuse center (reuse store and thrift, Tue–Sun 10:30am–6pm, (919) 200-0151) that sells low-cost craft and building materials. It isn't free, so it has no separate entry.",
-  "checked": "2026-11-10"
+  "checked": "2026-11-10",
+  "unconfirmed": ["hours"]
  },
  {
   "name": "Little Free Pantry / Mini Pantry Map",

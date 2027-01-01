@@ -258,6 +258,7 @@
     "cost": "low_cost_membership",
     "source_url": "https://dconc.gov/DurhamCo-News/rabies-foxes.htm",
     "checked": "2026-11-10",
+    "unconfirmed": ["hours", "cost"],
     "notes": "$10 per pet (county notice dated Aug 2025). Rabies vaccination is required by NC law. Rabies shots are $10 per pet, by appointment."
   },
   {

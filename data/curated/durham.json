@@ -16,7 +16,8 @@
   "cost": "free",
   "source_url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
   "notes": "Bus route 11 stops at Broad/Main. The website's locations page has the fridge's latest status. The same church hosts a free 24/7 naloxone vending machine. Fresh Start Durham's shower trailer has also visited on Wednesday mornings; confirm current schedule with Fresh Start.",
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "unconfirmed": ["hours"]
  },
  {
   "name": "Durham Community Fridges – Scrap Exchange (Lakewood)",
@@ -35,7 +36,8 @@
   "cost": "free",
   "source_url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
   "notes": "Bus route 10 stops at Chapel Hill/Palmer. The website's locations page has the fridge's latest status. Durham Food Not Bombs also shares food outside the Scrap Exchange on the first Saturday of each month.",
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "unconfirmed": ["hours"]
  },
  {
   "name": "Durham Community Fridges – Braggtown",
@@ -54,7 +56,8 @@
   "cost": "free",
   "source_url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
   "notes": "Bus route 4 stops at Roxboro/Channing. The website's locations page has the fridge's latest status.",
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "unconfirmed": ["hours"]
  },
  {
   "name": "Durham Food Not Bombs",
@@ -93,7 +96,8 @@
   "cost": "free",
   "source_url": "https://triangleonthecheap.com/durham-really-really-free-market/",
   "notes": "The October 2026 market was at Orchard Park. Check @durham.rrfm for weather cancellations.",
-  "checked": "2026-11-10"
+  "checked": "2026-11-10",
+  "unconfirmed": ["all"]
  },
  {
   "name": "Feed Durham",
@@ -135,7 +139,8 @@
   "cost": "free",
   "source_url": "https://givebutter.com/changedpathsdurham",
   "notes": "Its Linktree listed a winter supply drive as of Dec 30, 2026. An undated community food list puts the hot meal on Sundays at 4:30 pm at Long Meadow Park, but parts of that park are closing for renovation. Confirm the current spot on Instagram @changedpathsdurham.",
-  "checked": "2026-12-30"
+  "checked": "2026-12-30",
+  "unconfirmed": ["all"]
  },
  {
   "name": "Triangle Mask Bloc",
@@ -173,7 +178,8 @@
   "cost": "free",
   "source_url": "https://9thstreetjournal.org/2025/02/07/serving-the-homeless-with-showers-on-wheels/",
   "notes": "The Wednesday St. Joseph's stop could not be confirmed, so check with Fresh Start Durham before going. Showers are also offered at the Open Table Ministry Free Store on Tuesdays.",
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "unconfirmed": ["all"]
  },
  {
   "name": "Open Table Ministry – Free Store",

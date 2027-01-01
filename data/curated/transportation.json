@@ -51,6 +51,7 @@
   "cost": "some_free",
   "source_url": "https://goraleigh.org/fare-faqs/",
   "checked": "2026-11-10",
+  "unconfirmed": ["cost"],
   "notes": "Medicare card holders get a reduced-fare ID at the GoRaleigh Station information booth. Other passes are set up online through GoTriangle and the Umo app. Without a smartphone you need a GoPass Umo card ($5 in person, $6 by mail). Without a pass: one ride $1.25, day pass $2.50, 7-day pass $12, 31-day pass $40 (reduced: $0.60 / $1.25 / $6 / $20). Free for seniors, youth, kids and income-qualified adults (TAP card); others pay $1.25 a ride or $0.60 reduced."
  },
  {
@@ -159,6 +160,7 @@
   "cost": "free",
   "source_url": "https://www.wake.gov/departments-government/social-services/programs-services/gowake-smartride-ne",
   "checked": "2026-11-10",
+  "unconfirmed": ["access"],
   "notes": "Book in the GoAccess! app or call the GoWake Access call center at 919-212-7005; you don't need a smartphone. You meet the van at a pickup spot and may share the ride. Vehicles are ADA-accessible."
  },
  {

@@ -27,7 +27,13 @@ are A–Z. Region-wide services with no single location are listed once, in thei
    the same street address with a shared distinctive name word, the same website at the same
    address, or an alias in `data/aliases.json`. Separate programs in one building (a church's
    fridge vs. its breakfast) and one organization's separate sites stay apart.
-3. **Checks every website link.** An entry is only flagged once its link has failed 3 days in a row.
+3. **Checks the pages behind the listings** (`sources/pages.py`): each listing's link, the page a
+   researched entry was checked against (`source_url`), and the facts recorded in
+   `data/evidence.json`, which are exact quotes from programs' pages. It looks for dead pages,
+   links that now land on another site or a home page, and quotes that have disappeared. Nothing
+   is flagged until it has been wrong for 3 days. A dead link falls back to the site's home page
+   right away. Facebook, Instagram, Google Docs and similar sites can't be tested, and a page that
+   refuses automated requests counts as "couldn't read", never as fine.
 4. **Renders** `site/index.html` (works without JavaScript, prints cleanly, and follows the
    reader's light or dark device setting) plus `site/resources.csv` and `site/resources.json`,
    then deploys to GitHub Pages.
@@ -49,21 +55,43 @@ Pushing any of these to `main` triggers a rebuild right away.
 
 ## Keeping it current
 
-- **Daily (GitHub Actions):** re-pulls every scraped source, checks links, drops event dates
+- **Daily (GitHub Actions):** re-pulls every scraped source, checks pages, drops event dates
   that have passed (each entry's `upcoming` list), and flags
-  web-search entries not re-checked in 90+ days. It also keeps one open issue labeled
-  `build-review` listing anything that needs a person's judgment: corrections skipped because
+  entries not re-checked in 90+ days. It also keeps one open issue labeled
+  `build-review` listing anything that needs a person's judgment: dead or moved pages, facts
+  that have gone from the page they came from, unreadable pages on listings nobody has checked in
+  90 days, "isn't posted yet" notes worth looking at again, corrections skipped because
   the source changed or that no longer match a listing, text that still presents a past date as
   upcoming, duplicate merges whose source spelling
   disappeared, and listings new in the last 7 days that look like something removed on purpose
   or share a phone/address with an existing listing. The issue gets a comment when the list
   changes and closes itself when it's empty.
-- **Monthly (scheduled Claude agent):** re-verifies the web-search entries (oldest `checked`
+- **Twice a month (scheduled Claude agent):** re-verifies entries (oldest `checked`
   first), works through open `report-change` and `suggest-resource` issues, looks for new
   groups, and opens a **pull request** for review. Nothing reaches the live page until the PR
   is merged.
 - **Anyone:** each card has a "Report a change" link, and the footer has "Suggest a
   resource". Both open GitHub issue forms (`.github/ISSUE_TEMPLATE/`).
+
+## What visitors are told about accuracy
+
+- **"Not confirmed with the program. Call before you go."** A scraped listing nobody has compared
+  with the program itself, or an entry whose `unconfirmed` includes `all`.
+- **"We couldn't confirm the hours."** An entry whose `unconfirmed` names a field.
+- **"This program's web page has changed since we checked it."** A quote in `data/evidence.json`
+  has been gone for 3 days.
+- **"(may be out of date)"** Last checked more than 90 days ago.
+
+To confirm a scraped listing, give it a `checked` date in `data/overrides.json`, with the source's
+current values under `_if`:
+
+```json
+"Example Church|Raleigh": {"_if": {"hours": "1st Saturday 9 am"}, "checked": "2027-01-01", "url": "https://example.org/pantry"}
+```
+
+If the source later changes its hours, the override stops applying, the listing goes back to "Not
+confirmed", and the review issue says so. When a fact in `data/evidence.json` disappears, re-read
+the page, fix the listing, and replace or delete the quote.
 
 ## Filters
 

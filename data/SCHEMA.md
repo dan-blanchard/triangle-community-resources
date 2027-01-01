@@ -45,6 +45,9 @@ formerly (optional): "Old name|Old town" when you rename, move or split an entry
 upcoming (optional): one-off event dates, as [{"date": "2027-01-09", "text": "Cary: Kirk of Kildaire"}] (text is
   optional). The build adds the next few to the notes as "Upcoming: ..." and drops each once it passes. Put event
   dates here, not in notes or hours. When none are left, the entry goes on the build-review issue.
+unconfirmed (optional): fields the program's own page (or another current source) doesn't back up, from: hours, address,
+  phone, access, cost, services, or ["all"] when no page could be read. The card says "We couldn't confirm the hours. Call
+  before you go." List only what would matter to someone about to go, and remove it once confirmed.
 org_type: mutual_aid | cooperative | community_org | nonprofit | faith_based | public | business (only for
   something free that a business lets anyone use, such as overnight parking; see README "Inclusion criteria")
 cost: free | some_free | pay_what_you_can | sliding_scale | low_cost_membership (some_free: several services, some free and some paid; say which in notes)

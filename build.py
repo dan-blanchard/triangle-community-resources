@@ -35,7 +35,7 @@ from markupsafe import Markup, escape
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
-from sources import common, cws, curated, dcia, events, geocode, logos, opendata, orange_ext  # noqa: E402
+from sources import common, cws, curated, dcia, events, geocode, logos, opendata, orange_ext, pages  # noqa: E402
 
 SOURCES = [curated, dcia, cws, orange_ext, opendata.durham, opendata.wake, opendata.chatham]  # curated first: it wins when merging duplicates
 TZ = ZoneInfo("America/New_York")
@@ -44,6 +44,7 @@ EXCLUDE = ROOT / "data" / "exclude.json"
 ALIASES = ROOT / "data" / "aliases.json"
 LGBTQ = ROOT / "data" / "lgbtq_affirming.json"
 OVERRIDES = ROOT / "data" / "overrides.json"
+EVIDENCE = ROOT / "data" / "evidence.json"
 SITE = ROOT / "site"
 
 ORG_TYPE_LABEL = {
@@ -291,50 +292,112 @@ def apply_exclusions(entries: list[dict]) -> tuple[list[dict], list[dict]]:
     return kept, dropped
 
 
-# ---------- link health ----------
-_SKIP_CHECK = r"facebook\.com|instagram\.com|docs\.google\.com|linktr\.ee|x\.com|twitter\.com|tiktok\.com"
+# ---------- page checks ----------
+WAIT_DAYS = 3  # days in a row something must be wrong before we say so, so one bad morning doesn't count
+_PROBLEMS = ("dead", "moved", "blocked", "fact_gone")
 
 
-def _check(url: str) -> str:
-    if not url or re.search(_SKIP_CHECK, url):
-        return "skip"
-    try:
-        r = requests.get(url, headers={"User-Agent": common.UA}, timeout=15, allow_redirects=True, stream=True)
-        r.close()
-        if r.status_code in (404, 410):
-            return "broken"
-        return "ok" if r.status_code < 400 else "unknown"
-    except requests.exceptions.ConnectionError as ex:
-        return "broken" if "NameResolution" in repr(ex) or "getaddrinfo" in repr(ex) else "unknown"
-    except Exception:
-        return "unknown"
+def _label(e: dict) -> str:
+    return f"{e['name']} ({e['city']})"
 
 
-def check_links(entries: list[dict], state: dict) -> None:
-    urls = sorted({e["url"] for e in entries if e["url"]})
-    with ThreadPoolExecutor(max_workers=16) as pool:
-        results = dict(zip(urls, pool.map(_check, urls)))
-    # A dead deep link (moved page) on a live site: fall back to the site's home page.
-    roots = {}
-    for u, res in results.items():
-        if res == "broken":
-            pu = urlparse(u)
-            root = f"{pu.scheme}://{pu.netloc}/"
-            if root != u and _check(root) == "ok":
-                roots[u] = root
-    streaks = state.setdefault("link_fail_streak", {})
-    for u, res in results.items():
-        if res == "broken":
-            streaks[u] = streaks.get(u, 0) + 1
-        elif res == "ok":
-            streaks.pop(u, None)
+def _failing_since(state: dict, today: dt.date) -> dict[str, dict[str, str]]:
+    """{problem: {url or fact: first day it was seen}}, dropped as soon as it clears."""
+    since = state.setdefault("failing_since", {})
+    for kind in _PROBLEMS:
+        since.setdefault(kind, {})
+    for u, n in state.pop("link_fail_streak", {}).items():  # older format: a count of failed builds
+        since["dead"].setdefault(u, (today - dt.timedelta(days=min(n, WAIT_DAYS))).isoformat())
+    return since
+
+
+def check_pages(entries: list[dict], state: dict, today: dt.date, live: bool = True) -> dict[str, list[str]]:
+    """Test every listing's link, source page and recorded facts. Sets e["link_warning"] for visitors and
+    returns what needs a person. live=False only repeats what earlier runs found."""
+    evidence = json.loads(EVIDENCE.read_text()) if EVIDENCE.exists() else {}
+    since = _failing_since(state, today)
+    used = []  # (entry, what the page is, url)
+    facts = []  # (entry, url, quote, key)
     for e in entries:
-        if e["url"] in roots:
-            e["url"] = roots[e["url"]]
-            results[e["url"]] = "ok"
-        e["link_status"] = results.get(e["url"], "skip")
-        # Only flag after 3 consecutive daily failures so one blip doesn't scare anyone off.
-        e["link_warning"] = streaks.get(e["url"], 0) >= 3
+        used += [(e, what, e.get(k)) for what, k in (("link", "url"), ("source page", "source_url"))
+                 if e.get(k) and (k == "url" or e.get("curated_file"))]
+        facts += [(e, x["url"], x["quote"], f"{x['url']} {x['quote']}") for x in evidence.get(f"{e['name']}|{e['city']}", [])]
+
+    fallback = {}
+    if live:
+        found = pages.fetch_all({u for _, _, u in used} | {u for _, u, _, _ in facts})
+        now = {k: set() for k in _PROBLEMS}
+        for u, p in found.items():
+            if p.status in ("dead", "blocked"):
+                now[p.status].add(u)
+            elif p.status == "ok" and pages.moved_to(u, p.final):
+                now["moved"].add(u)
+                state.setdefault("moved_to", {})[u] = p.final
+        for _, u, quote, key in facts:
+            if found[u].status == "dead" or (found[u].status == "ok" and not pages.contains(found[u], quote)):
+                now["fact_gone"].add(key)
+            elif found[u].status == "blocked" and key in since["fact_gone"]:
+                now["fact_gone"].add(key)  # can't tell today, so leave it as it was
+        for kind in _PROBLEMS:
+            since[kind] = {k: since[kind].get(k, today.isoformat()) for k in sorted(now[kind])}
+        state["moved_to"] = {u: v for u, v in state.get("moved_to", {}).items() if u in now["moved"]}
+        # A dead page on a site that's still up: link to the site's home page instead.
+        homes = {u: pages.home(u) for u in now["dead"] if pages.home(u) != u}
+        up = pages.fetch_all(homes.values())
+        fallback = {u: h for u, h in homes.items() if up[h].status == "ok"}
+
+    def lasted(kind: str, key: str) -> bool:
+        first = since[kind].get(key)
+        return bool(first) and (today - dt.date.fromisoformat(first)).days >= WAIT_DAYS
+
+    out: dict[str, list[str]] = {}
+    for e, what, u in used:
+        if lasted("dead", u):
+            out.setdefault("Dead pages (find where the page went, or what replaced it)", []).append(f"{_label(e)}, {what}: {u}")
+        if lasted("moved", u):
+            out.setdefault("Links that now land somewhere else (check it's still the right program)", []).append(
+                f"{_label(e)}, {what}: {u} goes to {state['moved_to'].get(u, '?')}")
+        age = checked_age_days(e, today)
+        if lasted("blocked", u) and age is not None and age > STALE_DAYS:
+            out.setdefault(f"Pages the daily check can't read, on listings nobody has checked in {STALE_DAYS} days", []).append(
+                f"{_label(e)}, {what}: {u}")
+    for e, u, quote, key in facts:
+        if lasted("fact_gone", key):
+            out.setdefault("Facts that have gone from the page they came from (re-read the page, fix the listing, then update data/evidence.json)",
+                           []).append(f"{_label(e)}: \"{quote}\" is no longer on {u}")
+            e["facts_gone"] = True
+    for k in sorted(set(evidence) - {f"{e['name']}|{e['city']}" for e in entries}):
+        out.setdefault("Recorded facts that match no listing (renamed or gone; re-key or delete in data/evidence.json)", []).append(k)
+
+    for e in entries:
+        u = e.get("url")
+        e["link_status"] = "ok" if u in fallback else "broken" if u in since["dead"] else ""
+        if lasted("dead", u):
+            e["link_warning"] = ("The page we linked to is gone, so this goes to the site's home page." if u in fallback or not live
+                                 else "The website hasn't loaded for several days.")
+        elif e.get("facts_gone"):
+            e["link_warning"] = "This program's web page has changed since we checked it."
+        else:
+            e["link_warning"] = ""
+        if u in fallback:
+            e["url"] = fallback[u]
+    return {k: sorted(set(v)) for k, v in out.items()}
+
+
+# ---------- what we couldn't confirm ----------
+UNCONFIRMED = {"hours": "the hours", "address": "the address", "phone": "the phone number", "access": "who can use it",
+               "cost": "the cost", "services": "everything it offers", "all": ""}
+
+
+def confirm_note(e: dict) -> str:
+    """What to tell visitors when a listing hasn't been confirmed with the program itself."""
+    what = e.get("unconfirmed") or []
+    if "all" in what or (not e.get("checked") and not e.get("curated_file")):
+        return "Not confirmed with the program."
+    named = [UNCONFIRMED[f] for f in UNCONFIRMED if f in what]
+    if not named:
+        return ""
+    return f"We couldn't confirm {named[0] if len(named) == 1 else ', '.join(named[:-1]) + ' or ' + named[-1]}."
 
 
 # ---------- render ----------
@@ -457,7 +520,10 @@ def render_sources(e: dict) -> Markup:
         if x["name"] != curated.SOURCE and x["name"] not in seen:
             seen.add(x["name"])
             parts.append(_a(x["url"], x["name"]))
-    label = "Sources" if len(parts) > 1 else "Source"
+    if e.get("checked") and not any(x["name"] == curated.SOURCE for x in links):  # a scraped listing we've since checked
+        part = escape("checked with the program's own page or a newer source " + dt.date.fromisoformat(e["checked"]).strftime("%b %Y"))
+        parts.append(part + Markup(' <span class="stale">(may be out of date)</span>') if e.get("stale") else part)
+    label = "Sources" if len(links) > 1 else "Source"
     return Markup(f"{label}: ") + Markup(" · ").join(parts)
 
 
@@ -526,7 +592,7 @@ def render(entries: list[dict], meta: dict) -> None:
         needs=flyer_needs, total=len(entries)), encoding="utf-8")
 
     public_fields = ["name", "city", "categories", "org_type", "cost", "description", "address", "phone",
-                     "url", "hours", "access", "notes", "sources", "source_urls", "checked", "first_seen", "lat", "lon", "lgbtq", "serves_region"]
+                     "url", "hours", "access", "notes", "sources", "source_urls", "checked", "unconfirmed", "first_seen", "lat", "lon", "lgbtq", "serves_region"]
     for e in entries:
         e["source_urls"] = [x["url"] for x in e["source_links"] if x["url"]]
     rows = [{k: e.get(k, "") for k in public_fields} for e in entries]
@@ -607,7 +673,7 @@ def main() -> int:
     # fixed automatically, so it goes on the review list.
     past_dates = []
     for e in entries:
-        label = f"{e['name']} ({e['city']})"
+        label = _label(e)
         if events.add_upcoming(e, now.date()):
             past_dates.append(f"{label}: every date in its `upcoming` list has passed")
         past_dates += [f"{label}: \"{s}\"" for s in events.expired(e, now.date())]
@@ -655,12 +721,14 @@ def main() -> int:
         e["first_seen"] = first_seen[k]
         e["is_new"] = e["first_seen"] > launch and (now.date() - dt.date.fromisoformat(e["first_seen"])).days <= 7
 
-    if not args.no_links:
-        check_links(entries, state)
-    else:
-        for e in entries:
-            e.setdefault("link_status", "skip")
-            e["link_warning"] = state.get("link_fail_streak", {}).get(e["url"], 0) >= 3
+    page_problems = check_pages(entries, state, now.date(), live=not args.no_links)
+    look_again = [f"{_label(e)}: \"{s}\"" for e in entries for s in events.look_again(e, now.date())]
+    for e in entries:
+        bad = [x for x in e.get("unconfirmed") or [] if x not in UNCONFIRMED]
+        if bad:
+            print(f"  unknown `unconfirmed` value {bad} (use {', '.join(UNCONFIRMED)}): {_label(e)}")
+        e["confirm_note"] = confirm_note(e)
+        e["unconfirmed"] = ["all"] if e["confirm_note"].startswith("Not confirmed") else list(e.get("unconfirmed") or [])
 
     prev_total = state.get("last_total")
     if prev_total and len(entries) < 0.6 * prev_total and not args.force:
@@ -685,7 +753,9 @@ def main() -> int:
     STATE.write_text(json.dumps(state, indent=1, sort_keys=True))
 
     stale_day = any(m.get("stale_parts") or m.get("error") for m in source_meta)
-    review = review_items(entries, dropped, source_names, outdated, unused, state, launch, now.date(), stale_day, past_dates)
+    review = page_problems | review_items(entries, dropped, source_names, outdated, unused, state, launch, now.date(), stale_day, past_dates)
+    if look_again:
+        review["Details that weren't out yet when we last checked (look again)"] = look_again
     write_review(review)
     STATE.write_text(json.dumps(state, indent=1, sort_keys=True))  # review_items records excluded names
 

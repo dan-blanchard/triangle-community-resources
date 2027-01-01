@@ -284,6 +284,7 @@
   "cost": "",
   "source_url": "https://raleighapexnaacp.org/branch-committees/",
   "checked": "2026-11-10",
+  "unconfirmed": ["services"],
   "notes": "The site doesn't describe an intake process or fees, so call first. Mailing address: #5436 PO Box 25427, Raleigh, NC 27611."
  },
  {
@@ -340,6 +341,7 @@
   "cost": "free",
   "source_url": "https://www.durhamnc.gov/4811/Fair-Housing",
   "checked": "2026-11-10",
+  "unconfirmed": ["all"],
   "notes": "Covers race, color, national origin, religion, sex, disability, familial status, military status, protected hairstyles, sexual orientation and 'sexual identity.' The page doesn't state a fee."
  },
  {

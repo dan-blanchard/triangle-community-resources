@@ -15,7 +15,8 @@
   "cost": "free",
   "source_url": "https://porchcommunities.org/hillsborough",
   "notes": "PORCH's events calendar says 9:15 AM and gives the location as the intersection of Torain St & Rainey Ave. The N.C. Cooperative Extension Orange County food resource list (updated Aug 18, 2026) gives 192 Torain St, 9:30 AM, drive-thru, and the phone number. Get there for the earlier time.",
-  "checked": "2026-11-10"
+  "checked": "2026-11-10",
+  "unconfirmed": ["phone"]
  },
  {
   "name": "PORCH Hillsborough – Cedar Grove Community Center Food Distribution",
@@ -33,7 +34,8 @@
   "cost": "free",
   "source_url": "https://porchcommunities.org/hillsborough",
   "notes": "PORCH's events calendar lists 2nd Fridays at 8:15 AM, and the N.C. Cooperative Extension Orange County food resource list (updated Aug 18, 2026) agrees. PORCH's Local Resources page still says 4th Friday, so that page looks out of date. PORCH says the date can change around holidays: check facebook.com/porch.hillsborough or email porchcg@gmail.com.",
-  "checked": "2026-11-10"
+  "checked": "2026-11-10",
+  "unconfirmed": ["phone"]
  },
  {
   "name": "Orange County DSS – TEFAP Monthly Food Distribution",
@@ -231,7 +233,8 @@
   "cost": "free",
   "source_url": "https://www.renacommunitycenter.com/esl",
   "notes": "RENA says its food drives and giveaways will stop from June 19 to September 18, 2027. Its own page requires the application and says to call if you are in serious need of food. The 2nd Tuesday hours come from the N.C. Cooperative Extension Orange County food resource list (updated Aug 18, 2026) and a Nov 2025 Chapelboro food guide. Chapel Hill Transit HS stops nearby on weekdays.",
-  "checked": "2026-11-10"
+  "checked": "2026-11-10",
+  "unconfirmed": ["hours"]
  },
  {
   "name": "St. John United Holy Church – Food Distribution",

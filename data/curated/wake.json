@@ -18,7 +18,8 @@
   "cost": "free",
   "source_url": "https://linktr.ee/FNBRaleigh",
   "notes": "Saturday sharing is at the Martin St side across from Moore Square, around 4 E Martin St. In extreme weather it may run only 3–4 pm, and it ends early when food runs out. Clothing usually goes in the first hour. Contact: fnbraleigh@gmail.com, or text the number above.",
-  "checked": "2026-11-10"
+  "checked": "2026-11-10",
+  "unconfirmed": ["address", "phone"]
  },
  {
   "name": "Raleigh United Mutual Aid Hub (RUMAH)",
@@ -141,7 +142,8 @@
   "cost": "free",
   "source_url": "https://wcwc.org/gethelp/",
   "notes": "From November 1 to March 31 this building is also a White Flag overnight shelter in severe weather; call for details. The Safe Havens for Pets directory lists it as a shelter where people and pets stay together, but its own site doesn't mention pets, so call first. Its medical respite program, Wake Respite, takes women and men by referral at 2200 New Bern Ave.",
-  "checked": "2026-11-10"
+  "checked": "2026-11-10",
+  "unconfirmed": ["services"]
  },
  {
   "name": "Wake County Drop-In Overnight Shelter (Second Street Place / temporary Bramer Dr site)",

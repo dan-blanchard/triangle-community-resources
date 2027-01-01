@@ -367,6 +367,7 @@
   "cost": "free",
   "source_url": "https://namidurham.org/support-and-education/support-groups/",
   "checked": "2026-11-10",
+  "unconfirmed": ["all"],
   "notes": "Call or text the number above. NAMI HelpLine 1-800-950-6264 (Mon–Fri 10 am–8 pm). In crisis, call or text 988."
  },
  {
@@ -385,6 +386,7 @@
   "cost": "free",
   "source_url": "https://nami-wake.org/support-and-education/support-groups/",
   "checked": "2026-11-10",
+  "unconfirmed": ["all"],
   "notes": "Phone is the main office and helpline. In crisis, call or text 988."
  },
  {
@@ -403,6 +405,7 @@
   "cost": "free",
   "source_url": "https://namiorangenc.org/support-and-education/support-groups/nami-family-support-group/",
   "checked": "2026-11-10",
+  "unconfirmed": ["all"],
   "notes": "Address is for the in-person family support group only. NAMI NC Helpline 800-451-9682. In crisis, call or text 988."
  },
  {
@@ -548,6 +551,7 @@
   "cost": "low_cost_membership",
   "source_url": "https://www.ncdhhs.gov/assistance/vision-loss/medical-eye-care-program",
   "checked": "2026-11-10",
+  "unconfirmed": ["cost"],
   "notes": "Help depends on available funds; eligibility is decided by a Social Worker for the Blind. $5 co-pay on eye exams; the program pays for approved surgery, treatment and medicine for those who qualify."
  },
  {

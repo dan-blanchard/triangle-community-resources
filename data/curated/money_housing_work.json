@@ -90,6 +90,7 @@
     "cost": "free",
     "source_url": "https://www.sanfordherald.com/archives/tax-assistance-available-for-chatham-residents/article_42e29f1c-4896-5682-916b-abd9ac76336f.html",
     "checked": "2026-11-10",
+    "unconfirmed": ["all"],
     "notes": "A Feb 4, 2026 Sanford Herald article confirmed Aging Services was booking 2026 VITA appointments. In past seasons it held them in Pittsboro (the address above), at the Siler City Center for Active Living (112 Village Lake Rd, Siler City) and at Goldston Town Hall. In 2024 the VITA booking line was 919-542-4512 ext. 225. Call Aging Services for 2027 dates."
   },
   {
@@ -363,6 +364,7 @@
     "cost": "free",
     "source_url": "https://news.duke-energy.com/releases/duke-energy-commits-additional-1-million-to-help-north-carolina-customers-with-energy-bills",
     "checked": "2026-11-10",
+    "unconfirmed": ["access"],
     "notes": "To find the agency for your county, use Duke Energy's Payment Assistance Finder (on the Special Assistance page of duke-energy.com) or ask your county DSS energy office."
   },
   {
@@ -399,6 +401,7 @@
     "cost": "free",
     "source_url": "https://www.durhamnc.gov/5464/Utility-Bill-Assistance",
     "checked": "2026-11-10",
+    "unconfirmed": ["all"],
     "notes": "Hardship help doesn't cover deposits or penalties and is generally limited to two billing periods of average use, except for leaks that were promptly repaired. You can't get a payment plan and an installment arrangement at the same time."
   },
   {
@@ -435,6 +438,7 @@
     "cost": "free",
     "source_url": "https://www.durhamnc.gov/572/NCWorks-Career-Center",
     "checked": "2026-11-10",
+    "unconfirmed": ["all"],
     "notes": "Run by the City of Durham Office of Economic & Workforce Development. Self-service job-search and résumé satellite sites: CAARE (214 Broadway St.), Center for Employment Training (807 E. Main St.), Durham County Main Library (300 N. Roxboro St.), Durham Tech (1637 Lawson St.), NCCU Career Services (1801 Fayetteville St.), Oxford Manor (3633 Keystone Pl.) and W.D. Hill Recreation Center (1308 Fayetteville St.)."
   },
   {
@@ -677,6 +681,7 @@
     "cost": "free",
     "source_url": "https://www.durhamnc.gov/5460/Welcome-Home-Program",
     "checked": "2026-11-10",
+    "unconfirmed": ["all"],
     "notes": "Part of the City of Durham Community Safety Department. Program manager: Kristi Riley (kristi.riley@durhamnc.gov). Peer specialists: (919) 698-8454, (919) 698-8260, (984) 383-2316."
   },
   {
@@ -845,6 +850,7 @@
     "cost": "free",
     "source_url": "https://www.chathamcountync.gov/government/departments-programs-i-z/veteran-services",
     "checked": "2026-11-10",
+    "unconfirmed": ["all"],
     "notes": "There is also a satellite at the Siler City Center for Active Living, 112 Village Lake Rd., Siler City, on Wednesdays. Posted hours disagree between sources, so call first. Email: stephanie.briggs@chathamcountync.gov."
   },
   {
