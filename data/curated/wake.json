@@ -465,16 +465,16 @@
    "Pet Care"
   ],
   "org_type": "nonprofit",
-  "description": "Domestic violence and sexual assault services: 24-hour crisis line, emergency shelter, the Solace Center (24/7 sexual assault forensic exams), court advocacy for protective orders, counseling and housing case management.",
+  "description": "Domestic violence and sexual assault services: 24-hour crisis line, emergency shelter, the Solace Center (sexual assault forensic exams, 7 am–11 pm), court advocacy for protective orders, counseling and housing case management.",
   "address": "1012 Oberlin Rd, Raleigh, NC 27605",
   "url": "https://interactofwake.org/",
   "phone": "(919) 828-7740",
-  "hours": "Crisis line 24/7; walk-in Mon–Fri 9 am–5 pm",
+  "hours": "Crisis line 24/7; walk-in Mon–Fri 9 am–5 pm; Solace Center exams 7 am–11 pm, scheduled 24/7",
   "access": "Confidential; walk-ins welcome during office hours",
   "cost": "free",
   "source_url": "https://interactofwake.org/immediate-support/",
-  "notes": "If you stay in the shelter, InterAct can arrange for your pet to be boarded at a confidential location, and you can visit any time. Ask when you call. Spanish line: 844-203-8896. Email gethelp@interactofwake.org (answered weekdays). Solace Center services are free whatever the circumstances.",
-  "checked": "2026-11-10"
+  "notes": "If you stay in the shelter, InterAct can arrange for your pet to be boarded at a confidential location, and you can visit any time. Ask when you call. Spanish line: 844-203-8896. Email gethelp@interactofwake.org (answered weekdays). Solace Center: call 919-828-3067 to schedule an exam, which has to happen within 5 days of an assault (the sooner the better). You can get support there without an exam. It's free, you don't have to report to police, and they can arrange transportation.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Legal Aid of North Carolina – Raleigh Office",
