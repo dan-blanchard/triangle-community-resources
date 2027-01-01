@@ -371,6 +371,22 @@ _SOCIAL = {"facebook": "https://www.facebook.com/", "fb": "https://www.facebook.
            "threads": "https://www.threads.net/@", "bluesky": "https://bsky.app/profile/"}
 
 
+_PHONE_RE = re.compile(r"(?<!\d)(?:1[\s.-])?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}(?!\d)|^\d{3}$")
+
+
+def phone_links(text: str) -> Markup:
+    """One call link per number in a phone field. The rest ("24/7 crisis line", "ext. 4") stays as text,
+    because its digits would otherwise end up in the number dialed."""
+    out, pos = [], 0
+    for m in _PHONE_RE.finditer(text):
+        digits = re.sub(r"\D", "", m.group(0))
+        number = digits if len(digits) == 3 else "+1" + digits[-10:]
+        out.append(Markup('{}<a class="act" href="tel:{}">{}</a>').format(text[pos:m.start()], number, m.group(0)))
+        pos = m.end()
+    out.append(escape(text[pos:]))
+    return Markup("").join(out)
+
+
 def linkify(text: str) -> Markup:
     """Escape text, then turn URLs, bare domains, emails, @handles and phone numbers into links.
 
@@ -473,7 +489,7 @@ def render(entries: list[dict], meta: dict) -> None:
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True)
     env.filters["maps"] = maps_link
     env.filters["slug"] = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
-    env.filters["tel"] = lambda s: re.sub(r"[^\d+]", "", s)
+    env.filters["phone_links"] = phone_links
     env.filters["linkify"] = linkify
     env.filters["domain"] = display_domain
     env.filters["sources"] = render_sources
