@@ -17,10 +17,13 @@ from . import common
 # These answer bots with a login wall or an empty shell whatever the real state of the page.
 SKIP = re.compile(r"//(?:[\w-]+\.)*(?:facebook|instagram|linktr|x|twitter|tiktok)\.(?:com|ee)(?:[/:?]|$)|//docs\.google\.com/", re.I)
 MAX_BYTES = 3_000_000
+MIN_TEXT = 150  # fewer letters than this is an empty shell waiting for a script
 WORKERS = 16
 SAME_HOST_PAUSE = 0.5  # seconds between requests to one site
 _NOT_FOUND = re.compile(r"\b(?:page|content|file|site) (?:was |is |could |can ?)?not (?:be )?found\b|^\W*404\b|"
                         r"\b404 (?:error|not found|page)|\berror 404\b|\bnothing found\b|page (?:doesn|does no)['’]?t exist", re.I)
+_BOT_CHECK = re.compile(r"just a moment|checking your browser|verify(?:ing)? (?:that )?you are (?:a )?human|are you a robot|"
+                        r"enable javascript and cookies|attention required", re.I)
 _LOGIN = re.compile(r"/(?:login|signin|sign-in|sso|captcha|challenge)\b", re.I)
 
 
@@ -28,7 +31,8 @@ _LOGIN = re.compile(r"/(?:login|signin|sign-in|sso|captcha|challenge)\b", re.I)
 class Page:
     status: str       # ok | dead (404, 410, no such site) | blocked (refused, timed out, error) | skip (never tested)
     final: str = ""   # where the link ended up after redirects
-    text: str = ""    # letters and digits of the visible text, for contains()
+    text: str = ""    # letters and digits of the visible text, for contains(); "" if there was nothing to read
+    cut: bool = False  # the page was too big to read to the end
 
 
 def squash(s: str) -> str:
@@ -37,12 +41,21 @@ def squash(s: str) -> str:
 
 
 def visible_text(markup: str) -> str:
-    markup = re.sub(r"(?is)<(script|style|noscript|template)\b.*?</\1\s*>|<!--.*?-->", " ", markup)
+    markup = re.sub(r"(?is)<(script|style|noscript|template|title)\b.*?</\1\s*>|<!--.*?-->", " ", markup)
     return html.unescape(re.sub(r"<[^>]*>", " ", markup))
 
 
 def contains(page: Page, quote: str) -> bool:
     return squash(quote) in page.text
+
+
+def gone(page: Page, quote: str) -> bool | None:
+    """Has the quote disappeared from the page? None when we can't tell."""
+    if page.status == "dead":
+        return True
+    if contains(page, quote):
+        return False
+    return True if page.status == "ok" and page.text and not page.cut else None
 
 
 def fetch(url: str, ua: str | None = common.UA) -> Page:
@@ -66,7 +79,11 @@ def fetch(url: str, ua: str | None = common.UA) -> Page:
             title = re.search(r"(?is)<title[^>]*>(.*?)</title>", markup)
             if title and _NOT_FOUND.search(html.unescape(title[1]).strip()):
                 return Page("dead", r.url)  # "Page not found", served as a normal page
-            return Page("ok", r.url, squash(visible_text(markup)))
+            text = visible_text(markup)
+            if _BOT_CHECK.search(text) or title and _BOT_CHECK.search(title[1]):
+                return Page("blocked", r.url)
+            text = squash(text)
+            return Page("ok", r.url, text if len(text) >= MIN_TEXT else "", len(body) >= MAX_BYTES)
     except requests.exceptions.ConnectionError as ex:
         return Page("dead" if re.search(r"NameResolution|getaddrinfo", repr(ex)) else "blocked")
     except Exception:

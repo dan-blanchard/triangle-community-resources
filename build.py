@@ -338,22 +338,23 @@ def check_pages(entries: list[dict], state: dict, today: dt.date, live: bool = T
                  if e.get(k) and (k == "url" or e.get("curated_file"))]
         facts += [(e, x["url"], x["quote"], f"{x['url']} {x['quote']}") for x in evidence.get(f"{e['name']}|{e['city']}", [])]
 
-    fallback = {}
+    reported, seen_gone = set(state.get("facts_reported", [])), set()
     if live:
         found = pages.fetch_all({u for _, _, u in used} | {u for _, u, _, _ in facts})
         now = {k: set() for k in _PROBLEMS}
         for u, p in found.items():
             if p.status in ("dead", "blocked"):
                 now[p.status].add(u)
-            elif p.status == "ok" and pages.moved_to(u, p.final):
+            elif p.status == "ok" and not p.text:
+                now["blocked"].add(u)  # a PDF or an empty shell: the link works, but we couldn't read it
+            if p.status == "ok" and pages.moved_to(u, p.final):
                 now["moved"].add(u)
                 state.setdefault("moved_to", {})[u] = p.final
         for _, u, quote, key in facts:
-            page = found[u]
-            readable = page.status == "ok" and page.text  # a PDF or an empty shell has no text to search
-            if page.status == "dead" or (readable and not pages.contains(page, quote)):
-                now["fact_gone"].add(key)
-            elif not readable and key in since["fact_gone"]:
+            gone = pages.gone(found[u], quote)
+            if gone:
+                seen_gone.add(key)
+            if gone or (gone is None and key in since["fact_gone"]):
                 now["fact_gone"].add(key)  # can't tell today, so leave it as it was
         for kind in _PROBLEMS:
             since[kind] = {k: since[kind].get(k, today.isoformat()) for k in sorted(now[kind])}
@@ -362,10 +363,18 @@ def check_pages(entries: list[dict], state: dict, today: dt.date, live: bool = T
         homes = {u: pages.home(u) for u in now["dead"] if pages.home(u) != u}
         up = pages.fetch_all(homes.values())
         fallback = {u: h for u, h in homes.items() if up[h].status == "ok"}
+        state["home_instead"] = fallback
+    else:
+        fallback = state.get("home_instead", {})
 
     def lasted(kind: str, key: str) -> bool:
         first = since[kind].get(key)
         return bool(first) and (today - dt.date.fromisoformat(first)).days >= WAIT_DAYS
+
+    if live:
+        # Only reported on a day we saw it gone, so one miss followed by days we couldn't read the page isn't enough.
+        state["facts_reported"] = sorted(k for k in since["fact_gone"] if k in reported or (k in seen_gone and lasted("fact_gone", k)))
+        reported = set(state["facts_reported"])
 
     out: dict[str, list[str]] = {}
     for e, what, u in used:
@@ -379,7 +388,7 @@ def check_pages(entries: list[dict], state: dict, today: dt.date, live: bool = T
             out.setdefault(f"Pages the daily check can't read, on listings nobody has checked in {STALE_DAYS} days", []).append(
                 f"{_label(e)}, {what}: {u}")
     for e, u, quote, key in facts:
-        if lasted("fact_gone", key):
+        if key in reported:
             out.setdefault("Facts that have gone from the page they came from (re-read the page, fix the listing, then update data/evidence.json)",
                            []).append(f"{_label(e)}: \"{quote}\" is no longer on {u}")
             e["facts_gone"] = True
@@ -390,7 +399,7 @@ def check_pages(entries: list[dict], state: dict, today: dt.date, live: bool = T
         u = e.get("url")
         e["link_status"] = "ok" if u in fallback else "broken" if u in since["dead"] else ""
         if lasted("dead", u):
-            e["link_warning"] = ("The page we linked to is gone, so this goes to the site's home page." if u in fallback or not live
+            e["link_warning"] = ("The page we linked to is gone, so this goes to the site's home page." if u in fallback
                                  else "The website hasn't loaded for several days.")
         elif e.get("facts_gone"):
             e["link_warning"] = "The web page we checked this against has changed since."

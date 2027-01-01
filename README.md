@@ -33,7 +33,8 @@ are A–Z. Region-wide services with no single location are listed once, in thei
    links that now land on another site or a home page, and quotes that have disappeared. Nothing
    is flagged until it has been wrong for 3 days. A dead link falls back to the site's home page
    right away. Facebook, Instagram, Google Docs and similar sites can't be tested, and a page that
-   refuses automated requests counts as "couldn't read", never as fine.
+   refuses automated requests, shows a bot check or has no text to read counts as "couldn't read",
+   never as fine.
 4. **Renders** `site/index.html` (works without JavaScript, prints cleanly, and follows the
    reader's light or dark device setting) plus `site/resources.csv` and `site/resources.json`,
    then deploys to GitHub Pages.
@@ -92,6 +93,7 @@ current values under `_if`:
 If the source later changes its hours, the override stops applying, the listing goes back to "Not
 confirmed", and the review issue says so. When a fact in `data/evidence.json` disappears, re-read
 the page, fix the listing, and replace or delete the quote.
+Don't record quotes about a single date ("Saturday, April 10"): they drop off the page once it passes.
 
 ## Filters
 

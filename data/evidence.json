@@ -535,10 +535,6 @@
   {
    "url": "https://abc11.com/post/high-produce-prices-fuel-demand-durham-community-garden-plots/18886239/",
    "quote": "demand is so high that there's now a waitlist for plots"
-  },
-  {
-   "url": "https://abc11.com/post/high-produce-prices-fuel-demand-durham-community-garden-plots/18886239/",
-   "quote": "Wednesday, April 15, 2026"
   }
  ],
  "Buy Nothing Project (find your local group)|Triangle-wide": [
@@ -677,10 +673,6 @@
   {
    "url": "https://www.catholiccharitiesraleigh.org/programs/catholic-parish-outreach-food-pantry/",
    "quote": "No referral needed."
-  },
-  {
-   "url": "https://www.catholiccharitiesraleigh.org/programs/catholic-parish-outreach-food-pantry/",
-   "quote": "Regular operation hours will resume on Monday, 1/4/27."
   }
  ],
  "Celebration Church|Raleigh": [
@@ -899,10 +891,6 @@
   {
    "url": "https://chathamtransit.org/faqs/",
    "quote": "In-County Service needs 48 hours notice."
-  },
-  {
-   "url": "https://chathamtransit.org/faqs/",
-   "quote": "Monday to Wednesday (from January 4) 6:00am – 6:00pm"
   }
  ],
  "Chatham/Lee Local Reentry Council|Pittsboro": [
@@ -1291,20 +1279,12 @@
  ],
  "Durham Bike Co-op|Durham": [
   {
-   "url": "https://durhambikecoop.corsizio.com/",
-   "quote": "Thu, Jan 7, 2027, 6:30 – 8:30 PM EST"
-  },
-  {
    "url": "https://durhambikecoop.org/",
    "quote": "The cost of membership is only $30 per year"
   },
   {
    "url": "https://durhambikecoop.org/",
    "quote": "The DBC generally operates by appointment."
-  },
-  {
-   "url": "https://durhambikecoop.corsizio.com/",
-   "quote": "Sun, Jan 3, 2027, 1:00 – 5:00 PM EST"
   }
  ],
  "Durham Center for Senior Life- 55+ Food Pantry|Durham": [
@@ -2349,6 +2329,10 @@
   {
    "url": "https://goraleigh.org/fare-faqs/",
    "quote": "Youths between ages 13 and 18 are eligible for a Youth GoPass"
+  },
+  {
+   "url": "https://goraleigh.org/riding-with-children/",
+   "quote": "Children age 12 and younger can ride GoRaleigh at no charge when traveling with an adult."
   }
  ],
  "GoTriangle Access (regional ADA paratransit)|Triangle-wide": [
@@ -3217,10 +3201,6 @@
   {
    "url": "https://www.lgbtqcenterofdurham.org/events/",
    "quote": "Drop in anytime during our open hours — no appointment needed."
-  },
-  {
-   "url": "https://www.lgbtqcenterofdurham.org/events/",
-   "quote": "January 4, 2027 4:30 pm - 6:30 pm"
   }
  ],
  "LGBTQ+ Youth Center (LGBTQ Center of Durham)|Durham": [
@@ -3229,8 +3209,12 @@
    "quote": "serves youth ages 12-24 through programming, drop-in space, and events"
   },
   {
-   "url": "https://www.lgbtqcenterofdurham.org/events/",
-   "quote": "January 6, 2027 4:30 pm - 7:00 pm"
+   "url": "https://www.lgbtqcenterofdurham.org/full-calendar/",
+   "quote": "4:30PM to 6:00PM | Ages 13-17"
+  },
+  {
+   "url": "https://www.lgbtqcenterofdurham.org/full-calendar/",
+   "quote": "5:30pm to 7:00 PM | Ages 18-20"
   }
  ],
  "LIFE House of Durham|Durham": [
@@ -3662,50 +3646,6 @@
  "Museum of Life and Science – Durham Community Days (free admission)|Durham": [
   {
    "url": "https://www.lifeandscience.org/visit/tickets/",
-   "quote": "Sunday, January 10"
-  },
-  {
-   "url": "https://www.lifeandscience.org/visit/tickets/",
-   "quote": "Friday, January 29"
-  },
-  {
-   "url": "https://www.lifeandscience.org/visit/tickets/",
-   "quote": "Sunday, February 7"
-  },
-  {
-   "url": "https://www.lifeandscience.org/visit/tickets/",
-   "quote": "Saturday, February 27"
-  },
-  {
-   "url": "https://www.lifeandscience.org/visit/tickets/",
-   "quote": "Thursday, March 4"
-  },
-  {
-   "url": "https://www.lifeandscience.org/visit/tickets/",
-   "quote": "Tuesday, March 16"
-  },
-  {
-   "url": "https://www.lifeandscience.org/visit/tickets/",
-   "quote": "Wednesday, April 7"
-  },
-  {
-   "url": "https://www.lifeandscience.org/visit/tickets/",
-   "quote": "Sunday, April 18"
-  },
-  {
-   "url": "https://www.lifeandscience.org/visit/tickets/",
-   "quote": "Sunday, May 9"
-  },
-  {
-   "url": "https://www.lifeandscience.org/visit/tickets/",
-   "quote": "Wednesday, May 19"
-  },
-  {
-   "url": "https://www.lifeandscience.org/visit/tickets/",
-   "quote": "Monday, June 21"
-  },
-  {
-   "url": "https://www.lifeandscience.org/visit/tickets/",
    "quote": "Durham County residents get in free with current proof of residence"
   }
  ],
@@ -3818,14 +3758,6 @@
   }
  ],
  "NC State Veterinary Medicine – Community Access Program (mobile vet clinics)|Triangle-wide": [
-  {
-   "url": "https://cvm.ncsu.edu/nc-state-community-access-program/",
-   "quote": "1/14/2027, Durham: Veterinary Clinic 9:30 am to 2 pm"
-  },
-  {
-   "url": "https://cvm.ncsu.edu/nc-state-community-access-program/",
-   "quote": "1/21/2027, Chatham County: Veterinary Clinic 9:30 am to 2:00 pm"
-  },
   {
    "url": "https://cvm.ncsu.edu/nc-state-community-access-program/",
    "quote": "There is a suggested fee of $10 per pet but no formal charge for services."
@@ -4276,22 +4208,6 @@
  "Orange County Animal Services – Low-Cost Vaccine & Microchip Clinic (Chapel Hill)|Chapel Hill": [
   {
    "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-   "quote": "Saturday, February 27, 9:00 a.m. – 12:00 p.m."
-  },
-  {
-   "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-   "quote": "Saturday, April 10, 9:00 a.m. – 12:00 p.m."
-  },
-  {
-   "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-   "quote": "Saturday, September 18, 9:00 a.m. – 12:00 p.m."
-  },
-  {
-   "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-   "quote": "Saturday, November 13, 9:00 a.m. – 12:00 p.m."
-  },
-  {
-   "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
    "quote": "1-year and 3-year rabies vaccinations are $10 each"
   },
   {
@@ -4320,34 +4236,6 @@
   }
  ],
  "Orange County Animal Services – Rabies & Microchip Clinic (Hillsborough)|Hillsborough": [
-  {
-   "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-   "quote": "Friday, January 22, 3:00 p.m. – 5:00 p.m."
-  },
-  {
-   "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-   "quote": "Friday, March 19, 4:00 p.m. – 6:00 p.m."
-  },
-  {
-   "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-   "quote": "Friday, May 21, 4:00 p.m. – 6:00 p.m."
-  },
-  {
-   "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-   "quote": "Friday, June 4, 4:00 p.m. – 6:00 p.m."
-  },
-  {
-   "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-   "quote": "Friday, August 27, 4:00 p.m. – 6:00 p.m."
-  },
-  {
-   "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-   "quote": "Friday, October 15, 4:00 p.m. – 6:00 p.m."
-  },
-  {
-   "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-   "quote": "Friday, December 10, 3:00 p.m. – 5:00 p.m."
-  },
   {
    "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
    "quote": "1-year and 3-year rabies vaccinations are $10 each"
@@ -5332,10 +5220,6 @@
  "SPCA Wake – Microchip & Vaccine Wellness Clinics|Raleigh": [
   {
    "url": "https://spcawake.org/wellness",
-   "quote": "Upcoming Clinic: Saturday, January 30, 2027"
-  },
-  {
-   "url": "https://spcawake.org/wellness",
    "quote": "FREE thanks to a grant from Petco Love"
   }
  ],
@@ -5493,10 +5377,6 @@
   {
    "url": "https://shepherds-table.org/",
    "quote": "M-F 11AM to Noon"
-  },
-  {
-   "url": "https://shepherds-table.org/",
-   "quote": "Free Lunch in Raleigh"
   }
  ],
  "Shining Light in Darkness|Durham": [
@@ -5765,10 +5645,6 @@
   {
    "url": "https://www.stepupministry.org/stepup-ministry-employment-academy",
    "quote": "FREE Employment Academy Boot Camps to anyone between the ages of 18 and 60"
-  },
-  {
-   "url": "https://www.stepupministry.org/stepup-ministry-employment-academy",
-   "quote": "2026 Start Dates:"
   }
  ],
  "Stonecrest Apartments – Raleigh Dream Center mobile pantry|Raleigh": [
@@ -5919,10 +5795,6 @@
  ],
  "The Way Church|Garner": [
   {
-   "url": "https://the-way.church/contact",
-   "quote": "The Way is a church in Garner"
-  },
-  {
    "url": "https://the-way.church/events",
    "quote": "8am until food gone"
   },
@@ -6029,10 +5901,6 @@
   {
    "url": "https://guides.lib.unc.edu/library-makerspace/seed-library",
    "quote": "The Library MakerSpace’s Seed Library operates as a free-to-use, hands-on educational resource"
-  },
-  {
-   "url": "https://guides.lib.unc.edu/library-makerspace/seed-library",
-   "quote": "Jan 30, 2026 11:43 AM"
   }
  ],
  "UNC School of Law – Military and Veterans Law Clinic|Chapel Hill": [

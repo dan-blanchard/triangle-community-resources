@@ -44,7 +44,8 @@ def add_upcoming(e: dict, today: dt.date) -> bool:
 
 
 # "The 2027 schedule isn't posted yet": true when written, and worth looking for again later.
-_NOT_YET = re.compile(r"(?:n['’]t|\bnot|\bno)\b[^.;]*\b(?:posted|announced|published|scheduled|set|listed)\b[^.;]*\b(?:yet|as of)\b", re.I)
+_NOT_YET = re.compile(r"(?:n['’]t|\bnot|\bno)\b[^.;]*\b(?:posted|announced|published|scheduled|set|listed)\b[^.;]*\b(?:yet|as of)\b"
+                      r"|(?:n['’]t|\bnot) yet (?:been )?(?:posted|announced|published|scheduled|set|listed)\b", re.I)
 LOOK_AGAIN_DAYS = 21
 
 
