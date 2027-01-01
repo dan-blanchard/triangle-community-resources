@@ -187,7 +187,13 @@
     "cost": "some_free",
     "source_url": "https://kramden.org/kramden-tech-scholars/",
     "checked": "2027-01-01",
-    "notes": "Applications for the student and low-income adult programs are closed until January 11, 2027. Adult program: kramden.org/get-tech/computers-for-low-income-adults/. Community sales are open to the public, one Thursday a month, 4–5pm (dates: kramden.org/community-sales-ebay/). Email info@kramden.org."
+    "upcoming": [
+      {"date": "2027-01-21", "text": "Community sale, 4–5pm"},
+      {"date": "2027-02-18", "text": "Community sale, 4–5pm"},
+      {"date": "2027-03-18", "text": "Community sale, 4–5pm"},
+      {"date": "2027-04-15", "text": "Community sale, 4–5pm"}
+    ],
+    "notes": "Applications for the student and low-income adult programs are closed until January 11, 2027. Adult program: kramden.org/get-tech/computers-for-low-income-adults/. Community sales are open to the public, Thursdays 4–5pm every 3–4 weeks (dates: kramden.org/get-tech/community-sales/). Email info@kramden.org."
   },
   {
     "name": "Kidznotes – Durham Nucleo (low-cost after-school orchestra)",
