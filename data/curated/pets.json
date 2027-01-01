@@ -33,7 +33,7 @@
     "hours": "",
     "access": "Start with the online Helpline form and choose 'Temporary Pet Housing'. Placement depends on foster availability.",
     "cost": "free",
-    "source_url": "https://spcawake.org/temporarypethousing/",
+    "source_url": "https://spcawake.org/helpline/",
     "checked": "2026-11-10",
     "notes": "The Helpline form also covers pet food, vet care, behavior and rehoming. Spanish is available on the website."
   },
@@ -74,7 +74,7 @@
     "cost": "low_cost_membership",
     "source_url": "https://spcawake.org/wellness",
     "checked": "2026-11-10",
-    "notes": "Microchip $5, 1-year rabies $10, FVRCP (cats) $5, DAPP (dogs) $5, collar and engraved tag $5. Fees count as donations and are not refunded. Microchips and distemper vaccines $5, rabies shots $10, collar with ID tag $5."
+    "notes": "Distemper vaccines (FVRCP for cats, DAPP for dogs) are free through a Petco Love grant. Microchip $5, 1-year rabies vaccine $10, collar and engraved ID tag $5. Fees count as donations and are not refunded."
   },
   {
     "name": "SAFE Haven for Cats – Pet Food Pantry",

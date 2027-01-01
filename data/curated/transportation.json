@@ -26,12 +26,12 @@
   "org_type": "public",
   "description": "GoTriangle regional buses link Raleigh, Durham, Chapel Hill, Cary, RTP and RDU. Full fare is $2.50 (daily cap $5), and discount fare is $1.25 (daily cap $2.50). Seniors, youth and Transit Assistance Pass holders can ride free with a GoPass.",
   "address": "",
-  "url": "https://gotriangle.org/fares",
+  "url": "https://gotriangle.org/fares-and-passes/",
   "phone": "919-485-7433 (919-485-RIDE)",
   "hours": "",
   "access": "Free with GoPass: seniors 65+ and youth 13–18 (parent or guardian signs them up). Discount GoPass for riders with a disability. Each needs a free Umo account and an online form.",
   "cost": "some_free",
-  "source_url": "https://gotriangle.org/fares",
+  "source_url": "https://gotriangle.org/fares-and-passes/",
   "checked": "2026-11-10",
   "notes": "To sign up: make a Umo account, then fill out the Senior, Youth or Disability GoPass form on gotriangle.org. Senior and youth GoPasses also cover GoRaleigh buses. Low-income adults: see the Transit Assistance Pass. Call 919-485-RIDE (7433) for trip planning across all Triangle bus systems. Free with a GoPass for seniors 65+, youth 13-18 and Transit Assistance Pass holders; others pay $2.50 ($1.25 discount fare)."
  },
@@ -460,7 +460,7 @@
    "Transportation"
   ],
   "org_type": "nonprofit",
-  "description": "Chatham County's community transportation provider. In-County Service gives curb-to-curb rides anywhere in the county, and since October 1, 2026 Transit On Demand gives same-day rides in Pittsboro. Vehicles are wheelchair-accessible, and non-emergency medical rides are available to every county resident.",
+  "description": "Chatham County's community transportation provider. In-County Service gives curb-to-curb rides anywhere in the county, and Transit On Demand gives same-day rides inside Pittsboro and inside Siler City. Vehicles are wheelchair-accessible, and non-emergency medical rides are available to every county resident.",
   "address": "127 Dr. Martin Luther King Jr. Dr., Pittsboro, NC 27312",
   "url": "https://chathamtransit.org/",
   "phone": "919-542-5136; TTY 800-735-2962",
@@ -469,7 +469,7 @@
   "cost": "low_cost_membership",
   "source_url": "https://chathamtransit.org/faqs/",
   "checked": "2026-11-10",
-  "notes": "Fares go by distance, each way: $2 (0–3 mi), $3 (3.1–5), $4 (5.1–7), $5 (7.1–10), $7 (10.1–13), up to $13 (25.1–27 mi). Pay when boarding; drivers can't make change. Children under 13 ride free with a parent, and one aide or attendant rides free. Out-of-county medical trips are arranged case by case. Transit On Demand in Pittsboro runs Mon–Wed 6 a.m.–8 p.m., Thu 6 a.m.–9 p.m., Fri 6 a.m.–10 p.m., Sat 11 a.m.–10 p.m., Sun 1–6 p.m. Fares by distance, $2 to $13 each way; children under 13 with a parent and one aide ride free."
+  "notes": "Fares go by distance, each way: $2 (0–3 mi), $3 (3.1–5), $4 (5.1–7), $5 (7.1–10), $7 (10.1–13), up to $13 (25.1–27 mi). Pay when boarding; drivers can't make change. Children under 13 ride free with a parent, and one aide or attendant rides free. Out-of-county medical trips are arranged case by case. Transit On Demand in Pittsboro runs Mon–Wed 6 a.m.–6 p.m., Thu 6 a.m.–9 p.m., Fri 6 a.m.–10 p.m., Sat 11 a.m.–10 p.m., Sun 1–6 p.m. In Siler City it runs Mon–Fri 7 a.m.–7 p.m. and costs $5 a ride. Fares by distance, $2 to $13 each way; children under 13 with a parent and one aide ride free."
  },
  {
   "name": "NC Medicaid – free rides to medical appointments (NEMT)",
