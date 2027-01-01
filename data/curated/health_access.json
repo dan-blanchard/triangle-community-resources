@@ -180,7 +180,7 @@
   "access": "Call for an appointment (press 2). Family planning is confidential.",
   "cost": "sliding_scale",
   "source_url": "https://orangecountync.gov/919/Clinic---Medical",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "STI tests, counseling and treatment are free (except HIV treatment); ask about PrEP and PEP. Family planning fees are based on income; Medicaid and Family Planning Medicaid accepted. Free or low-cost breast and cervical cancer screening for uninsured people under 250% of poverty. Primary care is only for family planning, prenatal and child health patients ($20 minimum, then sliding fee). Free vaccines for eligible children (VFC); no travel vaccines. Free interpreters."
  },
  {
@@ -199,7 +199,7 @@
   "access": "Call for an appointment (press 2). Family planning is confidential.",
   "cost": "sliding_scale",
   "source_url": "https://orangecountync.gov/919/Clinic---Medical",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "STI tests, counseling and treatment are free (except HIV treatment); ask about PrEP and PEP. Family planning fees are based on income; Medicaid and Family Planning Medicaid accepted. Free or low-cost breast and cervical cancer screening for uninsured people under 250% of poverty. Primary care is only for family planning, prenatal and child health patients ($20 minimum, then sliding fee). Free vaccines for eligible children (VFC); no travel vaccines. Free interpreters."
  },
  {
@@ -329,7 +329,7 @@
   "access": "Insurance not required; ask about the Sliding Scale Discount Program when you call.",
   "cost": "sliding_scale",
   "source_url": "https://piedmonthealth.org/chc-locations-overview",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Cost depends on your sliding-scale tier, insurance and services. Same building as the Piedmont Health Carrboro medical center."
  },
  {
@@ -348,7 +348,7 @@
   "access": "Insurance not required; ask about the Sliding Scale Discount Program when you call.",
   "cost": "sliding_scale",
   "source_url": "https://piedmonthealth.org/chc-locations-overview",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": ""
  },
  {
@@ -420,7 +420,7 @@
   "access": "Call or text 1-855-PEERS-NC. No insurance, referral, appointment or documents needed.",
   "cost": "free",
   "source_url": "https://promiseresourcenetwork.org/our-programs/nc-peer-warm-line",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Calls last up to 15 minutes; you can call back every two hours. Not a crisis line; in crisis call or text 988."
  },
  {
@@ -439,7 +439,7 @@
   "access": "Hub is walk-in; no referral or appointment. Café is a free membership; guests may visit up to 3 times before joining, with weekly orientations.",
   "cost": "free",
   "source_url": "https://promiseresourcenetwork.org/our-programs/recovery-cafe-raleigh",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Café has a Narcan mailbox. Monthly calendars are on PRN's site."
  },
  {
@@ -457,7 +457,7 @@
   "access": "Adults 18+. Stays are voluntary; not a clinical facility (no medication changes).",
   "cost": "free",
   "source_url": "https://promiseresourcenetwork.org/get-support/",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Stays of up to about a week; daily rides to PRN's Raleigh Recovery Hub. Address not published; call."
  },
  {
@@ -475,7 +475,7 @@
   "access": "Schedule online or by phone. Open Enrollment for 2027 coverage ends January 15, 2027.",
   "cost": "free",
   "source_url": "https://ncnavigator.org/get-help/",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Statewide network led by Legal Aid of North Carolina."
  },
  {
@@ -493,7 +493,7 @@
   "access": "Walk in, or apply online at epass.nc.gov. Drop boxes inside and outside the building; Lobby 28 on the 2nd floor.",
   "cost": "free",
   "source_url": "https://dconc.gov/Social-Services/Medicaid",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Fax applications to 919-560-8501; report changes to DCoMedicaid@dconc.gov. NC Medicaid Contact Center: 1-888-245-0179."
  },
  {
@@ -511,7 +511,7 @@
   "access": "Walk in, call, or apply online at epass.nc.gov.",
   "cost": "free",
   "source_url": "https://orangecountync.gov/378/Social-Services",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Also at Southern Human Services Center, 2501 Homestead Rd, Chapel Hill. Email dssinfo@orangecountync.gov."
  },
  {
@@ -529,7 +529,7 @@
   "access": "Serves Durham, Orange, Wake, Chatham and other nearby counties. Toll-free 800-999-5737; video phone 919-890-0858; TTY 919-839-6120.",
   "cost": "free",
   "source_url": "https://www.ncdhhs.gov/divisions/services-deaf-and-hard-hearing-dsdhh/dsdhh-regional-centers",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Telephone equipment requires NC residency, a certificate of disability and income up to 250% of poverty; weather alert radios need only NC residency and proof of hearing loss."
  },
  {
@@ -547,7 +547,7 @@
   "access": "Income-based. Apply through your county's Social Worker for the Blind or local DSB district office. Spanish: 1-800-662-7030.",
   "cost": "low_cost_membership",
   "source_url": "https://www.ncdhhs.gov/assistance/vision-loss/medical-eye-care-program",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Help depends on available funds; eligibility is decided by a Social Worker for the Blind. $5 co-pay on eye exams; the program pays for approved surgery, treatment and medicine for those who qualify."
  },
  {
