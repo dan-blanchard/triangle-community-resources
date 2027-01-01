@@ -78,7 +78,7 @@ Pushing any of these to `main` triggers a rebuild right away.
 - **"Not confirmed with the program. Call before you go."** A scraped listing nobody has compared
   with the program itself, or an entry whose `unconfirmed` includes `all`.
 - **"We couldn't confirm the hours."** An entry whose `unconfirmed` names a field.
-- **"This program's web page has changed since we checked it."** A quote in `data/evidence.json`
+- **"The web page we checked this against has changed since."** A quote in `data/evidence.json`
   has been gone for 3 days.
 - **"(may be out of date)"** Last checked more than 90 days ago.
 

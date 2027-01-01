@@ -349,9 +349,11 @@ def check_pages(entries: list[dict], state: dict, today: dt.date, live: bool = T
                 now["moved"].add(u)
                 state.setdefault("moved_to", {})[u] = p.final
         for _, u, quote, key in facts:
-            if found[u].status == "dead" or (found[u].status == "ok" and not pages.contains(found[u], quote)):
+            page = found[u]
+            readable = page.status == "ok" and page.text  # a PDF or an empty shell has no text to search
+            if page.status == "dead" or (readable and not pages.contains(page, quote)):
                 now["fact_gone"].add(key)
-            elif found[u].status == "blocked" and key in since["fact_gone"]:
+            elif not readable and key in since["fact_gone"]:
                 now["fact_gone"].add(key)  # can't tell today, so leave it as it was
         for kind in _PROBLEMS:
             since[kind] = {k: since[kind].get(k, today.isoformat()) for k in sorted(now[kind])}
@@ -391,7 +393,7 @@ def check_pages(entries: list[dict], state: dict, today: dt.date, live: bool = T
             e["link_warning"] = ("The page we linked to is gone, so this goes to the site's home page." if u in fallback or not live
                                  else "The website hasn't loaded for several days.")
         elif e.get("facts_gone"):
-            e["link_warning"] = "This program's web page has changed since we checked it."
+            e["link_warning"] = "The web page we checked this against has changed since."
         else:
             e["link_warning"] = ""
         if u in fallback:
