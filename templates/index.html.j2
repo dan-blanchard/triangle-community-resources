@@ -238,7 +238,7 @@ article.r.flash{outline:3px solid var(--accent);outline-offset:2px}
           <dl class="facts">
             {% if e.hours %}<dt>When</dt><dd{{ cls(e.hours) }}>{{ e.hours|linkify }}</dd>{% endif %}
             {% if e.address %}<dt>Where</dt><dd class="key">{% set m = e|maps %}{% if m %}<a class="act" href="{{ m }}" rel="noopener">{{ e.address }}</a>{% else %}{{ e.address }}{% endif %}</dd>{% endif %}
-            {% if e.phone %}<dt>Call</dt><dd class="key"><a class="act" href="tel:{{ e.phone|tel }}">{{ e.phone }}</a></dd>{% endif %}
+            {% if e.phone %}<dt>Call</dt><dd class="key">{{ e.phone|phone_links }}</dd>{% endif %}
             {% if e.url %}<dt>Web</dt><dd><a class="act" href="{{ e.url }}" rel="noopener">{{ e.url|domain }}</a></dd>{% endif %}
             {% if e.access %}<dt>Access</dt><dd{{ cls(e.access) }}>{{ e.access|linkify }}</dd>{% endif %}
             {% if e.notes %}<dt>Note</dt><dd{{ cls(e.notes, "note") }}>{{ e.notes|linkify }}</dd>{% endif %}
