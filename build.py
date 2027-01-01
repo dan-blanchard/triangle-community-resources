@@ -222,6 +222,19 @@ def same_site_names(a: str, b: str) -> bool:
     return bool(ta & tb) or difflib.SequenceMatcher(None, norm_name(a), norm_name(b)).ratio() >= 0.6
 
 
+def separate_places(a: dict, b: dict) -> bool:
+    """Two scraped rows at different street addresses that aren't clearly one program: the names
+    differ, or both give a phone number and the numbers differ. (Researched entries are written
+    knowing what the lists say, so they still absorb a list's old address.)"""
+    if a.get("curated_file") or b.get("curated_file"):
+        return False
+    sa, sb = street_key(a["address"]), street_key(b["address"])
+    if not sa or not sb or sa == sb:
+        return False
+    pa, pb = _phone_key(a), _phone_key(b)
+    return norm_name(a["name"]) != norm_name(b["name"]) or bool(pa and pb and pa != pb)
+
+
 def dedupe(entries: list[dict]) -> list[dict]:
     aliases = {k.lower(): v for k, v in json.loads(ALIASES.read_text()).items() if not k.startswith("_")} if ALIASES.exists() else {}
     out: list[dict] = []
@@ -238,7 +251,7 @@ def dedupe(entries: list[dict]) -> list[dict]:
                 continue
             ok = norm_name(o["name"])
             both_curated = bool(o.get("curated_file") and e.get("curated_file"))
-            if not same_program_kind(o["name"], e["name"]):
+            if not same_program_kind(o["name"], e["name"]) or separate_places(o, e):
                 continue
             if ok == key or (not both_curated and min(len(ok), len(key)) >= 14 and (ok.startswith(key) or key.startswith(ok))) \
                     or (o["city"] == e["city"] and similar_names(ok, key)):
@@ -263,6 +276,8 @@ def dedupe(entries: list[dict]) -> list[dict]:
             # Scraped rows often carry only a county-level town guess, so let them merge
             # into an entry in another town when the name or the exact page matches.
             for o in out:
+                if separate_places(o, e):
+                    continue
                 if norm_name(o["name"]) == key or (e["url"] and o["url"] and _url_key(o["url"]) == _url_key(e["url"])):
                     match = o
                     break
