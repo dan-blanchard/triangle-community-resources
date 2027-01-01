@@ -9,13 +9,13 @@
   "org_type": "mutual_aid",
   "description": "Outdoor community fridge and pantry run by Durham Community Fridges, a volunteer mutual-aid project (\"solidarity, not charity\"). Take what you need, leave what you can. This was the group's first fridge, opened in 2022.",
   "address": "1902 W. Main St., Durham, NC 27705",
-  "url": "https://durhamcommunityfridges.com/",
+  "url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
   "phone": "",
   "hours": "24/7",
   "access": "No ID, no questions asked, no limits",
   "cost": "free",
-  "source_url": "https://www.instagram.com/durmcommunityfridges/",
-  "notes": "The same church hosts a free 24/7 naloxone vending machine. Fresh Start Durham's shower trailer has also visited on Wednesday mornings; confirm current schedule with Fresh Start.",
+  "source_url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
+  "notes": "Bus route 11 stops at Broad/Main. The website's locations page has the fridge's latest status. The same church hosts a free 24/7 naloxone vending machine. Fresh Start Durham's shower trailer has also visited on Wednesday mornings; confirm current schedule with Fresh Start.",
   "checked": "2026-12-01"
  },
  {
@@ -28,13 +28,13 @@
   "org_type": "mutual_aid",
   "description": "Outdoor community fridge and pantry shelf at The Scrap Exchange in Lakewood, run by the volunteers of Durham Community Fridges. Free fresh food for anyone.",
   "address": "2050 Chapel Hill Rd., Durham, NC 27707",
-  "url": "https://durhamcommunityfridges.com/",
+  "url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
   "phone": "",
   "hours": "24/7",
   "access": "No ID, no questions asked",
   "cost": "free",
-  "source_url": "https://www.instagram.com/durmcommunityfridges/",
-  "notes": "Durham Food Not Bombs also shares food outside the Scrap Exchange on the first Saturday of each month.",
+  "source_url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
+  "notes": "Bus route 10 stops at Chapel Hill/Palmer. The website's locations page has the fridge's latest status. Durham Food Not Bombs also shares food outside the Scrap Exchange on the first Saturday of each month.",
   "checked": "2026-12-01"
  },
  {
@@ -47,13 +47,13 @@
   "org_type": "mutual_aid",
   "description": "Outdoor community fridge and pantry at Braggtown Baptist Church in north Durham, run by Durham Community Fridges. Take what you need, leave what you can.",
   "address": "3218 N. Roxboro St., Durham, NC 27704",
-  "url": "https://durhamcommunityfridges.com/",
+  "url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
   "phone": "",
   "hours": "24/7",
   "access": "No ID, no questions asked",
   "cost": "free",
-  "source_url": "https://www.instagram.com/durmcommunityfridges/",
-  "notes": "Fridge check-in form is available through the group's Linktree (linktr.ee/durmco).",
+  "source_url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
+  "notes": "Bus route 4 stops at Roxboro/Channing. The website's locations page has the fridge's latest status.",
   "checked": "2026-12-01"
  },
  {
@@ -395,8 +395,8 @@
   "hours": "Deliveries Mon 1–6 pm; mobile outreach Wed 1–6 pm; fixed site Fri 3–6 pm",
   "access": "Call, text or Signal to set up a delivery or find the mobile location. At the fixed site, knock at the Elizabeth St. door by the back lot.",
   "cost": "free",
-  "source_url": "https://www.nchrc.org/syringe-services-programs/",
-  "notes": "Contact: Loftin Wilson, loftin@nchrc.org. NCHRC was active on Durham's opioid task force in Nov 2025.",
+  "source_url": "https://www.ncdhhs.gov/syringe-services-programs-north-carolina/download",
+  "notes": "These times come from the state's May 2025 program list, so call or text before you go. That list also says free, low-barrier buprenorphine, wound care and primary care are available every other Wednesday. Contact: Loftin Wilson, loftin@nchrc.org.",
   "checked": "2026-11-10"
  },
  {

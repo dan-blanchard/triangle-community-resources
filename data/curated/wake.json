@@ -337,12 +337,12 @@
   "description": "Free naloxone (Narcan) kits and syringe services, prioritizing people who use drugs and their families. Mobile and peer exchange is available by call or text.",
   "address": "804 E Edenton St, Raleigh, NC",
   "url": "https://www.nchrc.org/",
-  "phone": "(919) 523-4303",
+  "phone": "(336) 543-8050 (main office); (919) 523-4303 (call or text, per Wake County)",
   "hours": "Wed–Fri noon–5 pm",
   "access": "No ID; call or text before visiting",
   "cost": "free",
-  "source_url": "https://www.wake.gov/departments-government/health-human-services/public-health-and-medical-services/health-promotion-and-chronic-disease-prevention/drug-use-and-overdose-prevention/wake-county-drug-overdose-prevention-coalition/access-naloxone-and-syringe-exchange",
-  "notes": "NCHRC says staff are mostly in the field, so call or text first. Its contact page lists its main office at 4024 Barrett Dr, Suite 101.",
+  "source_url": "https://www.nchrc.org/about-us/contact/",
+  "notes": "This is NCHRC's main office. It says most staff work in the field, so call before you visit. The hours come from an older Wake County page and may have changed. The state's May 2025 list gives (984) 800-4124 for Wake County outreach.",
   "checked": "2026-11-10"
  },
  {
@@ -563,12 +563,12 @@
   "address": "Raleigh Pathways Center, 900 S Wilmington St, Raleigh, NC 27601",
   "url": "https://raleighnc.gov/housing/services/raleigh-tool-share",
   "phone": "(919) 996-6100",
-  "hours": "Pickup Wed or Fri 9 am–noon; return the following Monday 9 am–noon",
-  "access": "Raleigh city-limits residents; NC ID and proof of residency; online request form",
+  "hours": "By confirmed appointment only: pickup Wed 9 am–noon, return Mon 9 am–noon. Closed on City holidays.",
+  "access": "Adults 18+ living in Raleigh city limits, for personal, non-commercial use. Send the online request form, then wait for staff to confirm before you come. Bring a government-issued photo ID and proof of Raleigh residency (such as a utility bill or lease), and sign a loan agreement at pickup.",
   "cost": "free",
   "source_url": "https://raleighnc.gov/housing/services/raleigh-tool-share",
-  "notes": "Non-commercial use only. You sign a liability release at pickup. Not low-barrier: needs ID and an address.",
-  "checked": "2026-11-10"
+  "notes": "Bring a vehicle that fits the equipment; staff can't load it for you.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Wake County Human Services (Swinburne)",
@@ -650,7 +650,7 @@
   "access": "Open to all",
   "cost": "free",
   "source_url": "https://triangleonthecheap.com/free-markets-in-the-triangle/",
-  "notes": "From Triangle on the Cheap's free-markets roundup (updated Sept 2026). I couldn't find an organizer page, so check before going.",
+  "notes": "From Triangle on the Cheap's free-markets roundup (updated Sept 2026). Check before going.",
   "checked": "2026-11-10"
  },
  {
@@ -974,13 +974,13 @@
   "org_type": "nonprofit",
   "description": "Free rural clinic for uninsured adults in eastern Wake and nearby counties. Also runs a monthly drive-through food distribution.",
   "address": "1303 Water Plant Rd, Zebulon, NC 27597",
-  "url": "",
+  "url": "http://www.shepherdscaremc.com/",
   "phone": "(919) 404-2474",
-  "hours": "Food distribution: 3rd Wednesday of each month, 1 pm (drive-through)",
+  "hours": "Clinic office Mon–Fri 8 am–5 pm. Food distribution: 3rd Wednesday of each month, 1 pm (drive-through)",
   "access": "Clinic: uninsured adults ages 18–64, by appointment only; you must apply first. Food: drive-through.",
   "cost": "free",
-  "source_url": "https://foodshuttle.org/Find%20Food/August-2026-Food-Resources-Guide.pdf",
-  "notes": "The food schedule is from the July 2026 Food Shuttle guide. Clinic details (primary care, behavioral health, free) are from older directory listings. Call to check clinic hours and whether it's taking new patients.",
+  "source_url": "http://www.shepherdscaremc.com/contact/",
+  "notes": "Services include primary care, behavioral health, specialist referrals and help with prescriptions. Some county and directory pages still list 304 Pony Rd; the clinic's own site gives the Water Plant Rd address. The food schedule is from the July 2026 Food Shuttle guide. Call to ask about appointments.",
   "checked": "2026-11-10"
  },
  {

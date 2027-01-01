@@ -25,16 +25,16 @@
    "Borrow Things"
   ],
   "org_type": "public",
-  "description": "City program that lends battery-powered yard equipment for free: self-propelled mowers, string trimmers and leaf blowers (four of each).",
+  "description": "City program that lends battery-powered yard equipment for free: self-propelled mowers, string trimmers and leaf blowers. You can borrow one of each at a time.",
   "address": "Raleigh Pathways Center, 900 S. Wilmington Street, Raleigh, NC 27601",
   "url": "https://raleighnc.gov/community/services/raleigh-tool-share",
   "phone": "(919) 996-6100",
-  "hours": "Pickup Wed and Fri 9am–12pm; return the following Monday 9am–12pm",
-  "access": "Raleigh city-limits residents, non-commercial use only. Submit the online lending request form. Bring an NC-issued ID and proof of Raleigh residency (such as a utility bill), and sign a loan agreement at pickup.",
+  "hours": "By confirmed appointment only: pickup Wed 9 am–noon, return Mon 9 am–noon. Closed on City holidays.",
+  "access": "Adults 18+ living in Raleigh city limits, for personal, non-commercial use. Send the online request form, then wait for staff to confirm before you come. Bring a government-issued photo ID and proof of Raleigh residency (such as a utility bill or lease), and sign a loan agreement at pickup.",
   "cost": "free",
   "source_url": "https://raleighnc.gov/community/services/raleigh-tool-share",
-  "notes": "Run by the Housing & Neighborhoods and Community Engagement departments.",
-  "checked": "2026-11-10"
+  "notes": "Run by the city's Community Engagement department. Bring a vehicle that fits the equipment; staff can't load it for you. If a tool isn't available, you may be offered a spot on the waitlist.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Durham County Library – Maker + STEAM Kit Checkout",

@@ -29,13 +29,13 @@
   "org_type": "community_org",
   "description": "Volunteer-run nonprofit bike co-op. At open workshops you can fix your own bike with free tools and help from volunteer mechanics, and earn a refurbished bike by working on it.",
   "address": "Dr. Martin Luther King Jr. Park, 1120 Hillsborough Rd, Carrboro, NC 27510 (between the pump track and the community gardens)",
-  "url": "https://www.recyclery.org/",
+  "url": "https://www.recyclery.org/what-we-do.html",
   "phone": "",
-  "hours": "",
-  "access": "Drop in during open workshop hours",
+  "hours": "Free bike repair clinics Saturdays 10 am–2 pm",
+  "access": "Drop in during the Saturday clinic",
   "cost": "free",
-  "source_url": "https://www.recyclery.org/",
-  "notes": "Moved to MLK Park in 2025 and says it is restarting workshop hours in a limited capacity. Its website gives no current schedule, so check Instagram @recyclerync or the site's Events page. The free-parts and earn-a-bike details come from a 2022 Local Reporter column.",
+  "source_url": "https://www.recyclery.org/what-we-do.html",
+  "notes": "Its home page says it is restarting in a limited capacity at MLK Park, so check Instagram @recyclerync before you go. The free-parts and earn-a-bike details come from a 2022 Local Reporter column.",
   "checked": "2026-11-10"
  },
  {
