@@ -179,5 +179,22 @@
   "reason": "Probably closed or moved: Durham Community Fridges' own locations page lists only St. Joseph's, Braggtown Baptist and The Scrap Exchange (https://www.durhamcommunityfridges.com/locations--check-in.html). Still in Durham Open Data.",
   "kind": "probably_closed",
   "checked": "2027-01-01"
+ },
+ {
+  "pattern": "^More\\ in\\ my\\ Basket\\ Food\\ Program\\ \\(NC\\ State\\ University$",
+  "reason": "Stopped helping people apply for SNAP on October 1, 2026 (morefood.org/contact-us)",
+  "kind": "closed",
+  "checked": "2027-01-01"
+ },
+ {
+  "pattern": "^Pleasant\\ Grove\\ Missionary$",
+  "reason": "Duplicate of 'Pleasant Grove Baptist Church' (same pantry; checked 2027-01-01)",
+  "kind": "duplicate",
+  "of": "Pleasant Grove Baptist Church"
+ },
+ {
+  "pattern": "^St\\.\\ Philip\\ Lutheran\\ Church$",
+  "reason": "Volunteers pack bag lunches at the church and deliver them elsewhere; no meal is served there (st-philip.org/serving-opportunities/brown-bag-ministry)",
+  "kind": "out_of_scope"
  }
 ]

@@ -16,20 +16,12 @@
   "checked": "2026-12-01"
  },
  {
-  "name": "Fairmont UMC",
+  "name": "Fairmont UMC – Little Food Pantry",
   "city": "Raleigh",
   "basis": "affirming_directory",
   "evidence": "Reconciling Ministries Network map: \"Fairmont UMC – Raleigh, NC, 2501 Clark Ave\".",
   "evidence_url": "https://rmnetwork.org/find-a-reconciling-ministry/",
   "checked": "2026-12-01"
- },
- {
-  "name": "St. Philip Lutheran Church",
-  "city": "Raleigh",
-  "basis": "affirming_directory",
-  "evidence": "ReconcilingWorks Reconciling in Christ finder: \"St. Philip Lutheran Church, 7304 Falls of Neuse Road, Raleigh NC\".",
-  "evidence_url": "https://www.reconcilingworks.org/ric/findric/",
-  "checked": "2026-11-10"
  },
  {
   "name": "Pullen Memorial Baptist Church",
@@ -128,7 +120,7 @@
   "checked": "2026-12-01"
  },
  {
-  "name": "Alliance Behavioral Health",
+  "name": "Alliance Health",
   "city": "Durham",
   "basis": "nondiscrimination_policy",
   "evidence": "Notice of Nondiscrimination: won't deny benefits or treat any person differently based on sexual orientation, gender identity, gender expression, LGBTQ+ status, among others.",
@@ -389,14 +381,6 @@
   "basis": "affirming_statement",
   "evidence": "\"We recognize the importance of being welcoming and affirming to the LGBTQ+ members of our community and their families.\"",
   "evidence_url": "https://elpueblo.org/policy-change/",
-  "checked": "2026-11-10"
- },
- {
-  "name": "More in my Basket Food Program (NC State University",
-  "city": "Triangle-wide",
-  "basis": "nondiscrimination_policy",
-  "evidence": "NC State University prohibits discrimination and harassment based upon ... gender identity ... sexual orientation (shown on program pages).",
-  "evidence_url": "https://morefood.org/our-programs/more-in-my-basket/",
   "checked": "2026-11-10"
  },
  {
