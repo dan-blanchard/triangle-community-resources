@@ -113,8 +113,8 @@
   "description": "Multi-service center for people at risk of or experiencing homelessness. Free showers and laundry on weekdays, three meals a day on weekends and holidays, care coordinators, public computers, phones and lockable phone charging, plus an on-site clinic and HIV/STD/Hep C testing. Coordinated Entry access site for shelter referrals.",
   "address": "1430 S Wilmington St, Raleigh, NC 27603",
   "url": "https://oakcitycares.org/",
-  "phone": "",
-  "hours": "Mon–Fri 9 am–5 pm (last shower 4:30, last laundry 3:30); Sat, Sun and holidays meals at 9 am, noon and 3 pm",
+  "phone": "(984) 344-9599",
+  "hours": "Mon–Fri 9 am–5 pm (last shower 4:30, last laundry 3:30); Sat, Sun and holidays meals at 9 am, 12:30 pm and 3 pm",
   "access": "Walk-in; no appointment; no fees",
   "cost": "free",
   "source_url": "https://oakcitycares.org/services/",
@@ -146,22 +146,23 @@
   "unconfirmed": ["services"]
  },
  {
-  "name": "Wake County Drop-In Overnight Shelter (Second Street Place / temporary Bramer Dr site)",
+  "name": "Second Street Place – Wake County Drop-In Overnight Shelter",
   "city": "Raleigh",
   "categories": [
    "Housing & Shelter"
   ],
   "org_type": "public",
-  "description": "Wake County's low-barrier emergency shelter for men and women. No referral is needed for emergency access, and it doesn't require sobriety or background checks.",
-  "address": "3211 Bramer Dr, Raleigh, NC 27604",
-  "url": "https://www.wake.gov/departments-government/housing-affordability-community-revitalization/find-services/second-street-place",
-  "phone": "(919) 829-3711 (Women's Center)",
-  "hours": "Temporary site: 7 pm–7 am (overnight intake 6–8 pm)",
-  "access": "Walk-in; adults experiencing homelessness",
+  "description": "Wake County's low-barrier emergency shelter for single men and women, open every night of the year. You don't need a referral. It moved back here from its temporary site on Bramer Dr in December 2026.",
+  "address": "5010 Second St, Raleigh, NC 27609",
+  "url": "https://wakenc507.org/",
+  "phone": "",
+  "hours": "Every night, 7 pm–7 am. Check-in is at 7 pm.",
+  "access": "Walk in. Beds are first come, first served. Single adults only: families with children can go to the Salvation Army, 1863 Capital Blvd, from 5 pm.",
   "cost": "free",
-  "source_url": "https://www.wake.gov/departments-government/housing-affordability-community-revitalization/find-services/second-street-place",
-  "notes": "Second Street Place (5010 Second St, Raleigh 27609, normally 24/7) closed for renovation in April 2026. The county's target for finishing was December 2026, but we haven't seen an announcement that it's done. Until then, the Women's Center runs the drop-in shelter at 3211 Bramer Dr (hours are from wcwc.org/gethelp). Call 211 to check which site is open.",
-  "checked": "2026-11-10"
+  "source_url": "https://wakenc507.org/whiteflag/",
+  "notes": "GoRaleigh buses 2, 14 and 23L. Some lists give the address as 5020 Second St, and some pages still send people to 3211 Bramer Dr, which now takes women only. In severe weather, \"White Flag\" nights add beds from 5 pm to 7 am: Healing Transitions for men (1251 Goode St) and for women (3304 Glen Royal Rd), the Women's Center for women (3211 Bramer Dr), and the Salvation Army for families with children. Call (919) 856-6565 for a recording that says whether White Flag is on and which shelters are open.",
+  "checked": "2027-01-01",
+  "formerly": "Wake County Drop-In Overnight Shelter (Second Street Place / temporary Bramer Dr site)|Raleigh"
  },
  {
   "name": "South Wilmington Street Center (men's shelter)",
@@ -339,13 +340,13 @@
   "description": "Free naloxone (Narcan) kits and syringe services, prioritizing people who use drugs and their families. Mobile and peer exchange is available by call or text.",
   "address": "804 E Edenton St, Raleigh, NC",
   "url": "https://www.nchrc.org/",
-  "phone": "(336) 543-8050 (main office); (919) 523-4303 (call or text, per Wake County)",
+  "phone": "(984) 800-4124 (call or text)",
   "hours": "Wed–Fri noon–5 pm",
   "access": "No ID; call or text before visiting",
   "cost": "free",
-  "source_url": "https://www.nchrc.org/about-us/contact/",
-  "notes": "This is NCHRC's main office. It says most staff work in the field, so call before you visit. The hours come from an older Wake County page and may have changed. The state's May 2025 list gives (984) 800-4124 for Wake County outreach.",
-  "checked": "2026-11-10"
+  "source_url": "https://www.nchrc.org/locations/wake/",
+  "notes": "Most staff work in the field, so call or text before you visit. On Tuesdays, noon–5 pm, NCHRC delivers supplies in Wake County; ask for a delivery with the form at nchrc.org/locations/wake. The Raleigh site also offers wound care, a food pantry, and free clothing when it has some.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Wake County Public Health Pharmacy – Free Naloxone",
