@@ -21,6 +21,9 @@ Each research file is a JSON array of objects:
 }
 ```
 
+One entry per program. A field left "" stays blank on the site, even when a scraped list has a value for it,
+so type the value in once you've confirmed it.
+
 ## Allowed values
 
 city (pick the one where it physically operates; use "Triangle-wide" only when there is no single
