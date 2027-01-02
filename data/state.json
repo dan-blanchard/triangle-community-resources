@@ -357,7 +357,6 @@
    "https://foodshuttle.org/Find%20Food/August-2026-Food-Resources-Guide.pdf": "2027-01-02",
    "https://hispanicliaison.org/contact/": "2027-01-02",
    "https://kramden.org/kramden-tech-scholars/": "2027-01-02",
-   "https://med.unc.edu/shac/programs/syringe-services-program": "2027-01-02",
    "https://nami-wake.org/": "2027-01-02",
    "https://nami-wake.org/contact/": "2027-01-02",
    "https://nami-wake.org/support-and-education/support-groups/": "2027-01-02",
@@ -405,6 +404,7 @@
    "https://www.harnett.org/dss/downloads/harnett-county-food-pantry-list-11-25.pdf": "2027-01-02",
    "https://www.hawriverbaptistchurch.org/": "2027-01-02",
    "https://www.immanueltemplechurch.com/service-times/": "2027-01-02",
+   "https://www.med.unc.edu/shac/programs/dental-clinic/": "2027-01-02",
    "https://www.med.unc.edu/shac/programs/medical-clinic/": "2027-01-02",
    "https://www.raleighchurchofchrist.org/ministries/": "2027-01-02",
    "https://www.self-help.org/personal/services-support/financial-wellness/free-financial-coaching": "2027-01-02",
@@ -1166,7 +1166,7 @@
   "Wake County Food Finder map": 255,
   "Web search": 350
  },
- "last_run": "2027-01-02T01:08:24-05:00",
+ "last_run": "2027-01-02T11:55:35-05:00",
  "last_total": 605,
  "moved_to": {}
 }
