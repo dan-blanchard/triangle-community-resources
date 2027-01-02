@@ -167,5 +167,17 @@
   "pattern": "^Orange County Repair Café( \\(Hillsborough\\))?$",
   "reason": "Maintainer decision 2026-11-11: Repair Café events are listed once region-wide as 'Repair Café NC'.",
   "kind": "maintainer_decision"
+ },
+ {
+  "pattern": "^Durham Community Fridge at Part & Parcel$",
+  "reason": "Closed: CANDOR, which ran it, says it closed the fridge in mid-2025 (https://www.candornc.org/blog/feed-durham-partnership, March 9, 2026). Still in Durham Open Data.",
+  "kind": "closed",
+  "checked": "2027-01-01"
+ },
+ {
+  "pattern": "^Durham Community Fridge at Omie's Coffee Shop$",
+  "reason": "Probably closed or moved: Durham Community Fridges' own locations page lists only St. Joseph's, Braggtown Baptist and The Scrap Exchange (https://www.durhamcommunityfridges.com/locations--check-in.html). Still in Durham Open Data.",
+  "kind": "probably_closed",
+  "checked": "2027-01-01"
  }
 ]

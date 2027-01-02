@@ -29,12 +29,12 @@
     "address": "4815 Six Forks Rd, Raleigh, NC 27609",
     "url": "https://raleightaxaide.com/",
     "phone": "",
-    "hours": "Tax season only (about Feb–Apr). The site says appointments will be available in January 2027.",
-    "access": "Free. You don't have to be an AARP member. Focus is on people over 50 and people with low to moderate income. By appointment. You must bring Social Security cards for everyone on the return.",
+    "hours": "Tax season only. Booking is open online for Tuesdays and Thursdays from February 2, 2027; April times open later in the season.",
+    "access": "Free. You don't have to be an AARP member. Focus is on people over 50 and people with low to moderate income. By appointment. You must bring Social Security cards for everyone on the return, plus a printed, filled-in copy of the questionnaire on the website.",
     "cost": "free",
     "source_url": "https://raleightaxaide.com/",
     "checked": "2026-11-14",
-    "notes": "The Raleigh Food Bank Tax-Aide site is relocating here. Appointments are made online at raleightaxaide.com; the booking link wasn't live yet when checked. Email trinitybaptist.taxaide@gmail.com. For other sites, use AARP's locator at taxaide.aarpfoundation.org once 2027 sites are posted. Out-of-scope returns can't be prepared.",
+    "notes": "The Raleigh Food Bank Tax-Aide site is relocating here. Appointments are made online at raleightaxaide.com. Email trinitybaptist.taxaide@gmail.com. For other sites, use AARP's locator at taxaide.aarpfoundation.org once 2027 sites are posted. Out-of-scope returns can't be prepared.",
     "formerly": "AARP Foundation Tax-Aide (free tax prep – Durham, Raleigh & Apex sites)|Triangle-wide"
   },
   {
@@ -49,11 +49,11 @@
     "url": "https://apexnc.org/515/Apex-Senior-Center",
     "phone": "919-446-1348",
     "hours": "Tax season only. The 2026 season ran Feb 3–Apr 14, Tue 9:30–2:30 and Thu 9:30–5:30. The 2027 schedule isn't posted yet.",
-    "access": "Free. You don't have to be an AARP member. Focus is on people over 50 and people with low to moderate income. Appointments required.",
+    "access": "Free. You don't have to be an AARP member. Focus is on people over 50 and people with low to moderate income. Appointments required. Come alone or with your spouse; children aren't allowed at the site.",
     "cost": "free",
     "source_url": "https://apexnc.org/DocumentCenter/View/53220",
     "checked": "2026-11-14",
-    "notes": "Book in person during site hours, not online. AARP's national site listed service as closed for the 2026 season when checked; use its locator at taxaide.aarpfoundation.org for other sites once 2027 sites are posted. Out-of-scope returns can't be prepared.",
+    "notes": "Book in person during site hours, not online. AARP says Tax-Aide service generally runs February 1 to April 15; find other sites at taxaide.aarpfoundation.org. Out-of-scope returns can't be prepared.",
     "formerly": "AARP Foundation Tax-Aide (free tax prep – Durham, Raleigh & Apex sites)|Triangle-wide"
   },
   {
@@ -90,7 +90,7 @@
     "cost": "free",
     "source_url": "https://www.sanfordherald.com/archives/tax-assistance-available-for-chatham-residents/article_42e29f1c-4896-5682-916b-abd9ac76336f.html",
     "checked": "2026-11-10",
-    "notes": "A Feb 4, 2026 Sanford Herald article confirmed Aging Services was booking 2026 VITA appointments. In past seasons it held them in Pittsboro (the address above), at the Siler City Center for Active Living (112 Village Lake Rd, Siler City) and at Goldston Town Hall. In 2024 the VITA booking line was 919-542-4512 ext. 225. The county's VITA page blocked automated access, so the 2027 schedule couldn't be checked. Call Aging Services."
+    "notes": "A Feb 4, 2026 Sanford Herald article confirmed Aging Services was booking 2026 VITA appointments. In past seasons it held them in Pittsboro (the address above), at the Siler City Center for Active Living (112 Village Lake Rd, Siler City) and at Goldston Town Hall. In 2024 the VITA booking line was 919-542-4512 ext. 225. Call Aging Services for 2027 dates."
   },
   {
     "name": "Preserving Home (formerly Rebuilding Together of the Triangle) – Home Repairs",
@@ -123,11 +123,11 @@
     "url": "https://preservehome.org/how-to-apply",
     "phone": "(919) 336-5200 (Preserving Home)",
     "hours": "",
-    "access": "Wake County homeowners outside Raleigh and Cary city limits. Household income below 50% of area median income ($52,950 for 2 people, $66,150 for 4), assets under $25,000 not counting the home, home on a permanent foundation, and property taxes current. Apply online through Preserving Home.",
+    "access": "Wake County homeowners outside Raleigh and Cary city limits. Household income below 50% of area median income ($52,950 for 2 people, $66,150 for 4), assets under $25,000 not counting the home, owned and lived in for at least two years, home on a permanent foundation, and property taxes current. Apply online through Preserving Home.",
     "cost": "free",
     "source_url": "https://www.cbs17.com/news/local-news/wake-county-news/wake-county-program-to-help-homeowners-make-needed-repairs/amp/",
-    "checked": "2026-11-10",
-    "notes": "Details come from CBS17 news coverage of the October 2026 launch. Wake County's own housing page still lists its older repair programs (Elderly & Disabled grants, Emergency Grant and Major Repair Loan, applied for through the Neighborly portal), which Resilient Homes is replacing. For county questions: housing.rehab@wake.gov or (919) 856-5906. Raleigh and Cary residents should use their city or town programs instead."
+    "checked": "2027-01-01",
+    "notes": "Preserving Home says most of its programs require you to stay in the home at least three years after the work. Details come from CBS17 news coverage of the October 2026 launch. Wake County's own housing page still lists its older repair programs (Elderly & Disabled grants, Emergency Grant and Major Repair Loan, applied for through the Neighborly portal), which Resilient Homes is replacing. For county questions: housing.rehab@wake.gov or (919) 856-5906. Raleigh and Cary residents should use their city or town programs instead."
   },
   {
     "name": "City of Raleigh – Limited Repair & Home Revitalization Programs",
@@ -144,7 +144,7 @@
     "access": "Owner-occupied homes inside Raleigh city limits, valued at $389,500 or less ($450,000 or less for Revitalization). Limited Repair requires 5+ years of ownership and income up to $46,350 for 1 person ($87,350 for 8). Revitalization requires 10+ years of ownership, a home in a target area, and income up to $60,255 for 1 person.",
     "cost": "free",
     "source_url": "https://raleighnc.gov/housing/homeowner-rehab-and-repair-programs",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "The larger Substantial Rehabilitation Program (for owners 62+ or disabled) is closed to new applications. Applications go to Preserving Home by mail (P.O. Box 4099, Cary, NC 27519), fax 919-651-0034 or email programs@preservehome.org. These are forgivable loans, not grants: the loan is repaid if you sell or move out within 5 years."
   },
   {
@@ -157,13 +157,13 @@
     "description": "Town of Cary program, run by Preserving Home, that pays for up to $12,500 in critical repairs for low- and moderate-income Cary homeowners: emergency roof or furnace replacement, energy-efficiency work, exterior repairs, accessibility and aging-in-place changes, and lead or asbestos hazards.",
     "address": "",
     "url": "https://housing.carync.gov/healthy-homes-cary/",
-    "phone": "(919) 336-5200 (Preserving Home)",
+    "phone": "(919) 341-5980 (Preserving Home); Cary's page lists (919) 336-5200",
     "hours": "",
     "access": "Cary homeowners with household income below 80% of area median income who have owned and lived in the home at least 2 years, with clear title and all property taxes and town fines paid. Apply through Preserving Home.",
     "cost": "free",
     "source_url": "https://housing.carync.gov/healthy-homes-cary/",
     "checked": "2026-11-10",
-    "notes": "Doesn't cover fire or smoke damage, new appliances, new construction or luxury upgrades."
+    "notes": "Preserving Home says most of its programs require you to stay in the home at least three years after the work, and some have waitlists. Doesn't cover fire or smoke damage, new appliances, new construction or luxury upgrades."
   },
   {
     "name": "Habitat for Humanity of Greater Raleigh – Home Preservation (repairs)",
@@ -178,10 +178,10 @@
     "phone": "(919) 833-1999",
     "hours": "",
     "access": "Wake County homeowners who have lived in the home at least 2 years, are current on property taxes and agree to stay at least 3 years after the work. Apply through Preserving Home, which handles all intake. Habitat contacts the homeowners it selects.",
-    "cost": "free",
+    "cost": "",
     "source_url": "https://www.habitatraleigh.org/home-preservation",
     "checked": "2026-11-10",
-    "notes": "Formerly Habitat for Humanity of Wake County (habitatwake.org now redirects here). The page doesn't state income limits or cost to the homeowner, so check both when you apply. Email: homepres@habitatraleigh.org."
+    "notes": "Formerly Habitat for Humanity of Wake County (habitatwake.org now redirects here). Preserving Home says households earning up to 80% of area median income may qualify, depending on the program, and some programs have waitlists. Ask about any cost to you when you apply. Email: homepres@habitatraleigh.org."
   },
   {
     "name": "Habitat for Humanity of Orange County – Home Preservation Program (repairs)",
@@ -198,7 +198,7 @@
     "access": "Orange County homeowners living in the home, with household income below 80% of area median income (2026: $71,200 for 1 person, $101,700 for 4) and current on property taxes, insurance and mortgage. Email or mail the application (PDF on the site). Applying doesn't guarantee help.",
     "cost": "sliding_scale",
     "source_url": "https://www.orangehabitat.org/repairs",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Email: repairs@orangehabitat.org. Orange Habitat is part of the Orange County Home Preservation Coalition, so the coalition's single screening form also reaches it."
   },
   {
@@ -226,7 +226,7 @@
       "Housing & Shelter"
     ],
     "org_type": "public",
-    "description": "County repair loans for low-income homeowners. Single-Family Rehabilitation makes larger repairs that extend a home's life (up to $70,000, a 0% deferred loan forgiven over 10–20 years). Urgent Repair fixes imminent safety threats and adds ramps (up to $10,000, forgiven over 5 years).",
+    "description": "County repair loans for low-income homeowners. Single-Family Rehabilitation makes larger repairs that extend a home's life (up to $70,000, a 0% deferred loan forgiven over 10–20 years and secured by a Deed of Trust on the home). Urgent Repair fixes imminent safety threats and adds ramps (up to $10,000, forgiven over 5 years).",
     "address": "Whitted Building, 300 W Tryon St, 3rd floor, Hillsborough, NC 27278",
     "url": "https://orangecountync.gov/2211/Home-Repair-Programs",
     "phone": "(919) 245-2490",
@@ -234,7 +234,7 @@
     "access": "Orange County homeowners living in the home, current on property taxes or on a payment plan. Rehab requires income at or below 80% of area median income, Urgent Repair at or below 50%. At least one must apply: owner 62+, a household member with a disability, an owner veteran, a child under 6 exposed to lead, or 5+ people in the household (Urgent Repair also counts single-parent households).",
     "cost": "free",
     "source_url": "https://orangecountync.gov/2211/Home-Repair-Programs",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Single-Family Rehabilitation is accepting applications for the 2026–2028 cycle. Urgent Repair is not taking applications right now. Also at the Southern Human Services Center, 2501 Homestead Rd, Chapel Hill. Email: housing_email@orangecountync.gov."
   },
   {
@@ -253,7 +253,7 @@
     "cost": "free",
     "source_url": "https://www.durhamnc.gov/489/Home-Repair-Rehabilitation",
     "checked": "2026-11-10",
-    "notes": "Download the application from Durham Habitat's website, then email it to repairs@durhamhabitat.org or mail or drop it off with your documents. The directory already lists Habitat for Humanity (Durham) in general; this entry is the city's repair program specifically."
+    "notes": "Not for emergencies: Durham Habitat says scheduling and repairs can take 12 to 15 months. Get the application from its website or ask for one by mail. Send it with your documents by email to homeownerservices@durhamhabitat.org, by mail to PO Box 11860, Durham 27703, or drop it off Mon–Fri 9 am–4 pm. Habitat's own repairs program, which uses the same form, covers all of Durham County and doesn't list an age or disability rule. Habitat tells you in writing if it needs any payment or community service from you."
   },
   {
     "name": "Hope Renovations – Aging-in-Place Repairs & Construction Trades Training",
@@ -264,12 +264,12 @@
       "Classes, Computers & Wi-Fi"
     ],
     "org_type": "nonprofit",
-    "description": "Nonprofit that makes repairs and accessibility changes (grab bars, ramps, stair lifts, walk-in showers, wider doorways) priced on a sliding scale by household income. Market-rate clients help pay for subsidized work. It also runs a paid 13-week construction trades training for women and gender-expansive people.",
+    "description": "Nonprofit that makes repairs and accessibility changes (grab bars, ramps, stair lifts, walk-in showers, wider doorways) priced on a sliding scale by household income. Market-rate clients help pay for subsidized work. It also runs a free construction trades training (nine weeks of classes plus optional on-the-job learning) designed for women and gender-expansive people.",
     "address": "117 W Main St, Suite G, Carrboro, NC 27510 (workshop: 502A N Greensboro St)",
     "url": "https://hoperenovations.org/aging-in-place",
     "phone": "(919) 960-1957",
     "hours": "Mon–Fri 9 am–5 pm",
-    "access": "Homeowners in Orange, Durham and Wake counties; the focus is older adults and people with disabilities. Request a project with the online form. Non-urgent requests in Durham and Wake are waitlisted; urgent requests are accepted on a rolling basis. Training is for women and gender-expansive people and pays a stipend.",
+    "access": "Homeowners in Orange, Durham and Wake counties; the focus is older adults and people with disabilities. Request a project with the online form. Non-urgent requests in Durham and Wake are waitlisted; urgent requests are accepted on a rolling basis. Training is open to all genders; you must be 18+, have a high school diploma or GED, and live in the Triangle area. A free online info session is required before you can apply. The application deadline for the March 2027 Durham class is January 18, 2027. Trainees who need support can get $150 a week.",
     "cost": "sliding_scale",
     "source_url": "https://hoperenovations.org/aging-in-place",
     "checked": "2026-11-10",
@@ -290,7 +290,7 @@
     "access": "Durham County households that meet income limits, with at least one U.S. citizen or eligible non-citizen. LIEAP opens in December for households with someone 60+ or someone disabled receiving adult services, then January–March for everyone, until funds run out. CIP requires a heating or cooling emergency. Apply online at epass.nc.gov, by mail or fax, or drop off a paper application.",
     "cost": "free",
     "source_url": "https://dconc.gov/Social-Services/Aging-and-Adult-Services/Crisis-Services/Utilities",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Mail to: Durham County DSS, AAS – Crisis Services-ENERGY Program, P.O. Box 810, Durham, NC 27701. Fax: 919-560-8120. The directory's existing Durham DSS Emergency Assistance listing covers rent and other crisis help."
   },
   {
@@ -308,7 +308,7 @@
     "access": "Wake County households that meet income guidelines. LIEAP runs December 2026–March 2027 (December for people 60+ or disabled receiving adult services, then January for everyone) until funds run out. CIP heating runs October–April and cooling May–September. Apply on ePASS (epass.nc.gov), by email to SS.Energy@wake.gov, by fax to 919-212-7085, or by mail. A case-manager interview is required.",
     "cost": "free",
     "source_url": "https://www.wake.gov/departments-government/social-services/programs-services/utility-bill-assistance-help-heating-cooling-and-water",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "LIEAP payments take about 60 days to reach your utility. Families with children under 18 can get TANF-EA water help (applications opened November 2, 2026). For free weatherization, call Resources for Seniors at 919-713-1570. The directory already lists Wake County Human Services (Swinburne) in general."
   },
   {
@@ -323,7 +323,7 @@
     "url": "https://orangecountync.gov/463/Low-Income-Energy-Assistance-Program-LIE",
     "phone": "(919) 245-2800",
     "hours": "",
-    "access": "Orange County households responsible for their heating bill, with at least one U.S. citizen or eligible non-citizen, reserves at or below $2,250, and income under the limit. December 1–31 is for households with someone 60+ or disabled receiving adult services; January 1–March 31 is open to all until funds run out. Visit or call any Orange County DSS office, or apply at epass.nc.gov.",
+    "access": "Orange County households responsible for their heating bill, with at least one U.S. citizen or eligible non-citizen, reserves at or below $2,250, and income under the limit. December 1–31 is for households with someone 60+ or disabled receiving adult services; January 1–March 31 is open to all until funds run out. Those dates and limits are for LIEAP. Crisis Intervention takes applications all year until funds run out and has higher limits: income up to 150% of the federal poverty level, and assets up to $3,000 ($4,500 if someone is 60+ or disabled). Visit or call any Orange County DSS office, or apply at epass.nc.gov.",
     "cost": "free",
     "source_url": "https://orangecountync.gov/463/Low-Income-Energy-Assistance-Program-LIE",
     "checked": "2026-11-10",
@@ -345,7 +345,7 @@
     "cost": "free",
     "source_url": "https://www.ncdhhs.gov/divisions/social-services/chatham-county-department-social-services",
     "checked": "2026-11-10",
-    "notes": "Chatham County's own website blocked automated access, so the contact details come from the state DSS directory and the program rules from the NCDHHS LIEAP page (ncdhhs.gov/divisions/social-services/energy-assistance/low-income-energy-assistance-lieap). Fax: 919-542-6355. Call DSS to confirm dates."
+    "notes": "Call DSS to confirm dates. Fax: 919-542-6355. Program rules: ncdhhs.gov/divisions/social-services/energy-assistance/low-income-energy-assistance-lieap"
   },
   {
     "name": "Duke Energy Share the Light Fund",
@@ -354,16 +354,16 @@
       "Money & Bills"
     ],
     "org_type": "nonprofit",
-    "description": "Duke Energy's donor-funded bill-assistance fund. Local partner agencies give eligible customers one-time help to avoid disconnection or keep service on. More than $1 million had gone out in North Carolina in 2026 as of April.",
+    "description": "Duke Energy's donor-funded bill-assistance fund. Local partner agencies give eligible customers one-time help to avoid disconnection or keep service on.",
     "address": "",
     "url": "https://www.duke-energy.com/home/billing/special-assistance/share-the-light",
     "phone": "",
     "hours": "",
     "access": "Duke Energy residential customers in financial hardship. You apply through a local partner agency, not through Duke. Eligibility is based on need.",
     "cost": "free",
-    "source_url": "https://news.duke-energy.com/releases/duke-energy-commits-1-million-to-strengthen-nonprofits-helping-north-carolina-customers-meet-essential-needs",
+    "source_url": "https://news.duke-energy.com/releases/duke-energy-commits-additional-1-million-to-help-north-carolina-customers-with-energy-bills",
     "checked": "2026-11-10",
-    "notes": "Duke's Share the Light page lists the partner agency for each county, but that list wouldn't load in our check (Nov 2026), so we couldn't confirm which agency takes applications in Durham, Wake, Orange or Chatham. Ask your county DSS energy office first. The source is Duke Energy's April 27, 2026 release."
+    "notes": "To find the agency for your county, use Duke Energy's Payment Assistance Finder (on the Special Assistance page of duke-energy.com) or ask your county DSS energy office."
   },
   {
     "name": "Raleigh Water – Utility Customer Assistance Program (UCAP)",
@@ -381,7 +381,7 @@
     "cost": "free",
     "source_url": "https://raleighnc.gov/water-and-sewer/services/payment-assistance-utility-customers",
     "checked": "2026-11-10",
-    "notes": "UCAP helped 3,517 households in FY2026. Email: customercare@raleighnc.gov. The service-area towns come from Wake County's utility assistance page."
+    "notes": "Email: customercare@raleighnc.gov. The service-area towns come from Wake County's utility assistance page."
   },
   {
     "name": "City of Durham Water Management – Water Hardship Assistance & Payment Plans",
@@ -416,7 +416,7 @@
     "access": "OWASA residential customers (Chapel Hill and Carrboro) having trouble paying. Call Customer Service to ask for Care to Share help. Every residential customer can get an extended payment plan.",
     "cost": "free",
     "source_url": "https://www.owasa.org/care-to-share/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Email: customerinquiries@owasa.org. The payment-plan, due-date and leak-credit details come from owasa.org/save-water-save-money/."
   },
   {
@@ -467,7 +467,7 @@
     "address": "220 Swinburne St., Room 3181 (3rd floor), Raleigh, NC 27610",
     "url": "https://www.wake.gov/departments-government/health-human-services/programs-assistance/employment-assistance/ncworks-career-center",
     "phone": "(919) 250-3770",
-    "hours": "Mon–Thu 9 am–5 pm; Fri 9 am–2 pm",
+    "hours": "Mon, Tue, Thu & Fri 9 am–1 pm; Wed 9 am–5 pm",
     "access": "Wake County job seekers; walk in or call",
     "cost": "free",
     "source_url": "https://www.wake.gov/departments-government/health-human-services/programs-assistance/employment-assistance/ncworks-career-center",
@@ -481,7 +481,7 @@
       "Classes, Computers & Wi-Fi"
     ],
     "org_type": "public",
-    "description": "Free public job center in eastern Wake County: job search tools, résumé help, career assessments and training referrals.",
+    "description": "Small NCWorks job-help office in eastern Wake County. The regional NCWorks board lists it as an information-only center, so call first to ask what help is available. The full career center is at 1830-B Tillery Place, Raleigh, (919) 715-0111.",
     "address": "1002 Dogwood Drive, Zebulon, NC 27597",
     "url": "https://www.capitalareancworks.com/career-centers/",
     "phone": "(919) 404-3900",
@@ -499,16 +499,16 @@
       "Classes, Computers & Wi-Fi"
     ],
     "org_type": "public",
-    "description": "Free public job center in northern Wake County: job search tools, résumé help, career assessments and training referrals.",
+    "description": "Small NCWorks job-help office in northern Wake County. The regional NCWorks board lists it as an information-only center, so call first to ask what help is available. The full career center is at 1830-B Tillery Place, Raleigh, (919) 715-0111.",
     "address": "350 E. Holding Ave., Wake Forest, NC 27587",
     "url": "https://www.capitalareancworks.com/career-centers/",
-    "phone": "(919) 562-6363",
+    "phone": "(919) 562-6379",
     "hours": "",
     "access": "Open to job seekers; call ahead",
     "cost": "free",
     "source_url": "https://www.capitalareancworks.com/career-centers/",
     "checked": "2026-11-10",
-    "notes": "Wake County's NCWorks page lists the phone as (919) 562-6379 and the email ryeager@wake.gov."
+    "notes": "Email: ryeager@wake.gov."
   },
   {
     "name": "NCWorks Career Center – Fuquay-Varina (Southern Regional Center)",
@@ -517,16 +517,16 @@
       "Classes, Computers & Wi-Fi"
     ],
     "org_type": "public",
-    "description": "Free public job center in southern Wake County: job search tools, résumé help, career assessments and training referrals.",
+    "description": "Small NCWorks job-help office in southern Wake County. The regional NCWorks board lists it as an information-only center, so call first to ask what help is available. The full career center is at 1830-B Tillery Place, Raleigh, (919) 715-0111.",
     "address": "130 N. Judd Parkway NE, Fuquay-Varina, NC 27526",
     "url": "https://www.capitalareancworks.com/career-centers/",
-    "phone": "(919) 557-1121",
+    "phone": "(919) 557-1002",
     "hours": "",
     "access": "Open to job seekers; call ahead",
     "cost": "free",
     "source_url": "https://www.capitalareancworks.com/career-centers/",
     "checked": "2026-11-10",
-    "notes": "Wake County's NCWorks page lists the phone as (919) 557-1002 and the email richard.hayner@wake.gov."
+    "notes": "Email: richard.hayner@wake.gov."
   },
   {
     "name": "Orange County Skills Development Center / NCWorks Career Center",
@@ -553,7 +553,7 @@
       "Classes, Computers & Wi-Fi"
     ],
     "org_type": "public",
-    "description": "Short job-readiness classes: Career Readiness Certificate prep, P.I.V.O.T. employability training, Resumes That Work!, Technology Awareness and Workforce Ready Reentry (HRD-3003F), which serves people who are justice-involved.",
+    "description": "Short job-readiness classes. P.I.V.O.T. employability training is the one with classes listed this term. Others offered at times include Career Readiness Certificate prep, Resumes That Work!, Technology Awareness and Workforce Ready Reentry (HRD-3003F), which serves people who are justice-involved.",
     "address": "1637 E. Lawson St., Durham, NC 27703",
     "url": "https://www.durhamtech.edu/workforce-development/essential-skills-training",
     "phone": "(919) 536-7200 ext. 4001",
@@ -576,10 +576,10 @@
     "url": "https://www.waketech.edu/student-services/career-services/community",
     "phone": "(919) 866-5695",
     "hours": "Career coaches hold drop-in hours at campuses, no reservation needed",
-    "access": "Fees waived for NC residents 18+ who are unemployed, underemployed, facing a layoff, EITC-eligible, or earning at or below 200% of the federal poverty level. Propel is for students with financial need. Register with NCWorks first.",
+    "access": "Fees waived for NC residents 18+ who are unemployed, underemployed, facing a layoff, EITC-eligible, or earning at or below 200% of the federal poverty level. Propel is for students with financial need; its scholarship applications are closed until February 15, 2027. Register with NCWorks first.",
     "cost": "free",
     "source_url": "https://www.waketech.edu/student-services/career-services/community",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Propel details: https://waketech.edu/freetraining. Awards cover registration and fees up to $750 per course, for up to 3 courses on one pathway. Main college line: (919) 866-5000."
   },
   {
@@ -595,7 +595,7 @@
     "url": "https://www.stepupministry.org/",
     "phone": "(919) 781-0156",
     "hours": "Cohorts start on set dates, with tours for prospective participants; 2027 dates weren't posted as of Dec 30, 2026",
-    "access": "Employment Academy requires a valid ID and Social Security card, no pending charges, 30 days clean and sober, 45 days removed from domestic violence, and not being on the sex offender registry. Boot camps are free for ages 18–60. Enroll online.",
+    "access": "Employment Academy requires a valid ID and Social Security card, no pending charges, 30 days clean and sober, 45 days removed from domestic violence, and not being on the sex offender registry. The Life Skills program has the same rules, and you must also have a job. Boot camps are free for ages 18–60. Enroll online.",
     "cost": "free",
     "source_url": "https://www.stepupministry.org/stepup-ministry-employment-academy",
     "checked": "2026-11-10",
@@ -614,7 +614,7 @@
     "url": "https://www.stepupdurham.org/",
     "phone": "(919) 813-0207",
     "hours": "",
-    "access": "Durham job seekers facing barriers to work, including a criminal background or gaps in work history. Starts with a one-hour intake conversation. Register online or by phone.",
+    "access": "Durham job seekers facing barriers to work, including a criminal background or gaps in work history. You must be over 18, have or be able to get a Social Security card, and be able to pass a pre-employment drug screen. Resolve pending court dates first if they would make you miss work. Starts with a one-hour intake conversation. Register online or by phone.",
     "cost": "free",
     "source_url": "https://www.stepupdurham.org/step1",
     "checked": "2026-11-10",
@@ -636,7 +636,7 @@
     "access": "Women seeking work or career growth. Start career coaching with an online assessment.",
     "cost": "free",
     "source_url": "https://dfstrianglenc.org/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "The Durham location (701 William Vickers Ave.) is already in the directory. A mobile boutique also visits sites in Eastern NC."
   },
   {
@@ -732,11 +732,11 @@
     "url": "https://www.dac.nc.gov/divisions-and-sections/rehabilitation-and-reentry/local-reentry-councils",
     "phone": "(919) 545-1990",
     "hours": "",
-    "access": "People returning to Chatham County from incarceration. Call the reentry coordinator.",
+    "access": "People returning to Chatham or Lee County from incarceration. Call the reentry coordinator.",
     "cost": "free",
     "source_url": "https://www.dac.nc.gov/divisions-and-sections/rehabilitation-and-reentry/local-reentry-councils",
     "checked": "2026-11-10",
-    "notes": "The state list names Lee County Community Support Services as the intermediary agency. Contacts: Kimberly.jones@chathamcountync.gov, (984) 351-0675 / (919) 545-1990, and james.martin@chathamcountync.gov. Chatham County's own reentry page blocked automated access, so services and office location could not be confirmed there."
+    "notes": "The state list names Lee County Community Support Services as the intermediary agency. Contacts: Kimberly.jones@chathamcountync.gov, (984) 351-0675 / (919) 545-1990, and james.martin@chathamcountync.gov."
   },
   {
     "name": "Orange County Restoration Legal Counsel (expunctions & license restoration)",
@@ -772,7 +772,7 @@
     "access": "Orange County residents who meet court indigency standards, are not incarcerated, have already tried other relief (such as license restoration), can show the help will make an immediate difference, and have not received CJDP funds in the last 3 years. Apply online.",
     "cost": "free",
     "source_url": "https://www.carrboronc.gov/2952/Criminal-Justice-Debt-Program",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Carrboro residents call the Carrboro Program Administrator at (919) 918-7397. Other Orange County residents call the Chapel Hill Police Crisis Unit at (919) 968-2806. Fines, restitution and vehicle registration costs are not covered. Funded by Chapel Hill, Carrboro and the Orange County Bail Bond Justice Project."
   },
   {
@@ -826,7 +826,7 @@
     "access": "Veterans, their dependents and family members, surviving spouses and children, Guard and Reserve members, and active-duty service members. Eligibility depends on service history, discharge status and the benefit. Call or email vso@orangecountync.gov for an appointment, in person or remote.",
     "cost": "free",
     "source_url": "https://www.orangecountync.gov/vso",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "The county page says \"Services are provided at no cost.\" The in-person address comes from the county's Applying for Services page (https://orangecountync.gov/1830/Applying-for-Services). Hours aren't posted."
   },
   {
@@ -845,7 +845,7 @@
     "cost": "free",
     "source_url": "https://www.chathamcountync.gov/government/departments-programs-i-z/veteran-services",
     "checked": "2026-11-10",
-    "notes": "The county website blocks automated access, so the address and phone come from the search-index text of the county page. Briggs is confirmed as VSO by a WPTF interview from Nov. 11, 2025 (https://rss.com/podcasts/wptf-morning-show/2321887). There is also a satellite at the Siler City Center for Active Living, 112 Village Lake Rd., Siler City, on Wednesdays. Posted hours disagree between sources, so call first. Email: stephanie.briggs@chathamcountync.gov."
+    "notes": "There is also a satellite at the Siler City Center for Active Living, 112 Village Lake Rd., Siler City, on Wednesdays. Posted hours disagree between sources, so call first. Email: stephanie.briggs@chathamcountync.gov."
   },
   {
     "name": "Veterans Bridge Home – Triangle",
@@ -860,11 +860,11 @@
     "url": "https://veteransbridgehome.org/markets/triangle/",
     "phone": "(866) 249-6656",
     "hours": "",
-    "access": "Service members, veterans, spouses, caregivers and families of any service era, discharge status or disability level. There are no income requirements. Submit a Request for Assistance online or call. This is not an emergency service: for a crisis, dial 988 and press 1.",
-    "cost": "free",
+    "access": "Service members, veterans, spouses, caregivers and families of any service era, discharge status or disability level. Submit a Request for Assistance online or call. This is not an emergency service: for a crisis, dial 988 and press 1.",
+    "cost": "",
     "source_url": "https://veteransbridgehome.org/faq/",
     "checked": "2026-11-10",
-    "notes": "The Triangle team covers Chatham, Durham, Orange, Wake and six other counties. The FAQ says there are no income restrictions and that the group supports veterans \"without imposing financial barriers.\" Some housing resources it refers people to have their own income limits. Email: info@veteransbridgehome.org."
+    "notes": "The Triangle team covers Chatham, Durham, Orange, Wake and six other counties. Some partner programs and benefits have their own eligibility rules. The site doesn't list fees. Email: info@veteransbridgehome.org."
   },
   {
     "name": "Campbell Law Veterans Legal Clinic",
@@ -956,7 +956,7 @@
     "access": "Call or use the contact form for an appointment.",
     "cost": "free",
     "source_url": "https://www.empowermentinc.org/program-and-services",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "The group's M.O.M. Emergency Utility Fund (Orange County residents, bills up to $500, once every 12 months) had no funds available when checked. Hours are from https://www.empowermentinc.org/contact."
   },
   {

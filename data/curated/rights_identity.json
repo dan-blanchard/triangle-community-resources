@@ -11,10 +11,10 @@
   "url": "https://disabilityrightsnc.org/",
   "phone": "(919) 856-2195",
   "hours": "",
-  "access": "NC residents with a disability. Apply online or call for an attorney appointment. Family members and professionals can get information.",
+  "access": "NC residents with a disability. DRNC's lawyers stopped taking new one-to-one cases for the rest of 2026 and planned to review that in January 2027, but it can still give information, self-advocacy materials or other contacts. Apply online or call for an attorney appointment. Family members and professionals can get information.",
   "cost": "free",
   "source_url": "https://disabilityrightsnc.org/",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Toll-free in NC: 1-877-235-4210. TTY: Relay 711. The site warns of a very high volume of requests, so responses may be slow. Online intake: disabilityrightsnc.org/get-help/apply-for-legal-help/"
  },
  {
@@ -26,7 +26,7 @@
    "Clothing & Household"
   ],
   "org_type": "nonprofit",
-  "description": "The Raleigh-area center for independent living. Offers information and referral, advocacy, peer support, independent-living skills training, transition help for youth, reentry support after incarceration, employment information for SSDI recipients, and a suit closet for job seekers with disabilities.",
+  "description": "The Raleigh-area center for independent living. Offers information and referral, advocacy, peer support, independent-living skills training, transition help for youth, reentry support after incarceration, employment information for SSDI recipients, and a suit closet for men with disabilities who are looking for work.",
   "address": "3725 National Dr, Suite 105, Raleigh, NC 27612",
   "url": "https://adanc.org/",
   "phone": "(919) 833-1117",
@@ -44,7 +44,7 @@
    "Borrow Things"
   ],
   "org_type": "public",
-  "description": "State and federally funded NCDHHS program. Lets you try assistive technology through device demonstrations and short-term loans before buying, and gives out reused equipment. Also runs AAC and AT assessments and free weekly online 'Accessibility for All' sessions.",
+  "description": "State and federally funded NCDHHS program. Lets you try assistive technology through device demonstrations and short-term loans before buying, and gives out reused equipment. Also runs AAC and AT assessments and free online 'Accessibility for All' sessions (check the schedule for dates).",
   "address": "3080 Hammond Business Pl, Suite 101, Raleigh, NC 27606",
   "url": "https://www.ncdhhs.gov/divisions/employment-and-independence-people-disabilities/north-carolina-assistive-technology-program",
   "phone": "(919) 664-1242",
@@ -67,7 +67,7 @@
   "address": "Hillyer Memorial Christian Church, 718 Hillsborough St, Raleigh, NC 27603",
   "url": "https://triangledisability.org/services-programs/commprog/",
   "phone": "(919) 942-5119",
-  "hours": "2nd Tuesday 6–7:30 pm (in person); 1st Friday 1–2 pm (Zoom only). Both meetings cover the same topic.",
+  "hours": "2nd Tuesday 6–7:30 pm (in person); usually 1st Friday 1–2 pm (Zoom only), but check the calendar because holidays can move it. Both meetings cover the same topic.",
   "access": "Adults 18+ with IDD or autism",
   "cost": "low_cost_membership",
   "source_url": "https://triangledisability.org/services-programs/commprog/",
@@ -87,7 +87,7 @@
   "address": "6625 Falls of Neuse Rd, Suite 015, Raleigh, NC 27615",
   "url": "https://refugeehopepartners.org/",
   "phone": "(919) 390-2462",
-  "hours": "Three ESL cohort schedules a week; see the calendar",
+  "hours": "Three ESL cohort schedules a week; call or email for class times",
   "access": "Refugees in the Raleigh area. The group says none of its services depend on joining its faith-based programs (Bible studies are optional).",
   "cost": "free",
   "source_url": "https://refugeehopepartners.org/education-and-enrichment/",
@@ -108,12 +108,12 @@
   "address": "401 Highway 54 Bypass, E-15, Carrboro, NC 27510",
   "url": "https://refugeesupportcenter.org/",
   "phone": "(919) 423-1478",
-  "hours": "",
+  "hours": "Mon–Thu 1–5 pm, Fri noon–5 pm. Appointments recommended; walk-ins seen as time allows.",
   "access": "Refugees, mainly in Orange County. Refugees from nearby counties are served case by case. Interpreters for Arabic, Burmese, French, Karen, Kinyarwanda and Swahili; call ahead.",
-  "cost": "sliding_scale",
+  "cost": "some_free",
   "source_url": "https://refugeesupportcenter.org/immigration-legal-assistance/",
-  "checked": "2026-11-10",
-  "notes": "The site doesn't list fees. For immigration legal work it says it has a written policy to accommodate people unable to pay, and it can help with USCIS fee waivers. Hours aren't posted, so call. Some links on the site point to other domains; use refugeesupportcenter.org."
+  "checked": "2027-01-01",
+  "notes": "Tax help is free and some legal counseling is pro bono; the site doesn't list other fees. For immigration legal work it says it has a written policy to accommodate people unable to pay, and it can help with USCIS fee waivers. Some links on the site point to other domains; use refugeesupportcenter.org."
  },
  {
   "name": "Carolina Literacy",
@@ -128,11 +128,11 @@
   "address": "307 W. Weaver St, Carrboro, NC 27510",
   "url": "https://www.carolinaliteracy.org/",
   "phone": "(919) 590-0727",
-  "hours": "Office Mon–Fri 9 am–4 pm. Classes run in fall and spring semesters on the Chapel Hill-Carrboro schools calendar.",
+  "hours": "Office Mon–Fri 9 am–4 pm. Spring classes start January 13, 2027. Classes run in fall and spring semesters on the Chapel Hill-Carrboro schools calendar.",
   "access": "Adults at any English level. Sign up through the 'Free Classes' form on the website.",
   "cost": "free",
   "source_url": "https://www.carolinaliteracy.org/programs",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "The site says 'All Programs are Free.' Email: info@carolinaliteracy.org."
  },
  {
@@ -151,7 +151,7 @@
   "cost": "free",
   "source_url": "https://www.genesis-umc.org/esl",
   "checked": "2026-11-10",
-  "notes": "The fall roster is full, so new students join a waiting list on the web page. Email: esl@genesis-umc.org. The National Literacy Directory listing was updated Aug 2026."
+  "notes": "The page still shows the full fall 2026 roster. Join the waiting list there, or call to ask about spring. Email: esl@genesis-umc.org. The National Literacy Directory listing was updated Aug 2026."
  },
  {
   "name": "City of Raleigh Parks – Free English Classes for Adults",
@@ -164,12 +164,12 @@
   "address": "",
   "url": "https://raleighnc.gov/services/parks/cultural-program",
   "phone": "(919) 996-6844",
-  "hours": "Fall 2026 schedule (confirm current times): Powell Drive Neighborhood Center Mon & Wed 10:30 am–12 pm (beginner) and Thu 6:30–8 pm (conversation); Green Road Community Center Mon 6:30–8 pm; Peach Road Park Tue & Thu 10:30 am–12 pm; Walnut Creek Wetland Center Tue 10:30 am–12 pm; Five Points Center for Active Adults Thu 10:30 am–12 pm",
-  "access": "All English levels and backgrounds welcome. Register through RecLink (search 'esl').",
+  "hours": "Winter/spring classes start the week of January 11, 2027. Powell Drive Neighborhood Center: Mon & Wed 10:30 am–12 pm (beginner), Mon 10:30 am–12 pm (starting English together), Thu 6:30–8 pm (intermediate/advanced conversation). Green Road Community Center: Mon 6:30–8 pm (beginner). Peach Road Park: Tue & Thu 10:30 am–12 pm (beginner). Walnut Creek Wetland Center: Tue 10:30 am–12 pm (beginner/intermediate). Five Points Center for Active Adults: Thu 10:30 am–12 pm (conversation)",
+  "access": "All English levels and backgrounds welcome. Register through RecLink.",
   "cost": "free",
   "source_url": "https://raleighnc.gov/services/parks/cultural-program",
-  "checked": "2026-11-10",
-  "notes": "Email: coeprogram@raleighnc.gov. The program office (2401 Wade Ave) doesn't hold classes."
+  "checked": "2027-01-01",
+  "notes": "Email: coeprogram@raleighnc.gov. The program office is at 2401 Wade Ave; classes meet at the centers listed above."
  },
  {
   "name": "Chatham Literacy",
@@ -188,7 +188,7 @@
   "access": "Adults living or working in Chatham County. Register online, call or email admin@chathamliteracy.org. Spanish spoken.",
   "cost": "free",
   "source_url": "https://chathamliteracy.org/our-programs/",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "The office is in Siler City (110 Village Lake Rd). The mailing address is PO Box 1696, Pittsboro. Call to find out where classes and tutoring meet."
  },
  {
@@ -243,11 +243,11 @@
   "address": "118 Hunt St, Durham, NC 27701",
   "url": "https://www.lgbtqcenterofdurham.org/program/youthcenter/",
   "phone": "",
-  "hours": "Youth drop-in is usually Wednesdays 4:30–7 pm; check the Center calendar",
+  "hours": "Youth drop-in is usually Wednesdays: ages 13–17 4:30–6 pm, ages 18–20 5:30–7 pm. Check the Center calendar.",
   "access": "LGBTQ+ youth ages 12–24. Drop in during listed hours.",
   "cost": "free",
   "source_url": "https://www.lgbtqcenterofdurham.org/events/",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Email: youthcenter@lgbtqcenterofdurham.org. The main LGBTQ Center of Durham listing covers its other services."
  },
  {
@@ -259,14 +259,14 @@
   "org_type": "community_org",
   "description": "Takes civil rights and discrimination complaints. The Legal Redress Committee reviews each complaint form and tells you whether and how the branch can help.",
   "address": "2726 Croasdaile Dr, Suite 205, Durham, NC 27705",
-  "url": "https://www.durhamnaacp.org/",
+  "url": "https://www.durhamnaacp.org/#/resources",
   "phone": "(919) 294-6143",
   "hours": "",
   "access": "Download the complaint form from the website and return it by email or mail. Review takes at least 2 weeks.",
   "cost": "free",
-  "source_url": "https://www.durhamnaacp.org/compliant-form",
+  "source_url": "https://www.durhamnaacp.org/#/resources",
   "checked": "2026-11-10",
-  "notes": "No filing fee is mentioned. The branch is not a law firm and doesn't give legal advice or representation. It generally won't take criminal, divorce, custody or domestic violence matters, or cases that already have a lawyer. For urgent matters, contact an attorney. Mailing address: PO Box 3312, Durham, NC 27702."
+  "notes": "Email the form to Pres.durhamnaacp@outlook.com. No filing fee is mentioned. The branch is not a law firm and doesn't give legal advice or representation. It generally won't take criminal, divorce, custody or domestic violence matters, or cases that already have a lawyer. For urgent matters, contact an attorney. Mailing address: PO Box 3312, Durham, NC 27702."
  },
  {
   "name": "Raleigh-Apex NAACP – Legal Redress Committee",
@@ -281,7 +281,7 @@
   "phone": "(919) 662-5006",
   "hours": "",
   "access": "Call the branch or use the Join/Contact page.",
-  "cost": "free",
+  "cost": "",
   "source_url": "https://raleighapexnaacp.org/branch-committees/",
   "checked": "2026-11-10",
   "notes": "The site doesn't describe an intake process or fees, so call first. Mailing address: #5436 PO Box 25427, Raleigh, NC 27611."
@@ -358,7 +358,7 @@
   "access": "Anyone who faced discrimination in Orange County. Start a complaint online, or call or email civilrights@orangecountync.gov. Language help available.",
   "cost": "free",
   "source_url": "https://www.orangecountync.gov/2155/File-a-Complaint",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "The county says the process is 'free and confidential.' Protected classes include gender identity and sexual orientation."
  },
  {

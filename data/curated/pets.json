@@ -15,7 +15,7 @@
     "access": "For people in temporary financial hardship. Request through the SPCA Wake Pet Helpline online form. Given while supplies last.",
     "cost": "free",
     "source_url": "https://spcawake.org/services/pet-food-assistance/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "SPCA Wake also delivers pet food to homebound seniors through Meals on Wheels of Wake County and gives food to about 40 partner agencies. The Helpline can also help with vet care, behavior and temporary pet housing."
   },
   {
@@ -31,9 +31,9 @@
     "url": "https://spcawake.org/helpline/",
     "phone": "(919) 772-2326",
     "hours": "",
-    "access": "Start with the online Helpline form and choose 'Temporary Pet Housing'. Placement depends on foster availability.",
+    "access": "Start with the online Helpline form and choose 'Temporary Pet Housing'. Temporary housing is offered only on a very limited basis; if they can help, staff contact you within two business days.",
     "cost": "free",
-    "source_url": "https://spcawake.org/temporarypethousing/",
+    "source_url": "https://spcawake.org/helpline/",
     "checked": "2026-11-10",
     "notes": "The Helpline form also covers pet food, vet care, behavior and rehoming. Spanish is available on the website."
   },
@@ -49,10 +49,10 @@
     "url": "https://spcawake.org/saving-lives-spay-neuter-clinic/",
     "phone": "(919) 772-0211",
     "hours": "Surgery Mon–Fri (limited availability). Drop off cats 8–8:30am and dogs 8:30–9am. Pick up 3–4pm.",
-    "access": "Appointment only. Book online, or by phone (voicemail, call returned). You must pay when you book. No vouchers, checks or CareCredit.",
+    "access": "Appointment only. Pets must be at least 4 months old and weigh at least 3 lb. Book online, or by phone (voicemail, call returned). You must pay when you book. No vouchers, checks or CareCredit.",
     "cost": "low_cost_membership",
     "source_url": "https://spcawake.org/saving-lives-spay-neuter-clinic/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Cats: male $90, female $120, community cat $60. Dogs up to 59 lb: male $200, female $230. Dogs 60–99 lb: male $240, female $270. Add-ons: microchip $25, FeLV/FIV test $40, heartworm test $25. SPCA also sells spay/neuter vouchers for participating vets (cats $80–90, dogs $100–150), but the clinic is cheaper. Cats $60-120; dogs $200-270 depending on size and sex. Rabies and distemper vaccines and pain medicine included."
   },
   {
@@ -73,8 +73,8 @@
     "access": "Register online for a time slot (one form per pet). Owned pets only, up to 4 pets per household. Cats must be in a carrier and dogs on a leash.",
     "cost": "low_cost_membership",
     "source_url": "https://spcawake.org/wellness",
-    "checked": "2026-11-10",
-    "notes": "Microchip $5, 1-year rabies $10, FVRCP (cats) $5, DAPP (dogs) $5, collar and engraved tag $5. Fees count as donations and are not refunded. Microchips and distemper vaccines $5, rabies shots $10, collar with ID tag $5."
+    "checked": "2027-01-01",
+    "notes": "Distemper vaccines (FVRCP for cats, DAPP for dogs) are free through a Petco Love grant. Microchip $5, 1-year rabies vaccine $10, collar and engraved ID tag $5. Fees count as donations and are not refunded."
   },
   {
     "name": "SAFE Haven for Cats – Pet Food Pantry",
@@ -92,7 +92,7 @@
     "access": "Must be 18 or older and under the income limits. Must live in Wake, Durham, Chatham, Johnston, Franklin, Harnett or Granville County. Apply online or by mail, and reapply every 6 months. Pick up in person once a month (no delivery). Pets 40 lb and under must be spayed/neutered, or you agree to schedule it at SAFE Care. Personal pets only (no colonies or rescues).",
     "cost": "free",
     "source_url": "https://www.safehavenforcats.org/programs-and-services/pet-food-pantry/how-to-apply/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "No prescription food or medicines. You can't choose the brand. Food is not guaranteed every month."
   },
   {
@@ -107,10 +107,10 @@
     "url": "https://www.safecareclinic.org/",
     "phone": "(919) 872-7730",
     "hours": "By appointment only",
-    "access": "Appointment required (schedule online). Pay at check-in with cash or card (3% card fee).",
+    "access": "Appointment required (schedule online). A $25 deposit per cat holds the appointment and counts toward the price; you lose it if you cancel with less than three business days' notice. Pay the rest at check-in with cash or card (3% card fee).",
     "cost": "low_cost_membership",
     "source_url": "https://www.safecareclinic.org/spay-neuter-services/pricing/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Female cat $100, male cat $90, feral/community cat $60. With surgery: microchip $20, FeLV/FIV test $35. No emergency or wellness-only visits. Female cat $100, male cat $90, community cat $60, including exam, rabies and distemper vaccines and pain shots."
   },
   {
@@ -129,7 +129,7 @@
     "access": "Wake County residents who show severe financial need. Email fwcacpetfood@gmail.com to see if you qualify.",
     "cost": "free",
     "source_url": "https://www.friendsofwakeanimals.org/no-empty-bowl-project",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "The monthly distribution at Open Door Church ended June 21, 2025. Food now goes to individual families by email request."
   },
   {
@@ -147,7 +147,7 @@
     "access": "Wake County residents. Apply online, one application per pet. Kitty Clip is for people who can't afford spay/neuter (up to 5 vouchers at a time). Pit Stop requires household income under $125,000, a photo of the dog, and allows 2 vouchers a year. Vouchers expire after 6 months. Applications open when funds allow.",
     "cost": "low_cost_membership",
     "source_url": "https://www.friendsofwakeanimals.org/cat-spayneuter",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Pay the $15 or $40 to the clinic at drop-off. Extra charges apply if the pet is in heat, pregnant or cryptorchid. Pit Stop details: https://www.friendsofwakeanimals.org/pit-spayneuter $15 for cats, $40 for pit bulls; covers exam, surgery and rabies/distemper shots."
   },
   {
@@ -159,14 +159,14 @@
     "org_type": "",
     "description": "High-volume, low-cost spay/neuter clinic for cats and dogs. Every pet gets a rabies and distemper combo vaccine.",
     "address": "1403 N. Arendell Avenue, Zebulon, NC 27597",
-    "url": "http://fivecountyspayneuter.com/",
+    "url": "https://fivecountyspayneuter.com/",
     "phone": "(919) 269-4564",
     "hours": "By appointment only",
     "access": "Call to schedule an appointment. Spay/neuter only; not for sick or injured pets.",
     "cost": "low_cost_membership",
-    "source_url": "http://fivecountyspayneuter.com/",
-    "checked": "2026-11-10",
-    "notes": "Wake County's April 2025 spay/neuter list gives prices starting at $185 for dogs and $105 for cats. Nonprofit status not confirmed. Cats $105; dogs $215-330+ by weight. Extra fee if pet is in heat or pregnant."
+    "source_url": "https://fivecountyspayneuter.com/services-and-fees/",
+    "checked": "2027-01-01",
+    "notes": "Dogs: $215 up to 59 lb, $255 for 60–99 lb, $290 for 100–159 lb, $330 and up for 160 lb or more. Cats: $105. Pets in heat or pregnant cost extra ($50–90 for dogs, $30–50 for cats). Nonprofit status not confirmed."
   },
   {
     "name": "Alley Cats and Angels – Cat Spay/Neuter Vouchers",
@@ -183,7 +183,7 @@
     "access": "No income requirement to buy a voucher. Subsidized vouchers are available to lower-income owners and caregivers, including people on government assistance. Request online or by mailed application. Cats must weigh at least 3 lb. Vouchers expire after 60 days.",
     "cost": "sliding_scale",
     "source_url": "https://alleycatsandangels.org/spay-neuter-assistance/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Full-price voucher $85. Mailing address: PO Box 785, Apex, NC 27502. Leave a voicemail at the phone number."
   },
   {
@@ -203,7 +203,7 @@
     "cost": "free",
     "source_url": "https://www.wake.gov/departments-government/animal-services/pet-owners",
     "checked": "2026-11-10",
-    "notes": "The dog-friendly housing list (April 2025, English and Spanish) names apartments with no breed restrictions. The county's free rabies/microchip clinics had no 2026 dates announced."
+    "notes": "The dog-friendly housing list (April 2025, English and Spanish) names apartments with no breed restrictions. The county's events page doesn't list any rabies or microchip clinics right now."
   },
   {
     "name": "APS of Durham – Community Pet Pantry at The Salvation Army",
@@ -240,7 +240,7 @@
     "cost": "",
     "source_url": "https://www.apsofdurham.org/pet-owner-resources/spay-neuter/",
     "checked": "2026-11-10",
-    "notes": "The price is not listed online. APS also runs a free Animal Behavior Helpline at (919) 257-8667."
+    "notes": "The price is not listed online. For free help with a dog's behavior, email behaviorhelp@apsofdurham.org."
   },
   {
     "name": "Durham County Sheriff's Office Animal Services – $10 Rabies Vaccinations",
@@ -295,7 +295,7 @@
     "access": "Orange County residents only. Ask at the front desk, or call first to check whether food is available. Given while supplies last.",
     "cost": "free",
     "source_url": "https://www.orangecountync.gov/2414/Pet-Food-Assistance",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": ""
   },
   {
@@ -316,8 +316,8 @@
     "access": "Orange County residents who get DSS/public assistance or have household income up to 400% of the federal poverty level. Apply with the online Spay/Neuter Assistance Form (also in Spanish). Vouchers can take up to 2 months.",
     "cost": "free",
     "source_url": "https://www.orangecountync.gov/360/Spay-Neuter",
-    "checked": "2026-11-10",
-    "notes": "If you don't qualify, ask about low-cost options. Rabbit spay/neuter events need a reservation: spay $150, neuter $120 (email petclinic@orangecountync.gov). Income rule source: https://orangecountync.gov/3578/Spay-Neuter-OverviewStatistics"
+    "checked": "2027-01-01",
+    "notes": "Traps for free-roaming cats need a $50 refundable deposit (cash or check). If you don't qualify, ask about low-cost options. Rabbit spay/neuter events need a reservation: spay $150, neuter $120 (email petclinic@orangecountync.gov). Income rule source: https://orangecountync.gov/3578/Spay-Neuter-OverviewStatistics"
   },
   {
     "name": "Orange County Animal Services – Low-Cost Vaccine & Microchip Clinic (Chapel Hill)",
@@ -360,14 +360,14 @@
     ],
     "org_type": "public",
     "description": "Friday afternoon pop-up clinics around Orange County with $10 rabies vaccines. The Fairview Park dates also have $35 microchips.",
-    "address": "Fairview Park, 195 Torian St, Hillsborough, NC",
+    "address": "Fairview Park, 195 Torain St, Hillsborough, NC",
     "url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
     "phone": "(919) 942-7387",
     "hours": "Fridays on set dates: usually 4–6pm, 3–5pm in January and December",
     "access": "Orange County residency not required. Dogs on a leash, cats in carriers. Cash or card.",
     "cost": "low_cost_membership",
     "source_url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "The place changes by date. Microchips and 3-year rabies shots are only at the Fairview Park dates; free distemper vaccines are only at the Chapel Hill clinics. Rabies vaccine $10; microchip $35."
   },
   {
@@ -401,8 +401,8 @@
     "address": "300 Millstone Drive, Hillsborough, NC 27278",
     "url": "https://www.ocimnc.org/",
     "phone": "(919) 732-6194",
-    "hours": "Office Mon–Fri 9am–5pm",
-    "access": "Call to ask about pet food availability and pantry requirements.",
+    "hours": "Office Mon–Fri 9am–5pm (food pickup ends at 4:30pm)",
+    "access": "The pantry needs a referral from county Social Services, the Health Department (WIC), an Orange County Schools social worker, a mental health case manager or an OCIM member church. Call to ask about pet food and whether it needs a referral too.",
     "cost": "free",
     "source_url": "https://www.orangecountync.gov/2414/Pet-Food-Assistance",
     "checked": "2026-11-10",
@@ -470,7 +470,7 @@
     "access": "Appointment required unless a clinic is listed as walk-in. Sign up online; sign-up usually opens about 10 days before each clinic. Usually up to 2 pets per owner. Dogs on a leash, cats in a carrier.",
     "cost": "pay_what_you_can",
     "source_url": "https://cvm.ncsu.edu/nc-state-community-access-program/",
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "notes": "Pay what you can; $10 per pet is suggested. No emergency care, surgery or ongoing treatment of chronic illness."
   }
 ]
