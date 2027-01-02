@@ -7,16 +7,16 @@ import re
 
 SHOW_NEXT = 4  # upcoming dates shown per listing
 
-_MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_abbr) if m}
+_MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_abbr) if m} | {"spr": 5, "sum": 8, "fal": 11}  # not winter: it spans two years
 _MONTH = (r"(?P<month>Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|"
-          r"Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b\.?")
+          r"Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?|[Ss]pring|[Ss]ummer|[Ff]all)\b\.?")
 _DATE = re.compile(rf"\b{_MONTH}(?: (?P<day>\d{{1,2}})(?!\d|:| ?[ap]\.?m))?(?:,? (?P<year>20\d\d))?")
 _YEAR = re.compile(r"\b20\d\d\b")
 _RANGE = re.compile(r"\s*(?:to|through|until|[-–])\s*")
 # Words that make a date a promise about the future (or a list of event dates).
 _AHEAD = re.compile(r"\b(?:upcoming|next|remaining|scheduled|lists?|listed|dates?|through|until|will|reopens?|"
                     r"expects? to|begins?|starts?|ends?|opens|deadline|due|expires?|closes|apply by|"
-                    r"closed (?:some|on|until)|available in|including)\b|\be\.g\.|\b20\d\d:", re.I)
+                    r"closed (?:some|on|until)|available in|including|starting|before)\b|\be\.g\.|\b20\d\d:", re.I)
 # A month with no day ("May 2025") usually says when a source was published, so it only counts after these.
 _UNTIL = re.compile(r"\b(?:through|until|by|(?:re)?opens? in|starts? in|begins? in)(?: (?:early|mid|late))?[ -]$", re.I)
 # Dates that say when something was checked, published or last changed.

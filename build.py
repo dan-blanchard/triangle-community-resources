@@ -54,7 +54,7 @@ ORG_TYPE_LABEL = {
 }
 COST_LABEL = {
     "free": "Free", "pay_what_you_can": "Pay what you can", "sliding_scale": "Sliding scale",
-    "low_cost_membership": "Low-cost membership", "some_free": "Some services free", "unknown": "Ask about cost",
+    "low_cost_membership": "Low cost", "some_free": "Some services free", "unknown": "Ask about cost",
 }
 _FAITH = (r"church|\bumc\b|\bame\b|\bmbc\b|\bucc\b|\bcme\b|\bsda\b|baptist|methodist|episcopal|presbyterian|lutheran|"
           r"catholic|adventist|pentecost|apostolic|holiness|\bholy\b|\bzion\b|tabernacle|cathedral|fellowship|"
@@ -129,21 +129,14 @@ def _merge(a: dict, b: dict) -> None:
     for c in b["categories"]:
         if c not in a["categories"]:
             a["categories"].append(c)
-    for k in ("description", "address", "url", "phone", "hours", "access"):
-        if not a.get(k) and b.get(k):
-            a[k] = b[k]
-    if a.get("cost") == "unknown" and b.get("cost") not in (None, "unknown"):
-        a["cost"] = b["cost"]
-    if b.get("region_wide") is True:
-        a["region_wide"] = True
-    if b.get("formerly"):
-        a.setdefault("formerly", b["formerly"])
-    if b.get("upcoming"):
-        a.setdefault("upcoming", b["upcoming"])
+    if not a.get("curated_file"):  # a field we left blank stays blank: nobody checked what the list says
+        for k in ("description", "address", "url", "phone", "hours", "access"):
+            if not a.get(k) and b.get(k):
+                a[k] = b[k]
+        if a.get("cost") == "unknown" and b.get("cost") not in (None, "unknown"):
+            a["cost"] = b["cost"]
     if a.get("lat") is None and b.get("lat") is not None:
         a["lat"], a["lon"] = b["lat"], b["lon"]
-    if b.get("checked") and b["checked"] > a.get("checked", ""):
-        a["checked"] = b["checked"]
     for s in b["sources"]:
         if s not in a["sources"]:
             a["sources"].append(s)
@@ -245,8 +238,9 @@ def dedupe(entries: list[dict]) -> list[dict]:
             if not e.get("curated_file"):
                 e["org_type"] = infer_org_type(e)
         key = norm_name(e["name"])
-        match = None
-        for o in out:
+        # An alias says exactly which listing a row belongs to, so it beats the guesses below.
+        match = next((o for o in out if o["name"] == renamed), None) if renamed else None
+        for o in [] if match else out:
             if o["city"] != e["city"] and "Triangle-wide" not in (o["city"], e["city"]):
                 continue
             ok = norm_name(o["name"])

@@ -1,6 +1,7 @@
 """sources/pages.py against a small local web server."""
 import http.server
 import threading
+import time
 
 import pytest
 
@@ -98,3 +99,18 @@ def test_moved_to(url, final, moved):
 ])
 def test_sites_we_cannot_test(url, skipped):
     assert bool(pages.SKIP.search(url)) is skipped
+
+
+def test_a_site_that_hangs_does_not_hold_up_the_rest(monkeypatch):
+    tried = []
+
+    def hang(url, ua=None):
+        tried.append(url)
+        time.sleep(0.05)
+        return pages.Page("blocked")
+
+    monkeypatch.setattr(pages, "fetch", hang)
+    monkeypatch.setattr(pages, "SITE_SECONDS", 0.01)
+    got = pages.fetch_all([f"http://slow.invalid/{i}" for i in range(9)] + ["http://other.invalid/"])
+    assert {p.status for p in got.values()} == {"blocked"} and len(got) == 10
+    assert len(tried) == 4  # one page per site, in each of the two passes

@@ -15,7 +15,7 @@
   "cost": "some_free",
   "source_url": "https://dconc.gov/Public-Health/Clinical-Services/STD-HIV-Testing/STD-STI-Testing-and-Treatment",
   "checked": "2027-01-01",
-  "notes": "STI/HIV testing is free (STI line 919-560-7601); some STI medicines are free and others cost less based on income. Treatment appointments and test results: 919-560-7600. Vasectomy (919-560-7631) is on a sliding fee scale. Vaccines (919-560-7608) are free for eligible children through VFC; some families pay. TB skin test is a flat $25 (919-560-7633). Free community HIV/STI testing (ITTS): 919-560-8835. If you're uninsured, clinic fees depend on your income: bring proof of income or you'll be charged the full fee. No one is refused because they can't pay."
+  "notes": "STI/HIV testing is free (STI line 919-560-7601); some STI medicines are free and others cost less based on income. Treatment appointments and test results: 919-560-7600. Vasectomy (919-560-7631, ages 21 and older) is on a sliding fee scale. Vaccines (919-560-7608) are free for eligible children through VFC; some families pay. TB skin test is a flat $25 (919-560-7633); tests are placed on Mondays and Wednesdays only, and you come back to have them read. Free community HIV/STI testing (ITTS): 919-560-8835. If you're uninsured, clinic fees depend on your income: bring proof of income or you'll be charged the full fee. No one is refused because they can't pay."
  },
  {
   "name": "Durham County Public Health – Dental Clinic (children and pregnant people)",
@@ -52,7 +52,7 @@
   "cost": "some_free",
   "source_url": "https://www.wake.gov/departments-government/public-health/health-clinics/sexually-transmitted-infections-clinic",
   "checked": "2027-01-01",
-  "notes": "STI services are free except HPV treatment; insurance is billed if you have it. Free at-home STI test kits, while supplies last (call first): pick up at the Public Health Center pharmacy Mon–Fri 8:30 am–5 pm, no appointment or personal information needed. Family planning is self-pay or insurance, with possible discounts by income. Vaccines are priced per shot and free for eligible kids through VFC. TB medicines are free."
+  "notes": "STI services are free except HPV treatment; insurance is billed if you have it. Free at-home STI test kits, while supplies last (call first): pick up at the Public Health Center pharmacy Mon–Fri 8:30 am–5 pm (closed 12:30–1:30 pm), no appointment or personal information needed. Family planning is self-pay or insurance, with possible discounts by income. Vaccines are priced per shot and free for eligible kids through VFC. TB medicines are free, but a TB chest interview costs $25. The hepatitis C clinic runs Thursdays, 8:15 am–noon. County pages give different hours for the STI clinic, so call before you go."
  },
  {
   "name": "Wake County Public Health Center – Children's Dental Clinic & Smiles for Wake",
@@ -71,7 +71,7 @@
   "cost": "sliding_scale",
   "source_url": "https://www.wake.gov/departments-government/public-health/health-clinics/dental-clinic",
   "checked": "2027-01-01",
-  "notes": "Fees based on family income; Medicaid and NC Health Choice accepted. Smiles for Wake: FREE cleanings for uninsured Wake County children ages 0–20, by appointment."
+  "notes": "Fees based on family income; Medicaid accepted. Smiles for Wake: FREE cleanings for uninsured Wake County children ages 0–20, by appointment. It also runs monthly clinics at the Eastern, Northern, Southern and Western regional centers; call (919) 250-4610 to book."
  },
  {
   "name": "Wake County Departure Regional Center – Public Health Clinic",
@@ -84,10 +84,10 @@
   "address": "5809 Departure Dr, Raleigh, NC 27616",
   "url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/departure-regional-center",
   "phone": "(919) 431-4000",
-  "hours": "Building Mon–Fri 8:30 am–5:15 pm; clinic services Mon & Thu, by appointment. Free community HIV/STI testing 2nd Monday of each month, 2–4 pm.",
+  "hours": "Building Mon–Fri 8:30 am–5:15 pm; clinic Mon & Thu only, by appointment, through spring 2027. Free community HIV/STI testing 2nd Monday of each month, 2–4 pm.",
   "access": "Call (919) 250-1120 to book.",
   "cost": "some_free",
-  "source_url": "https://www.wake.gov/departments-government/public-health/health-clinics/sexually-transmitted-infections-clinic",
+  "source_url": "https://www.wake.gov/news/wake-county-public-health-adjust-operations-regional-center-clinics",
   "checked": "2027-01-01",
   "notes": "STI services are free except HPV treatment. Free at-home STI test kits, while supplies last (call first): pick up here Mon–Fri 8:30 am–5 pm, no appointment or personal information needed. Free community HIV/STI testing 2nd Monday, 2–4 pm. Family planning is self-pay or insurance, with possible discounts by income. Medicaid applications are also handled here. Clinic questions: (919) 431-4000."
  },
@@ -102,10 +102,10 @@
   "address": "1002 Dogwood Dr, Zebulon, NC 27597",
   "url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/eastern-regional-center",
   "phone": "(919) 404-3900",
-  "hours": "Clinic Wed 8:30 am–5 pm (by appointment). Building Mon–Fri 8:30 am–5:15 pm.",
-  "access": "Clinic by appointment only.",
+  "hours": "Clinic Wed only, 8:30 am–5 pm, by appointment, through spring 2027. Building Mon–Fri 8:30 am–5:15 pm.",
+  "access": "Call (919) 250-1120 to make an appointment.",
   "cost": "some_free",
-  "source_url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/eastern-regional-center",
+  "source_url": "https://www.wake.gov/news/wake-county-public-health-adjust-operations-regional-center-clinics",
   "checked": "2027-01-01",
   "notes": "STI services are free except HPV treatment. Free at-home STI test kits, while supplies last (call first): pick up here Mon–Fri 8:30 am–5 pm, no appointment or personal information needed. Family planning is self-pay or insurance, with possible discounts by income. Clinic questions: (919) 404-3900."
  },
@@ -123,7 +123,7 @@
   "hours": "Clinic Tue only, by appointment, through spring 2027. Free community HIV/STI testing 4th Tuesday, 9–11 am.",
   "access": "Call (919) 250-1120 to make an appointment. The county cut clinic days here in December 2026, and some of its pages still show the old days. The Public Health Center in Raleigh, 200 Swinburne St, offers every service Mon–Fri.",
   "cost": "some_free",
-  "source_url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/northern-regional-center",
+  "source_url": "https://www.wake.gov/news/wake-county-public-health-adjust-operations-regional-center-clinics",
   "checked": "2027-01-01",
   "notes": "STI services are free except HPV treatment. Free at-home STI test kits, while supplies last (call first): pick up here Mon–Fri 8:30 am–5 pm, no appointment or personal information needed. Free community HIV/STI testing 4th Tuesday, 9–11 am. Family planning is self-pay or insurance, with possible discounts by income. Clinic questions: (919) 562-6300."
  },
@@ -142,7 +142,7 @@
   "hours": "Clinic Fri only, by appointment, through spring 2027. Free community HIV/STI testing 4th Monday, 9–11 am.",
   "access": "Call (919) 250-1120 to make an appointment. The county cut clinic days here in December 2026, and some of its pages still show the old days. The Public Health Center in Raleigh, 200 Swinburne St, offers every service Mon–Fri.",
   "cost": "some_free",
-  "source_url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/southern-regional-center",
+  "source_url": "https://www.wake.gov/news/wake-county-public-health-adjust-operations-regional-center-clinics",
   "checked": "2027-01-01",
   "notes": "STI services are free except HPV treatment. Free at-home STI test kits, while supplies last (call first): pick up here Mon–Fri 8:30 am–5 pm, no appointment or personal information needed. Free community HIV/STI testing 4th Monday, 9–11 am. Family planning is self-pay or insurance, with possible discounts by income. Clinic questions: (919) 557-2501."
  },
@@ -176,12 +176,12 @@
   "address": "Whitted Human Services Center, 300 W Tryon St, Hillsborough, NC 27278",
   "url": "https://orangecountync.gov/919/Clinic---Medical",
   "phone": "(919) 245-2400",
-  "hours": "Mon 8 am–5 pm; Tue 9:30 am–6:30 pm; Wed 10 am–5 pm; Thu 8 am–5 pm; Fri 8 am–noon",
-  "access": "Call for an appointment (press 2). Family planning is confidential.",
+  "hours": "Mon 8 am–5 pm; Tue 9:30 am–6:30 pm; Wed 10 am–5 pm; Thu 8 am–5 pm; Fri 8 am–noon. These are appointment hours; the office is open Mon–Fri 8 am–5 pm.",
+  "access": "Call for an appointment. Family planning is confidential.",
   "cost": "sliding_scale",
   "source_url": "https://orangecountync.gov/919/Clinic---Medical",
-  "checked": "2026-11-10",
-  "notes": "STI tests, counseling and treatment are free (except HIV treatment); ask about PrEP and PEP. Family planning fees are based on income; Medicaid and Family Planning Medicaid accepted. Free or low-cost breast and cervical cancer screening for uninsured people under 250% of poverty. Primary care is only for family planning, prenatal and child health patients ($20 minimum, then sliding fee). Free vaccines for eligible children (VFC); no travel vaccines. Free interpreters."
+  "checked": "2027-01-01",
+  "notes": "STI tests, counseling and treatment are free (except HIV treatment); ask about PrEP and PEP. Family planning fees are based on income; Medicaid and Family Planning Medicaid accepted. Free or low-cost breast (ages 40–64) and cervical (ages 21–64) cancer screening for people under 250% of poverty whose insurance doesn't cover it or who have none. Primary care is only for family planning, prenatal and child health patients ($20 minimum, then sliding fee). Free vaccines for eligible children (VFC); no travel vaccines. Free interpreters."
  },
  {
   "name": "Orange County Health Department – Chapel Hill Clinic (Southern Human Services)",
@@ -195,12 +195,12 @@
   "address": "Southern Human Services Center, 2501 Homestead Rd, Chapel Hill, NC 27516",
   "url": "https://orangecountync.gov/919/Clinic---Medical",
   "phone": "(919) 245-2400",
-  "hours": "Mon 8 am–5 pm; Tue 9:30 am–6:30 pm; Wed 10 am–5 pm; Thu 8 am–5 pm; Fri 8 am–noon",
-  "access": "Call for an appointment (press 2). Family planning is confidential.",
+  "hours": "Mon 8 am–5 pm; Tue 9:30 am–6:30 pm; Wed 10 am–5 pm; Thu 8 am–5 pm; Fri 8 am–noon. These are appointment hours; the office is open Mon–Fri 8 am–5 pm.",
+  "access": "Call for an appointment. Family planning is confidential.",
   "cost": "sliding_scale",
   "source_url": "https://orangecountync.gov/919/Clinic---Medical",
-  "checked": "2026-11-10",
-  "notes": "STI tests, counseling and treatment are free (except HIV treatment); ask about PrEP and PEP. Family planning fees are based on income; Medicaid and Family Planning Medicaid accepted. Free or low-cost breast and cervical cancer screening for uninsured people under 250% of poverty. Primary care is only for family planning, prenatal and child health patients ($20 minimum, then sliding fee). Free vaccines for eligible children (VFC); no travel vaccines. Free interpreters."
+  "checked": "2027-01-01",
+  "notes": "STI tests, counseling and treatment are free (except HIV treatment); ask about PrEP and PEP. Family planning fees are based on income; Medicaid and Family Planning Medicaid accepted. Free or low-cost breast (ages 40–64) and cervical (ages 21–64) cancer screening for people under 250% of poverty whose insurance doesn't cover it or who have none. Primary care is only for family planning, prenatal and child health patients ($20 minimum, then sliding fee). Free vaccines for eligible children (VFC); no travel vaccines. Free interpreters."
  },
  {
   "name": "Orange County Health Department – Dental Clinic",
@@ -218,8 +218,8 @@
   "access": "By appointment only; no walk-ins. Spanish interpreters on staff.",
   "cost": "sliding_scale",
   "source_url": "https://orangecountync.gov/818",
-  "checked": "2026-12-30",
-  "notes": "Fees based on income; minimum $40 per visit. Accepts Medicaid and private dental insurance. The mobile dental clinic visits schools, community groups and health fairs, and is at Southern Human Services Center (2501 Homestead Rd, Chapel Hill) some days; call ahead. To schedule the mobile clinic, call (919) 245-2041."
+  "checked": "2027-01-01",
+  "notes": "Fees based on income; minimum $40 per visit. Accepts Medicaid and private dental insurance. The mobile dental clinic visits schools, community groups and health fairs, and is at Southern Human Services Center (2501 Homestead Rd, Chapel Hill) some days; call ahead. Schools and groups can book the mobile clinic at (919) 245-2041."
  },
  {
   "name": "Carolina Abortion Fund",
@@ -234,11 +234,11 @@
   "url": "https://www.carolinaabortionfund.org/",
   "phone": "(855) 518-4603",
   "hours": "Funding line: first three Mondays of each month, 9 am–2 pm (next day if Monday is a holiday)",
-  "access": "You need a scheduled appointment. For people who live in NC or SC or have an appointment there; no income requirements. Call the Monday before your appointment and leave one message. If your appointment is in the last week of the month, call on the 3rd Monday.",
+  "access": "You need a scheduled appointment. For people who live in NC or SC or have an appointment there; no income requirements. Call the Monday before your appointment and leave one message. If your appointment is in the last week of the month, call on the 3rd Monday. Say in your message whether they can leave you a voicemail, and answer blocked numbers: that's how they call back. For Spanish, choose option 2.",
   "cost": "free",
   "source_url": "https://www.carolinaabortionfund.org/funding",
   "checked": "2027-01-01",
-  "notes": "Usually can't cover the full cost but helps find other funding. Doesn't fund every clinic. Minors seeking judicial bypass: If/When/How Repro Legal Helpline 844-868-2812. Email hello@carolinaabortionfund.org. Spanish page available."
+  "notes": "Usually can't cover the full cost but helps find other funding. Doesn't fund every clinic. Minors seeking judicial bypass: If/When/How Repro Legal Helpline 844-868-2812. Email hello@carolinaabortionfund.org. Spanish page available. If you leave a message outside open hours, you probably won't get a call back."
  },
  {
   "name": "The Brigid Alliance (abortion travel and practical support)",
@@ -253,11 +253,11 @@
   "url": "https://brigidalliance.org/",
   "phone": "",
   "hours": "",
-  "access": "Referral-based: ask your clinic or abortion fund to refer you; a coordinator contacts you within 24–48 hours.",
+  "access": "Make an appointment at a clinic first, then ask the clinic or an abortion fund to refer you; a coordinator contacts you within 24–48 hours.",
   "cost": "free",
   "source_url": "https://brigidalliance.org/need-support/",
   "checked": "2027-01-01",
-  "notes": "National organization; helpful when care past North Carolina's limits means traveling out of state."
+  "notes": "National organization; helpful when care past North Carolina's limits means traveling out of state. People more than 15 weeks pregnant come first."
  },
  {
   "name": "Project Access of Durham County – Donated Specialty Care Network",
@@ -274,7 +274,7 @@
   "access": "Referral from a primary care provider at Lincoln Community Health Center (or other free clinics by arrangement). Must have lived in Durham 6 months, income under 200% of poverty, uninsured and not eligible for affordable coverage.",
   "cost": "free",
   "source_url": "https://projectaccessdurham.org/projects/donated-specialty-care-network/",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "notes": "Prescriptions from specialty visits can be filled at Lincoln Pharmacy for a small copay."
  },
  {
@@ -294,7 +294,7 @@
   "cost": "free",
   "source_url": "https://projectaccessdurham.org/projects/health-equipment-loan-program/",
   "checked": "2027-01-01",
-  "notes": "Loans last 90 days and can be renewed. Ring the doorbell once. Closed on some holidays; the site lists the dates. Email help@projectaccessdurham.org."
+  "notes": "Loans last 90 days and can be renewed. Ring the doorbell once. Closed on some holidays; the site lists the dates. Email help@projectaccessdurham.org. Call or text to check that an item is in stock. It doesn't lend power wheelchairs, scooters, patient lifts or hospital beds."
  },
  {
   "name": "Wake Smiles",
@@ -303,16 +303,16 @@
    "Health Care & Harm Reduction"
   ],
   "org_type": "nonprofit",
-  "description": "Dental clinic for under-resourced, uninsured Wake County adults: prevention, education and restorative care.",
+  "description": "Dental clinic for under-resourced, uninsured Wake County adults: prevention, education and restorative care. It also runs a walk-in urgent care for tooth pain, swelling or a broken tooth.",
   "address": "Salvation Army Center of Hope, 1863 Capital Blvd, Raleigh, NC 27604",
   "url": "https://www.wakesmiles.org/",
   "phone": "(919) 390-6497",
-  "hours": "",
-  "access": "Must be an uninsured, low-income Wake County resident (no Medicaid, Medicare or other insurance) and referred by Alliance Medical Ministry, Mariam Clinic, NeighborHealth Center or Urban Ministries of Wake County.",
+  "hours": "Walk-in urgent care: Mon & Fri 8 am–2 pm. Other visits by appointment.",
+  "access": "Urgent care: walk in, no insurance needed. To become a regular patient, you must be an uninsured, low-income Wake County resident (no Medicaid, Medicare or other insurance) and referred by Alliance Medical Ministry, Mariam Clinic, NeighborHealth Center or Urban Ministries of Wake County.",
   "cost": "low_cost_membership",
   "source_url": "https://www.wakesmiles.org/become-a-patient/",
   "checked": "2027-01-01",
-  "notes": "$40 administrative fee per appointment; cards accepted. Spanish information available. Dental care costs a $40 administrative fee per appointment."
+  "notes": "Urgent care visits cost $100. Regular patients pay a $40 administrative fee per appointment. Cards accepted. Spanish information available."
  },
  {
   "name": "Piedmont Health – Carrboro Dental",
@@ -326,7 +326,7 @@
   "url": "https://piedmonthealth.org/chc-locations-overview#carrboro",
   "phone": "(919) 933-9087",
   "hours": "Mon–Thu 8 am–6 pm; Fri 8 am–5 pm",
-  "access": "Insurance not required; ask about the Sliding Scale Discount Program when you call.",
+  "access": "Insurance not required; ask about the Sliding Scale Discount Program when you call. By appointment; no walk-ins.",
   "cost": "sliding_scale",
   "source_url": "https://piedmonthealth.org/chc-locations-overview",
   "checked": "2027-01-01",
@@ -349,7 +349,8 @@
   "cost": "sliding_scale",
   "source_url": "https://piedmonthealth.org/chc-locations-overview",
   "checked": "2027-01-01",
-  "notes": ""
+  "notes": "WIC is open in this office on Fridays, 8 am–1 pm, (919) 951-7582.",
+  "upcoming": [{"date": "2027-02-05", "text": "Give Kids A Smile Day: free dental care for uninsured children 17 and under. Call ahead."}]
  },
  {
   "name": "NAMI Durham – support groups and classes",
@@ -362,13 +363,12 @@
   "address": "PO Box 967, Durham, NC 27702",
   "url": "https://namidurham.org/",
   "phone": "(919) 231-5016",
-  "hours": "Groups and classes mostly virtual, 7–8:30 pm; see calendar",
-  "access": "Open to the public; register through the calendar.",
+  "hours": "NAMI Connection (adults with a mental health condition): Mondays 7–8:30 pm. Anxiety and stress group for African Americans: Thursdays 7–8:30 pm. Both are on Zoom. Classes are on the calendar when scheduled.",
+  "access": "Adults 18 and older. Register through the calendar.",
   "cost": "free",
   "source_url": "https://namidurham.org/support-and-education/support-groups/",
-  "checked": "2026-11-10",
-  "unconfirmed": ["all"],
-  "notes": "Call or text the number above. NAMI HelpLine 1-800-950-6264 (Mon–Fri 10 am–8 pm). In crisis, call or text 988."
+  "checked": "2027-01-01",
+  "notes": "Call or text the number above; it isn't a crisis line. NAMI HelpLine 1-800-950-6264 (Mon–Fri 10 am–10 pm). In crisis, call or text 988."
  },
  {
   "name": "NAMI Wake County – support groups and classes",
@@ -382,12 +382,11 @@
   "url": "https://nami-wake.org/",
   "phone": "(919) 848-4490",
   "hours": "Connections: Wed 7–8:30 pm; Family Support: Tue 7–8:30 pm; Stress & Anxiety: Mon 6–7:30 pm (all virtual)",
-  "access": "Open to the public.",
+  "access": "Adults 18 and older, and adults with a loved one who has a mental health condition. To get the Zoom link, join the group's mailing list on its page.",
   "cost": "free",
   "source_url": "https://nami-wake.org/support-and-education/support-groups/",
-  "checked": "2026-11-10",
-  "unconfirmed": ["all"],
-  "notes": "Phone is the main office and helpline. In crisis, call or text 988."
+  "checked": "2027-01-01",
+  "notes": "No classes are scheduled right now; the site has a form to hear when dates are set. The phone is an office line, not a crisis line: leave a message and expect a reply in about one business day. In crisis, call or text 988."
  },
  {
   "name": "NAMI Orange County – support groups and classes",
@@ -396,7 +395,7 @@
    "Mental Health & Crisis"
   ],
   "org_type": "nonprofit",
-  "description": "Free family support group (in person and virtual), NAMI Connection, Peer-to-Peer and Family-to-Family classes for people with mental illness and their families.",
+  "description": "Free family support groups, in person and virtual, for relatives and friends of people with mental illness. Classes run at some times of the year.",
   "address": "Christ United Methodist Church, Building 105, 800 Market St, Chapel Hill, NC 27516",
   "url": "https://namiorangenc.org/",
   "phone": "(919) 929-7822",
@@ -405,7 +404,7 @@
   "cost": "free",
   "source_url": "https://namiorangenc.org/support-and-education/support-groups/nami-family-support-group/",
   "checked": "2027-01-01",
-  "notes": "The 2nd Tuesday group meets at the Seymour Center (Ashe Room), 2551 Homestead Rd, Chapel Hill, NC 27516; the address above is for the 1st Wednesday group. NAMI Connection is listed as virtual on 2nd and 4th Tuesdays, 7–8:30 pm, but the calendar shows none through January 31, 2027, so call first. NAMI NC Helpline 800-451-9682. In crisis, call or text 988."
+  "notes": "The 2nd Tuesday group meets at the Seymour Center (Ashe Room), 2551 Homestead Rd, Chapel Hill, NC 27516; the address above is for the 1st Wednesday group. Building 105 is the brick annex across the side street from the stone church. NAMI Orange's Connection group for people with a mental health condition has ended, and no classes are scheduled right now; the NAMI NC Helpline, 800-451-9682 (Mon–Fri 8:30 am–5 pm), can point you to groups elsewhere. The phone number above is an office line that may not be working; if so, email admin@namiorangenc.org. In crisis, call or text 988."
  },
  {
   "name": "NC Peer Warm Line (Promise Resource Network)",
@@ -438,10 +437,10 @@
   "url": "https://promiseresourcenetwork.org/our-programs/recovery-hub-raleigh",
   "phone": "(919) 296-1580",
   "hours": "Hub: Mon–Wed 8:30 am–1 pm, Thu 8:30 am–4 pm, Fri 8:30 am–1 pm. Café: Mon–Wed 1–3:30 pm, Thu 4–7:30 pm, Fri 1–3:30 pm.",
-  "access": "Hub is walk-in; no referral or appointment. Café is a free membership; guests may visit up to 3 times before joining, with weekly orientations.",
+  "access": "Hub is walk-in; no referral or appointment. Café is a free membership; guests may visit up to 3 times before joining, with weekly orientations. Members join a weekly circle, help out, and don't use alcohol or drugs while at the Café.",
   "cost": "free",
   "source_url": "https://promiseresourcenetwork.org/our-programs/recovery-cafe-raleigh",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Café has a Narcan mailbox. Monthly calendars are on PRN's site."
  },
  {
@@ -456,11 +455,11 @@
   "url": "https://promiseresourcenetwork.org/our-programs/the-retreat-at-fernwood/",
   "phone": "(919) 307-8149",
   "hours": "Open 24/7",
-  "access": "Adults 18+. Stays are voluntary; not a clinical facility (no medication changes).",
+  "access": "Adults 18+. Stays are voluntary; not a clinical facility (no medication changes). Call to check whether a room is open. You don't need insurance or a referral.",
   "cost": "free",
   "source_url": "https://promiseresourcenetwork.org/get-support/",
-  "checked": "2026-11-10",
-  "notes": "Stays of up to 10 days; daily rides to PRN's Raleigh Recovery Hub. Address not published; call."
+  "checked": "2027-01-01",
+  "notes": "Stays of up to 10 days (one page says a week); daily rides to PRN's Raleigh Recovery Hub. Address not published; call."
  },
  {
   "name": "NC Navigator Consortium (free health insurance enrollment help)",
@@ -490,13 +489,13 @@
   "description": "Apply for Medicaid in person, pick up or drop off paper applications, renew, or report changes.",
   "address": "Human Services Building, 414 E Main St, Durham, NC 27701",
   "url": "https://dconc.gov/Social-Services/Medicaid",
-  "phone": "",
-  "hours": "7:30 am–5:30 pm",
+  "phone": "(919) 560-8000",
+  "hours": "Mon–Fri 7:30 am–5:30 pm",
   "access": "Walk in, or apply online at epass.nc.gov. Drop boxes inside and outside the building; Lobby 28 on the 2nd floor.",
   "cost": "free",
   "source_url": "https://dconc.gov/Social-Services/Medicaid",
-  "checked": "2026-11-10",
-  "notes": "Fax applications to 919-560-8501; report changes to DCoMedicaid@dconc.gov. NC Medicaid Contact Center: 1-888-245-0179."
+  "checked": "2027-01-01",
+  "notes": "Fax applications to 919-560-8501; report changes to DCoMedicaid@dconc.gov. NC Medicaid Contact Center: 1-888-245-0179. New work rules for most adults 19 to 64 without a disability started January 1, 2027. Nobody loses Medicaid over the work rule alone before July 1, 2027. Since October 2026, many people who aren't U.S. citizens no longer qualify."
  },
  {
   "name": "Orange County DSS – Medicaid applications",
@@ -510,10 +509,10 @@
   "url": "https://orangecountync.gov/378/Social-Services",
   "phone": "(919) 245-2800",
   "hours": "Mon–Fri 8 am–5 pm",
-  "access": "Walk in, call, or apply online at epass.nc.gov.",
+  "access": "Apply at the office or online at epass.nc.gov. For adult Medicaid (65 or older, or disabled), the county says applications generally need to be made in person, by you or someone acting for you, though it also takes them online. Call (919) 245-2800 if getting there is hard. Bring ID, Social Security numbers, insurance policies, income statements and bank statements.",
   "cost": "free",
   "source_url": "https://orangecountync.gov/378/Social-Services",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Also at Southern Human Services Center, 2501 Homestead Rd, Chapel Hill. Email dssinfo@orangecountync.gov."
  },
  {
@@ -547,11 +546,10 @@
   "phone": "(866) 222-1546",
   "hours": "",
   "access": "Income-based. Apply through your county's Social Worker for the Blind or local DSB district office. Spanish: 1-800-662-7030.",
-  "cost": "low_cost_membership",
+  "cost": "unknown",
   "source_url": "https://www.ncdhhs.gov/assistance/vision-loss/medical-eye-care-program",
-  "checked": "2026-11-10",
-  "unconfirmed": ["cost"],
-  "notes": "Help depends on available funds; eligibility is decided by a Social Worker for the Blind. $5 co-pay on eye exams; the program pays for approved surgery, treatment and medicine for those who qualify."
+  "checked": "2027-01-01",
+  "notes": "Help depends on available funds; eligibility is decided by a Social Worker for the Blind. The Raleigh district office, (984) 236-7040 or 1-800-421-1871, covers Durham, Orange and Wake counties."
  },
  {
   "name": "Uplift Laundry Truck – Free Laundry Assistance & Monthly Laundry Events",
@@ -568,7 +566,7 @@
   "access": "Laundry assistance is for residents of Durham, Raleigh/Wake County, and Chapel Hill/Carrboro. Contact them directly or through a local organization; for a monthly event, see the Monthly Laundry Events page for dates and fill out its form.",
   "cost": "free",
   "source_url": "https://www.upliftlaundrytruck.org/laundry-assistance",
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "notes": "Email joshuacarr@upliftlaundrytruck.org. The address is the office, not a drop-in laundromat."
  },
  {
@@ -600,9 +598,9 @@
   "description": "Volunteer eye doctors provide a free eye exam and, in some cases, glasses (not contacts) to uninsured, low-income North Carolina children and adults.",
   "address": "",
   "url": "https://nc.preventblindness.org/donor-docs-donation-program/",
-  "phone": "",
+  "phone": "(919) 755-5044",
   "hours": "",
-  "access": "Household income at or below 250% of the federal poverty level; not on Medicaid/Health Choice or any plan with vision coverage; one use per 12 months. Patients are matched with a participating doctor after a screening by Prevent Blindness NC or a partner agency, first come, first served.",
+  "access": "Household income at or below 250% of the federal poverty level; not on Medicaid/Health Choice or any plan with vision coverage; one use per 12 months. Patients are matched with a participating doctor after a screening by Prevent Blindness NC or a partner agency, first come, first served. You can't use it if you qualify for the VSP voucher program. For a child, start with the school nurse.",
   "cost": "free",
   "source_url": "https://nc.preventblindness.org/donor-docs-donation-program/",
   "checked": "2027-01-01",

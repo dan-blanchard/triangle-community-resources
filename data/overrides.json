@@ -9,17 +9,14 @@
   "phone": "(919) 732-8405"
  },
  "Grey Stone Baptist Church Second Mile Ministries|Durham": {
-  "notes": "The church used to take the first 20 people in line and to open with a short welcome and prayer. Its current page doesn't mention either.",
+  "notes": "Applications go to the first 20 people in line. It starts at 9 am with a short welcome from a pastor, and prayer is offered. Money help is for Durham County residents, and rent is paid only to licensed landlords. It usually closes when Durham schools are closed and in holiday weeks, so call the recorded message first.",
   "address": "2601 Hillsborough Rd, Durham, NC 27705",
   "description": "Help with past-due rent, electricity or water bills",
-  "hours": "Wednesdays, doors open at 7 am; help is given from about 9:30 to 11:30 am.",
-  "access": "Come in person, and come early. Bring a photo ID and a copy of the past-due bill. Call (919) 286-3596 for a recorded message on what help is available.",
+  "hours": "Wednesdays. Doors open at 7 am (one of its pages says 7:30).",
+  "access": "Come in person, and come early. Bring a photo ID with a Durham address and a copy of the past-due bill. Call (919) 286-3596 for a recorded message on what help is available.",
   "url": "https://www.greystonechurch.com/serve",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "access"
-  ],
-  "_why": "Religious-participation audit 2026-11-10 (greystonechurch.com/2nd-mile): unclear whether optional Checked 2026-11-11: Address field had phone and hours mixed in Checked 2026-11-11: Requirement Checked 2027-01-01: https://www.greystonechurch.com/serve",
+  "_why": "Religious-participation audit 2026-11-10 (greystonechurch.com/2nd-mile): unclear whether optional Checked 2026-11-11: Address field had phone and hours mixed in Checked 2026-11-11: Requirement Checked 2027-01-01: https://www.greystonechurch.com/serve Rechecked in Chrome 2027-01-01: https://www.greystonechurch.com/serve https://www.greystonechurch.com/posts/collections/weekly-bulletin/weekly-update-12-27-26-alternate https://launcher.nucleus.church/launcher/4e1291f9a9285a81eaa6/",
   "_if": {
    "address": "2601 Hillsborough Rd\n Durham, NC 27705\n (919) 286-3596\nOnly open Wednesday between 9am- 11:30am",
    "hours": "Only open Wednesday between 9am- 11:30am",
@@ -90,44 +87,45 @@
  },
  "Families Moving Forward|Durham": {
   "cost": "free",
-  "notes": "The shelter isn't set up to take pets. Ask about its policy on trained service dogs.",
+  "notes": "The shelter isn't set up to take pets. Ask about its policy on trained service dogs. If there are two adults in the family, both have to come to the intake appointment.",
   "checked": "2027-01-01",
-  "_why": "Cost checked 2026-11-10: https://dconc.gov/Public-Health1/Documents/SubstanceUseandAddiction/Housing-Options-for-People-with-SUD-12125.pdf Pets: from its staff by email, 2026-12-30. Checked 2027-01-01: https://fmfnc.org/contact",
+  "_why": "Cost checked 2026-11-10: https://dconc.gov/Public-Health1/Documents/SubstanceUseandAddiction/Housing-Options-for-People-with-SUD-12125.pdf Pets: from its staff by email, 2026-12-30. Checked 2027-01-01: https://fmfnc.org/contact Rechecked in Chrome 2027-01-01: https://fmfnc.org/ https://fmfnc.org/contact https://fmfnc.org/eligibility",
   "_if": {
    "hours": "Admin office: 300 N. Queen St., Durham, NC 27701 Monday-Friday 9am-6pm",
    "address": "Admin office: 300 N. Queen St., Durham, NC 27701 Monday-Friday 9am-6pm",
    "phone": "(919) 683-5878",
    "access": "ELIGIBILITY for emergency shelter at fmf: To be eligible for our services, a family with children must meet the definition of homelessness through the HUD guidelines and go through a four-step process to be referred for shelter services:\n• A family must first go through Entry Point Durham.\n• The family will then complete a Diversion assessment via Entry Point Durham.\n• If it is determined that the family is still in need of shelter, a referral can be made to Families Moving Forward (FMF).\n• When space is available, the family is screened for entry into the Emergency Shelter at FMF.",
    "description": "Emergency Shelter: Emergency shelter for families with children"
-  }
+  },
+  "access": "Call Entry Point Durham first: (984) 287-8313. It does an assessment and can refer families with children who meet HUD's definition of homelessness. The shelter then screens the family when it has space.",
+  "address": "300 N. Queen St., Durham, NC 27701",
+  "hours": "Office: Mon–Fri 9 am–6 pm"
  },
  "AIDS Community Residence Association, Inc.|Durham": {
   "cost": "sliding_scale",
   "notes": "Rent is 30% of adjusted gross income. Its Fitts-Powell apartments allow one pet per household, with a deposit.",
   "name": "Affordable Community Residence Association (ACRA)",
-  "description": "Affordable housing for people with low incomes who are older or have a disability, including people living with HIV. Formerly AIDS Community Residence Association.",
-  "access": "Blevins-Too house: for older people and people with disabilities. Fitts-Powell Apartments: people living with HIV get preference. You must qualify under HUD income limits, and criminal and credit reports are part of screening. Apply online or download the application at https://www.acradurham.org/our-housing.html",
+  "description": "Affordable housing for people with low incomes who are older or have a disability, including people living with HIV.",
+  "access": "Blevins-Too is furnished private bedrooms in a shared house, for older people and people with disabilities who can manage their own medicines and daily care. Fitts-Powell Apartments: people living with HIV get preference. You must qualify under HUD income limits, and criminal and credit reports are part of screening. Apply online or download the application at https://www.acradurham.org/our-housing.html",
   "url": "https://www.acradurham.org/our-housing.html",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "address"
-  ],
-  "_why": "Cost checked 2026-11-10: https://www.acradurham.org/our-housing.html Pets checked 2026-12-30, same page Checked 2027-01-01: https://www.acradurham.org/our-housing.html",
+  "_why": "Cost checked 2026-11-10: https://www.acradurham.org/our-housing.html Pets checked 2026-12-30, same page Checked 2027-01-01: https://www.acradurham.org/our-housing.html Rechecked in Chrome 2027-01-01: https://www.acradurham.org/our-housing.html https://www.acradurham.org/contact.html https://www.acradurham.org/about-us.html",
   "_if": {
    "hours": "",
    "address": "1017 Cook Rd., Unit 15\nDurham, NC 27713",
    "phone": "(919) 973-4369",
    "access": "Required:\n• Must be HIV+ and qualify under HUD income limits\n• Must fill out an application, found here: https://www.acradurham.org/faqs.html",
    "description": "Transitional &  Recovery Housing: Provide diverse housing options, compassionate care, and access to collaborative support services for persons living with disabilities and HIV/AIDS"
-  }
+  },
+  "address": "1017 Cook Rd., Durham, NC 27713"
  },
  "Durham Housing Authority (DHA)|Durham": {
   "cost": "sliding_scale",
-  "notes": "Rent is usually set at about 30% of household income.",
+  "notes": "Rent is usually set at about 30% of household income. The community offices, where you apply for public housing, are closed on Wednesdays and close early on Fridays. The voucher waiting list is usually closed; when it opens, you enter an online lottery at DHAVouchers.org.",
   "address": "423 Morris St, Durham, NC 27701",
   "hours": "Office Mon–Fri 8:30 am–5 pm. Walk-ins for housing vouchers (HCV): Mon and Wed only, 8:30 am–4:30 pm.",
   "checked": "2027-01-01",
-  "_why": "Cost checked 2026-11-10: https://www.durhamhousingauthority.org/public-housing Checked 2027-01-01: https://www.durhamhousingauthority.org/help-center",
+  "_why": "Cost checked 2026-11-10: https://www.durhamhousingauthority.org/public-housing Checked 2027-01-01: https://www.durhamhousingauthority.org/help-center Rechecked in Chrome 2027-01-01: https://www.durhamhousingauthority.org/ https://www.durhamhousingauthority.org/help-center https://www.durhamhousingauthority.org/public-housing",
   "_if": {
    "hours": "Durham, NC 27703 Monday-Friday 8:30am-5pm",
    "address": "330 E. Main St.\nDurham, NC 27703 Monday-Friday 8:30am-5pm",
@@ -137,14 +135,14 @@
   }
  },
  "TROSA|Durham": {
-  "notes": "Residents work in TROSA's businesses without pay in exchange for housing, meals and treatment. It accepts naltrexone and the monthly buprenorphine shots Sublocade and Brixadi, but not Suboxone, Subutex or methadone.",
+  "notes": "Residents work in TROSA's businesses without pay in exchange for housing, meals and treatment. It accepts naltrexone and the long-acting buprenorphine shots Sublocade and Brixadi, but not Suboxone, Subutex or methadone.",
   "description": "Long-term residential recovery program for men and women with substance use disorders. Housing, clothing, food and personal care items are provided.",
   "address": "1820 James St, Durham, NC 27707",
   "cost": "free",
   "url": "https://trosainc.org/admissions/",
-  "access": "For adults 18 and older with a substance use disorder who want a multi-year residential program. Call or write to them yourself; admission includes a phone interview. No referral or insurance needed. There is no detox on site.",
+  "access": "For adults 18 and older with a substance use disorder who want a multi-year residential program. Call or write to them yourself; admission includes a phone interview. No referral or insurance needed. There is no detox on site. Toll-free: 833-408-7672. Durham County's housing guide says TROSA doesn't take pregnant women or people with a record of a sex offense or arson, so ask when you call.",
   "checked": "2027-01-01",
-  "_why": "Maintainer decision 2026-11-10: keep with a factual note. TROSA confirmed the unpaid work, tips policy and naltrexone-only medication to NC Health News / KFF Health News (Apr 2022); its current site describes the same model. Checked 2027-01-01: https://trosainc.org/admissions/",
+  "_why": "Maintainer decision 2026-11-10: keep with a factual note. TROSA confirmed the unpaid work, tips policy and naltrexone-only medication to NC Health News / KFF Health News (Apr 2022); its current site describes the same model. Checked 2027-01-01: https://trosainc.org/admissions/ Rechecked in Chrome 2027-01-01: https://trosainc.org/admissions/ https://trosainc.org/frequently-asked-questions/ https://trosainc.org/program-services/",
   "_if": {
    "notes": "",
    "hours": "",
@@ -192,14 +190,14 @@
  "U.S. Committee for Refugees and Immigrants, Raleigh|Triangle-wide": {
   "city": "Raleigh",
   "region_wide": true,
-  "phone": "(919) 334-0072",
-  "access": "Ask about fees when you call: its website says both \"free\" and \"low-cost\".",
+  "phone": "(919) 334-0072 (main office); (919) 331-9018 (legal services)",
+  "access": "For people with low incomes who need help with a family or humanitarian immigration case. Call the legal number for an appointment. Ask about fees: its website says both \"free\" and \"low-cost\".",
   "url": "https://refugees.org/nc/",
   "checked": "2027-01-01",
   "unconfirmed": [
    "cost"
   ],
-  "_why": "Cost checked 2026-11-10: https://www.immigrationlawhelp.org/organization.397057-US_Committee_for_Refugees_and_Immigrants_Raleigh_Office. Town set 2026-11-14: it has a walk-in Raleigh office but serves the whole region. Checked 2027-01-01: https://refugees.org/nc/",
+  "_why": "Cost checked 2026-11-10: https://www.immigrationlawhelp.org/organization.397057-US_Committee_for_Refugees_and_Immigrants_Raleigh_Office. Town set 2026-11-14: it has a walk-in Raleigh office but serves the whole region. Checked 2027-01-01: https://refugees.org/nc/ Rechecked in Chrome 2027-01-01: https://refugees.org/nc/ https://refugees.org/legal-services/ https://refugees.org/legal-services-old/",
   "_if": {
    "hours": "",
    "address": "3824 Barrett Dr Ste 200, Raleigh NC 27609",
@@ -214,10 +212,7 @@
   "access": "Representatives accredited by the U.S. Department of Justice help with immigration cases for a flat fee, usually about half what an immigration attorney charges. Email immigration@ciraleigh.org or call.",
   "url": "https://www.cirnc.org/",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "address"
-  ],
-  "_why": "Cost checked 2026-11-10: https://www.immigrationlawhelp.org/organization.545890-Council_on_Immigrant_Relations_CIR Checked 2027-01-01: https://www.cirnc.org/",
+  "_why": "Cost checked 2026-11-10: https://www.immigrationlawhelp.org/organization.545890-Council_on_Immigrant_Relations_CIR Checked 2027-01-01: https://www.cirnc.org/ Rechecked in Chrome 2027-01-01: https://www.cirnc.org/ https://www.justice.gov/eoir/media/1398081/dl https://www.immigrationadvocates.org/legaldirectory/organization.545890-CIR",
   "_if": {
    "hours": "",
    "address": "2809 Spring Forest Rd #5 Raleigh, NC 27616",
@@ -225,7 +220,8 @@
    "access": "provides legal consultation for asylum seekers at low cost ($50) and has payment plans for potential clients looking for legal representation",
    "description": "Legal Services for Immigrants",
    "notes": ""
-  }
+  },
+  "address": "2809 Spring Forest Rd, Suite 103, Raleigh, NC 27616"
  },
  "Centro para familias Hispanas|Raleigh": {
   "cost": "some_free",
@@ -264,14 +260,11 @@
   "cost": "free",
   "description": "Immigration legal help for people in Durham County, including help for trafficking survivors",
   "hours": "Office hours: 9 am–5 pm",
-  "access": "Call the intake line, (919) 794-7511 ext. 2, and leave a message if no one answers. English and Spanish. Who they can take depends on your county, income and how much room they have.",
-  "notes": "You may have to pay outside costs such as court fees. It also runs a walk-in child custody clinic at the Durham County Courthouse, 2nd Tue 9:30 am–1:30 pm.",
+  "access": "Call the intake line, (919) 794-7511 ext. 2, and leave a message if no one answers. For free immigration help, say that you live in Durham County and want immigration services. English and Spanish. Who they can take depends on your county, income and how much room they have.",
+  "notes": "You may have to pay outside costs such as court fees. It also runs a walk-in child custody clinic at the Durham County Courthouse, 2nd Tue 9:30 am–1:30 pm, for people handling their own custody case. The clinic skips some months, so check the website first. JusticeMatters doesn't post a street address; call for an appointment.",
   "url": "https://justicemattersnc.org/find-help/",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "address"
-  ],
-  "_why": "Cost checked 2026-11-10: https://www.christianlegalsociety.org/clinic/justice-matters/ Checked 2027-01-01: https://justicemattersnc.org/find-help/",
+  "_why": "Cost checked 2026-11-10: https://www.christianlegalsociety.org/clinic/justice-matters/ Checked 2027-01-01: https://justicemattersnc.org/find-help/ Rechecked in Chrome 2027-01-01: https://justicemattersnc.org/find-help/ https://justicemattersnc.org/legal-services/ https://justicemattersnc.org/contact/",
   "_if": {
    "hours": "",
    "address": "3741 Garrett Rd., Durham NC 27707",
@@ -279,7 +272,8 @@
    "access": "",
    "description": "Legal (immigration)",
    "notes": ""
-  }
+  },
+  "address": ""
  },
  "WakeTech Community College (ESL)|Raleigh": {
   "cost": "free",
@@ -287,12 +281,12 @@
   "phone": "(919) 866-5000",
   "access": "Fill out the ESL Interest Form on the website. It is the required first step but does not enroll you. Seats are limited and in high demand, and your English level is assessed at registration. Not for F-1 or J-1 visa holders. Ages 16–17 need extra paperwork.",
   "url": "https://www.waketech.edu/programs-courses/non-credit/strengthen-workforce-skills/esl",
-  "notes": "Bring a government photo ID to the enrollment session.",
+  "notes": "Bring a government photo ID to the enrollment session. It takes about three hours, and you can't bring children.",
   "checked": "2027-01-01",
   "unconfirmed": [
    "cost"
   ],
-  "_why": "Cost checked 2026-11-10: https://www.waketech.edu/programs-courses/non-credit/strengthen-basic-skills/esl Checked 2026-11-10: The flag was wrong. The official ESL page (checked Nov 10, 2026) shows an active 'ESL interest form' button and no closed notice; the 'closed' wording appears only in old search snippets. I replaced the named contact (Tyler Richie, 919-307-9304), which I couldn't find anywhere on Wake Tech's site, with the college's main number, and updated the enrollment steps. https://www.waketech.edu/programs-courses/non-credit/strengthen-basic-skills/esl/esl Checked 2027-01-01: https://www.waketech.edu/programs-courses/non-credit/strengthen-workforce-skills/esl",
+  "_why": "Cost checked 2026-11-10: https://www.waketech.edu/programs-courses/non-credit/strengthen-basic-skills/esl Checked 2026-11-10: The flag was wrong. The official ESL page (checked Nov 10, 2026) shows an active 'ESL interest form' button and no closed notice; the 'closed' wording appears only in old search snippets. I replaced the named contact (Tyler Richie, 919-307-9304), which I couldn't find anywhere on Wake Tech's site, with the college's main number, and updated the enrollment steps. https://www.waketech.edu/programs-courses/non-credit/strengthen-basic-skills/esl/esl Checked 2027-01-01: https://www.waketech.edu/programs-courses/non-credit/strengthen-workforce-skills/esl Rechecked in Chrome 2027-01-01: https://www.waketech.edu/programs-courses/non-credit/strengthen-workforce-skills/esl https://www.waketech.edu/programs-courses/non-credit/strengthen-workforce-skills/esl/faqs https://www.waketech.edu/catalog/continuing-education",
   "_if": {
    "description": "ESL classes",
    "phone": "(919) 307-9304",
@@ -304,12 +298,12 @@
  },
  "First Presbyterian Church|Raleigh": {
   "cost": "free",
-  "description": "Help with overdue rent, mortgage or utility bills (the Friendship Fund)",
+  "description": "Help with overdue rent, mortgage or utility bills for working families hit by an unexpected expense (the Friendship Fund)",
   "hours": "Call Tuesdays at 9:30 am for an appointment",
   "access": "For Wake County residents. Bring proof of residency and income; payments go straight to the landlord or utility. About 100 people call each week and 10 to 14 get help, so call right at 9:30.",
   "url": "https://fpcraleigh.org/friendship-fund/",
   "checked": "2027-01-01",
-  "_why": "Cost checked 2026-11-10: https://fpcraleigh.org/friendship-fund/ Checked 2027-01-01: https://fpcraleigh.org/friendship-fund/",
+  "_why": "Cost checked 2026-11-10: https://fpcraleigh.org/friendship-fund/ Checked 2027-01-01: https://fpcraleigh.org/friendship-fund/ Rechecked in Chrome 2027-01-01: https://fpcraleigh.org/friendship-fund/ https://fpcraleigh.org/ https://fpcraleigh.org/contact/",
   "_if": {
    "hours": "",
    "address": "112 S. Salisbury Street, Raleigh NC 27601",
@@ -340,17 +334,30 @@
  },
  "Self-Help|Durham": {
   "cost": "some_free",
-  "notes": "Financial coaching is free for members; loans and credit-builder products charge interest.",
-  "_why": "Cost checked 2026-11-10: https://self-helpfcu.org/greenpath"
+  "notes": "Durham's coach works at the other branch, 601 S. Mangum St., (919) 687-0585. Coaching is free; loans charge interest.",
+  "_why": "Cost checked 2026-11-10: https://self-helpfcu.org/greenpath Rechecked in Chrome 2027-01-01: https://www.self-help.org/personal/services-support/financial-wellness/free-financial-coaching https://www.self-help.org/personal/services-support/branch-atm-locations/north-carolina-branches https://www.self-help.org/personal/services-support/branch-atm-locations/north-carolina-branches/durham-branch",
+  "description": "Credit union with free financial coaching, which can help with credit, saving and getting ready for a home or auto loan",
+  "address": "123 W Main St, Durham, NC 27701",
+  "hours": "Mon–Fri 9 am–5 pm",
+  "access": "Call or stop by to set up a coaching appointment, in person or by video.",
+  "url": "https://www.self-help.org/personal/services-support/financial-wellness/free-financial-coaching",
+  "checked": "2027-01-01",
+  "_if": {
+   "description": "Offers Other Services: Credit union offers credit building, low interest home and auto loans • offers financial coaching",
+   "address": "301 W Main St., Durham, NC27701\n(919) 683-2000 or\n (888) 683-2008",
+   "phone": "(919) 683-2000",
+   "hours": "",
+   "access": "Varies, call for more information; Call for more information"
+  }
  },
  "Freedom House Recovery Center|Durham": {
   "cost": "free",
   "description": "Halfway houses for people in recovery from substance use, with separate houses for men and women, for up to six months",
-  "access": "For adults 18 and older with a substance use diagnosis who have gone at least 7 days without using, and who have Medicaid or no insurance. Apply with the form on the website; you also need a clinical assessment from the last 12 months.",
-  "notes": "House locations are confidential. The outpatient clinic is at 400 Crutchfield St, Suite D, Durham, NC 27704.",
+  "access": "For adults 18 and older with a substance use diagnosis who have gone at least 7 days without using, and who have Medicaid or no insurance. You also need a recent detox or hospital stay for substance use. Download the application from the website and mail or email it. If you haven't had a clinical assessment in the last 12 months, Freedom House will schedule one.",
+  "notes": "House locations are confidential. The outpatient clinic is at 400 Crutchfield St, Suite D, Durham, NC 27704. The houses can't admit people who are more than eight weeks pregnant, are on the sex offender registry, have a psychotic disorder, or attempted suicide in the past six months; if that's you, call the crisis number, (866) 275-9552, or 988 for other help. Phones and computers are collected when you move in.",
   "url": "https://freedomhouserecovery.org/services/residential-services/",
   "checked": "2027-01-01",
-  "_why": "Cost checked 2026-11-10: https://freedomhouserecovery.org/services/residential-services/ Checked 2027-01-01: https://freedomhouserecovery.org/services/residential-services/",
+  "_why": "Cost checked 2026-11-10: https://freedomhouserecovery.org/services/residential-services/ Checked 2027-01-01: https://freedomhouserecovery.org/services/residential-services/ Rechecked in Chrome 2027-01-01: https://freedomhouserecovery.org/services/residential-services/ https://freedomhouserecovery.org/locations/ https://freedomhouserecovery.org/services/outpatient-clinics/",
   "_if": {
    "hours": "",
    "address": "",
@@ -364,14 +371,15 @@
   "cost": "sliding_scale",
   "notes": "Rent is based on income through project-based Section 8.",
   "checked": "2027-01-01",
-  "_why": "Cost checked 2026-11-10: https://www.voans.org/locations/life-house-of-durham/ Checked 2027-01-01: https://www.voans.org/locations/life-house-of-durham/",
+  "_why": "Cost checked 2026-11-10: https://www.voans.org/locations/life-house-of-durham/ Checked 2027-01-01: https://www.voans.org/locations/life-house-of-durham/ Rechecked in Chrome 2027-01-01: https://www.voans.org/locations/life-house-of-durham/ https://www.voans.org/locations/life-house-of-durham/apply-now/ https://www.voans.org/services/affordable-housing/",
   "_if": {
    "hours": "",
    "address": "251 Commons Blvd, Durham, NC 27704",
    "phone": "(919) 477-0427",
    "access": "Residents are qualified through the Durham Housing Authority’s Project Based Section 8 Program.",
    "description": "Other Affordable Housing: LIFE (Living Independently For Everyone) House of Durham was designed to provide affordable housing for persons with severe physical disabilities."
-  }
+  },
+  "description": "Affordable apartments for people with severe physical disabilities."
  },
  "ACLU -NC|Triangle-wide": {
   "cost": "free",
@@ -448,48 +456,56 @@
   }
  },
  "InStepp Inc|Durham": {
-  "notes": "Fees are described as low-cost; call for prices.",
+  "notes": "Fees are described as low-cost; call for prices. Ask which office to go to: the Justice Department's December 2026 list gives 3326 Durham-Chapel Hill Blvd. instead.",
   "description": "Immigration legal help, including family petitions, green card applications, VAWA self-petitions and U visas, plus naturalization",
   "url": "https://www.instepp.org/immigration-services/",
-  "_why": "Cost checked 2026-11-10: https://www.instepp.org/immigration-services Looked up, not confirmed 2027-01-01: https://www.instepp.org/immigration-services/",
+  "_why": "Cost checked 2026-11-10: https://www.instepp.org/immigration-services Looked up, not confirmed 2027-01-01: https://www.instepp.org/immigration-services/ Rechecked in Chrome 2027-01-01: https://www.instepp.org/immigration-services/ https://www.instepp.org/immigration-services/immigration-legal-services/ https://www.instepp.org/immigration-services/low-cost-naturalization-services/",
   "_if": {
    "description": "Womens Support/Legal (immigration, DACA, Natz, VAWA, U Visa)",
-   "notes": ""
-  }
+   "notes": "",
+   "access": ""
+  },
+  "access": "By appointment: call first. Citizenship help is done remotely.",
+  "unconfirmed": [
+   "address"
+  ],
+  "checked": "2027-01-01"
  },
  "Apex Immigration Services|Apex": {
-  "cost": "sliding_scale",
-  "notes": "Low legal fees on a sliding scale based on ability to pay.",
+  "cost": "unknown",
+  "notes": "Charges a small fee; ask how much when you call. Its staff can help with immigration applications, but they can't represent you in immigration court.",
   "description": "Immigration legal services",
-  "url": "https://www.apeximm.org/",
+  "url": "https://www.immigrationlawhelp.org/organization.811509-Apex_Immigration_Services",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "access",
-   "cost"
-  ],
-  "_why": "Cost checked 2026-11-10: https://www.apeximm.org/our-services/ Checked 2027-01-01: https://www.apeximm.org/",
+  "_why": "Cost checked 2026-11-10: https://www.apeximm.org/our-services/ Checked 2027-01-01: https://www.apeximm.org/ Rechecked in Chrome 2027-01-01: https://www.immigrationlawhelp.org/organization.811509-Apex_Immigration_Services https://www.justice.gov/eoir/recognition-accreditation-roster-reports https://www.justice.gov/eoir/media/1398081/dl",
   "_if": {
    "hours": "",
    "address": "203 E Moore St, Apex NC 27502",
    "phone": "(919) 589-5231",
    "access": "legal immigration services for immigrants at low cost. Serves Raleigh, Durham, Cary, Apex, and Wake, Lee, Robeson, and Chatham Counties",
    "description": "legal"
-  }
+  },
+  "access": "Immigrants who need low-cost legal help. Serves Raleigh, Cary, Apex, and Wake, Lee, Robeson and Chatham counties. If you live in Durham, call to ask.",
+  "unconfirmed": [
+   "cost"
+  ]
  },
  "Alliance Medical Ministry|Raleigh": {
   "cost": "sliding_scale",
   "notes": "Annual membership of $40–$160 based on household size and income. For uninsured Wake County adults (18+) who work or live with someone who works; people with Medicaid or Medicare aren't eligible. Pastoral counseling is optional.",
   "url": "https://www.alliancemedicalministry.org/patient-fees",
-  "access": "Primary care for uninsured working adults in Wake County. Only a limited number of new patients are being taken, so call first. New patients have to apply for Medicaid and bring the denial letter, plus proof of income.",
+  "access": "Only a limited number of new patients are being taken, so call first. New patients hand in the whole application packet in person: photo ID, federal tax return, a month of pay stubs, and a letter showing Medicaid turned you down.",
   "checked": "2027-01-01",
-  "_why": "Cost checked 2026-11-10: https://alliancemedicalministry.org/patient-fees Checked 2026-11-11: Eligibility Checked 2027-01-01: https://www.alliancemedicalministry.org/patient-fees",
+  "_why": "Cost checked 2026-11-10: https://alliancemedicalministry.org/patient-fees Checked 2026-11-11: Eligibility Checked 2027-01-01: https://www.alliancemedicalministry.org/patient-fees Rechecked in Chrome 2027-01-01: https://www.alliancemedicalministry.org/ https://www.alliancemedicalministry.org/patient-fees https://www.alliancemedicalministry.org/becomeapatient",
   "_if": {
    "hours": "",
    "address": "101 Donald Ross Dr. Raleigh NC 27610",
    "phone": "(919) 250-3320",
    "access": "provides comprehensive healthcare to working, uninsured adults in Wake County. Offer primary care, preventative care, screenings, counseling among other services based on income.",
    "description": "Health Care"
-  }
+  },
+  "description": "Primary care clinic for uninsured working adults in Wake County.",
+  "hours": "Mon–Wed 8:15 am–4 pm; Thu 8:15 am–noon and 2:45–4 pm; Fri 8:15 am–4 pm (some pages say it closes at noon on Fridays, so call first). Closed noon–1 pm."
  },
  "Haven House Outreach Center|Raleigh": {
   "cost": "free",
@@ -503,10 +519,10 @@
   "phone": "(919) 980-2015",
   "url": "https://www.havenhousenc.org/help/",
   "hours": "Main office: Mon–Thu 8:30am–5pm, Fri 8:30am–3pm",
-  "access": "Ages 18–24: call the intake line (919) 980-2015 and leave a message; calls are returned within 48 hours. Main office: (919) 833-3312, info@havenhousenc.org. Transition in Place housing (ages 18–23) is by referral through Street Outreach.",
+  "access": "Ages 18–24: call the intake line (919) 980-2015 and leave a message (calls are returned within 48 hours), or come to the main office Tue or Thu 9:30 am–1:30 pm. Staff are also at Oak City Cares on Wednesdays, 9 am–1 pm. Main office: (919) 833-3312, info@havenhousenc.org. Transition in Place housing (ages 18–23) is by referral through Street Outreach.",
   "notes": "On nights and weekends, or in a crisis, call Wrenn House any time at (919) 832-7866.",
   "checked": "2027-01-01",
-  "_why": "Cost checked 2026-11-10: https://www.hillsboroughstreet.org/go/wrenn-house Checked 2026-11-10: Haven House's site lists no Outreach Center or drop-in center, and no shelter for ages 18+. It lists Street Outreach, Coordinated Entry intake for ages 18–24 (919-980-2015), Transition in Place, and Wrenn House (already a separate listing). 1008 Bullard Ct and 919-833-3312 are the main office. https://www.havenhousenc.org/help/ Checked 2027-01-01: https://www.havenhousenc.org/our-programs/crisis-services/",
+  "_why": "Cost checked 2026-11-10: https://www.hillsboroughstreet.org/go/wrenn-house Checked 2026-11-10: Haven House's site lists no Outreach Center or drop-in center, and no shelter for ages 18+. It lists Street Outreach, Coordinated Entry intake for ages 18–24 (919-980-2015), Transition in Place, and Wrenn House (already a separate listing). 1008 Bullard Ct and 919-833-3312 are the main office. https://www.havenhousenc.org/help/ Checked 2027-01-01: https://www.havenhousenc.org/our-programs/crisis-services/ Rechecked in Chrome 2027-01-01: https://www.havenhousenc.org/help/ https://www.havenhousenc.org/our-programs/crisis-services/ https://www.havenhousenc.org/contact-us/make-a-referral/",
   "_if": {
    "categories": [
     "Housing & Shelter"
@@ -523,11 +539,11 @@
   "name": "Housing for New Hope – Supportive Housing",
   "description": "Supportive and affordable housing for people leaving homelessness in Durham, Orange, Wake, and Alamance counties. Helps people find apartments with partner landlords and move in, pays move-in costs such as deposits, application fees, and utilities, and provides a case manager and a Home Essentials Kit. Also runs housing on its own campuses.",
   "address": "Admin office: 18 W. Colony Place, Suite 250, Durham, NC 27705",
-  "access": "For people experiencing homelessness. Start by calling Entry Point Durham at (984) 287-8313 for an intake. For its affordable apartments (Cole Mill Place and Carver Creek), call (919) 489-6282.",
+  "access": "For people experiencing homelessness. Start by calling Entry Point Durham at (984) 287-8313 for an intake. For its affordable apartments (Cole Mill Place and Carver Creek), call (919) 489-6282. The campus housing is for people who have been homeless a long time and have a disability. The apartments are for households earning under 50% of area median income.",
   "notes": "Rent on its own campuses is 30% of your income. Its Street Outreach program ended June 30, 2025.",
   "url": "https://housingfornewhope.org/community-based-supportive-housing/",
   "checked": "2027-01-01",
-  "_why": "Checked 2026-11-10: The HNH website lists Affordable Housing plus Campus-based and Community-based Supportive Housing. It does not mention Rapid Rehousing, and Street Outreach ended 6/30/2025. The website gives no intake process, only general contact info. https://housingfornewhope.org/community-based-supportive-housing/ Checked 2027-01-01: https://housingfornewhope.org/community-based-supportive-housing/",
+  "_why": "Checked 2026-11-10: The HNH website lists Affordable Housing plus Campus-based and Community-based Supportive Housing. It does not mention Rapid Rehousing, and Street Outreach ended 6/30/2025. The website gives no intake process, only general contact info. https://housingfornewhope.org/community-based-supportive-housing/ Checked 2027-01-01: https://housingfornewhope.org/community-based-supportive-housing/ Rechecked in Chrome 2027-01-01: https://housingfornewhope.org/ https://housingfornewhope.org/community-based-supportive-housing/ https://housingfornewhope.org/supportive-housing/",
   "_if": {
    "description": "Emergency Shelter: Works in deep partnership with our community’s emergency shelters and our own Street Outreach team to support households preparing to move to permanent housing.\nConnects families to supportive services, including employment assistance and other resources.",
    "address": "Admin office: 18 W. Colony Place,\nSuite 250\nDurham, NC 27705",
@@ -544,11 +560,11 @@
   "phone": "(919) 477-0571 ext. 0",
   "url": "https://www.voachesapeake.org/locations/maple-court/",
   "hours": "Mon–Fri 8am–4pm",
-  "access": "No referral needed, but you must complete an application before admission interviews with VA and Maple Court staff. Eligibility: a veteran; household income at or below 50% of area median income; homeless or at risk of becoming homeless; enrolled in the HUD-VASH voucher program.",
+  "access": "VOA says no referral is needed, but Durham County's housing guide says to start with your VA case manager, who fills out the application with you. You must complete an application before admission interviews with VA and Maple Court staff. Eligibility: a veteran; household income at or below 50% of area median income; homeless or at risk of becoming homeless; enrolled in the HUD-VASH voucher program.",
   "cost": "sliding_scale",
-  "notes": "You pay part of your income, or nothing if you have none. Applicants are drug tested and need to be 30 days drug-free; prescribed medication for opioid use disorder is allowed.",
+  "notes": "You pay part of your income, or nothing if you have none. Applicants are drug tested and need to be 30 days drug-free; prescribed medication for opioid use disorder is allowed. The county guide also says it doesn't take pregnant women or people on the lifetime sex offender registry, and each apartment is for one person.",
   "checked": "2027-01-01",
-  "_why": "Checked 2026-11-10: The program still exists. VOA Chesapeake & Carolinas (the affiliate that now covers NC) has a current location page: Maple Court Veteran Apartments, same address and phone, ext. 0. It is described as permanent housing and now requires HUD-VASH enrollment. https://www.voachesapeake.org/locations/maple-court/ Checked 2027-01-01: https://www.voachesapeake.org/locations/maple-court/",
+  "_why": "Checked 2026-11-10: The program still exists. VOA Chesapeake & Carolinas (the affiliate that now covers NC) has a current location page: Maple Court Veteran Apartments, same address and phone, ext. 0. It is described as permanent housing and now requires HUD-VASH enrollment. https://www.voachesapeake.org/locations/maple-court/ Checked 2027-01-01: https://www.voachesapeake.org/locations/maple-court/ Rechecked in Chrome 2027-01-01: https://www.voachesapeake.org/locations/maple-court/ https://www.voachesapeake.org/locations/maple-court/apply-now/ https://www.voachesapeake.org/services/veteran-services/",
   "_if": {
    "description": "Other Affordable Housing: Provides housing and case management services to homeless veterans",
    "address": "207 Commons Blvd, Durham, NC 27704 Monday-Friday 8am-4pm",
@@ -560,20 +576,21 @@
  },
  "Troy House|Durham": {
   "name": "STSG Transitional House (Straight Talk Support Group)",
-  "description": "Transitional housing (usually up to 90 days) for up to 21 justice-involved adult men leaving prison. Offers life skills, financial literacy, technology and job-readiness training, individual and group peer support, family mediation, work-based learning, and NA/AA.",
+  "description": "Transitional housing (usually up to 90 days) for up to 21 justice-involved men, 21 and older, leaving prison. Offers life skills, financial literacy, technology and job-readiness training, individual and group peer support, family mediation, work-based learning, and NA/AA.",
   "address": "",
   "phone": "(919) 623-9914",
-  "access": "Takes referrals only from reentry programs and correctional institutions. Cannot accept people with arson or sexual offenses. Program manager: (984) 219-1001. Other number: (919) 599-5125.",
-  "notes": "Formerly called The Troy House at 1101 N Mangum St. The group says it now runs from a new site, with no address published (mailing address: PO Box 51654, Durham, NC 27717). Its state funding was cut in March 2024 and it relies on donations, so call to confirm it has space.",
+  "access": "Takes referrals only from reentry programs and correctional institutions. Cannot accept people with arson or sexual offenses. Program manager: (984) 219-1001. You have a phone interview before you're accepted.",
+  "notes": "The group says it now runs from a new site, with no address published (mailing address: PO Box 51654, Durham, NC 27717). Older lists call it The Troy House, an earlier program in the building it used before, at 1101 N Mangum St. Its state funding was cut in March 2024, so call to confirm it has space.",
   "url": "https://www.straighttalksupportgroup.org/transitional-housing",
-  "_why": "Checked 2026-11-10: The STSG site calls the program 'STSG Transitional House'. Its homepage says the original house at 1101 N Mangum St 'later became known as The Troy House' and that STSG 'operates from a new site, continuing its mission of providing transitional housing'. ABC11 (Aug 2024) reported the state funding cut and that it might close, but I found no closure notice. The site's newest date is 2023. https://www.straighttalksupportgroup.org/ Looked up, not confirmed 2027-01-01: https://www.straighttalksupportgroup.org/transitional-housing",
+  "_why": "Checked 2026-11-10: The STSG site calls the program 'STSG Transitional House'. Its homepage says the original house at 1101 N Mangum St 'later became known as The Troy House' and that STSG 'operates from a new site, continuing its mission of providing transitional housing'. ABC11 (Aug 2024) reported the state funding cut and that it might close, but I found no closure notice. The site's newest date is 2023. https://www.straighttalksupportgroup.org/ Looked up, not confirmed 2027-01-01: https://www.straighttalksupportgroup.org/transitional-housing Rechecked in Chrome 2027-01-01: https://www.straighttalksupportgroup.org/transitional-housing https://www.straighttalksupportgroup.org/ https://www.straighttalksupportgroup.org/faqs",
   "_if": {
    "description": "Transitional &  Recovery Housing: Transitional home provides temporary housing and program assistance for up to 21 justice-involved men.\nLife skills, financial literacy, technology awareness, and employability skills (Wellness Re-Entry), Individual and group peer support (SWIT), Mediation to help reconnect family and loved ones\nWork based learning (Community Based Landscapers), Yoke Fellowship, NA/AA",
    "address": "1101 N Mangum St\nDurham, NC 27701",
    "phone": "(984) 219-1001",
    "access": "Only accepts referrals from reentry programs and correctional institutions. STSG Transitional House is unable to accept individuals with arson or any sexual offenses.",
    "notes": ""
-  }
+  },
+  "checked": "2027-01-01"
  },
  "El Vinculo Hispano|Chapel Hill": {
   "name": "El Vínculo Hispano / Hispanic Liaison",
@@ -681,14 +698,14 @@
  },
  "Emanuel Iglesia|Durham": {
   "url": "https://www.emanuelfoodpantry.org/",
-  "access": "Register online Wednesday mornings from 7 am for a drive-up time slot (slots can be gone by 10 am). No ID required. Stay in your car; volunteers load the food.",
+  "access": "If you come on foot, you don't need to register. Drivers: register online Wednesday mornings from 7 am for a drive-up time slot (slots can be gone by 10 am). No ID required. Show the QR code you get when you register. One box per family. Stay in your car; volunteers load the food.",
   "description": "Food pantry",
   "notes": "The church has also been listed as helping with rent and utilities. Its pantry site doesn't mention that, so call to ask.",
   "checked": "2027-01-01",
   "unconfirmed": [
    "services"
   ],
-  "_why": "Checked 2026-11-10: Pantry's own site gives Wed 2-4 pm (matches) with online registration from 7 am; old emanueldurham.org URL is dead (403/404). EHD 2026 agrees. https://www.emanuelfoodpantry.org/ Checked 2027-01-01: https://www.emanuelfoodpantry.org/",
+  "_why": "Checked 2026-11-10: Pantry's own site gives Wed 2-4 pm (matches) with online registration from 7 am; old emanueldurham.org URL is dead (403/404). EHD 2026 agrees. https://www.emanuelfoodpantry.org/ Checked 2027-01-01: https://www.emanuelfoodpantry.org/ Rechecked in Chrome 2027-01-01: https://www.emanuelfoodpantry.org/ https://www.emanuelfoodpantry.org/register.html https://app.emanuelfoodpantry.org/book/1",
   "_if": {
    "access": "offers a food pantry every wednesday from 2pm to 4pm. Also provides partial rental and/or utility assistance. Address: 2504 N Roxboro St Durham, NC 27704",
    "hours": "Wednesday, 2pm-4pm",
@@ -721,16 +738,13 @@
   }
  },
  "Southside Church of Christ|Durham": {
-  "hours": "Most Saturdays 10 am–noon; Thursdays 6–8 pm are also listed",
-  "access": "Drive-through: stay in your car and come early.",
-  "notes": "The church's calendar shows January 9, 16, 23 and 30, 2027. Another list has Saturdays 11 am–1 pm. Call first, above all for a Thursday.",
-  "address": "814 Elmira Ave, Durham, NC 27707 (beside the church)",
+  "hours": "Saturdays 10–11 am. Dates are posted through January 30, 2027.",
+  "access": "Drive-through: stay in your car and come early. A Durham food map says you can come twice a month.",
+  "notes": "These are new hours, from the church's flyer; some lists still show 10 am–noon, 11 am–1 pm or Thursday evenings. The same map says it also has free clothes.",
+  "address": "800 Elmira Ave, Durham, NC 27707",
   "url": "https://ssidecoc.onechurchsoftware.com/public/events/8193",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "hours"
-  ],
-  "_why": "Checked 2026-11-10: End Hunger Durham's dated 2/25/2026 list shows Wed/1st-Sat schedule, not Thu 6–8 / Sat 11–1. Church site silent; FeedAM 'closed' flag unconfirmed. https://www.endhungerdurham.org/wp-content/uploads/2026/02/EHD-Pantry-Directory-English-02252026.pdf Re-checked 2026-12-01: the same EHD list (re-read) still shows this schedule; the source now lists Saturday 10-11am only, so _if was updated. Checked 2027-01-01: https://ssidecoc.onechurchsoftware.com/public/events/8193",
+  "_why": "Checked 2026-11-10: End Hunger Durham's dated 2/25/2026 list shows Wed/1st-Sat schedule, not Thu 6–8 / Sat 11–1. Church site silent; FeedAM 'closed' flag unconfirmed. https://www.endhungerdurham.org/wp-content/uploads/2026/02/EHD-Pantry-Directory-English-02252026.pdf Re-checked 2026-12-01: the same EHD list (re-read) still shows this schedule; the source now lists Saturday 10-11am only, so _if was updated. Checked 2027-01-01: https://ssidecoc.onechurchsoftware.com/public/events/8193 Rechecked in Chrome 2027-01-01: https://ssidecoc.onechurchsoftware.com/public/events/8193 https://ssidecoc.onechurchsoftware.com/public/events/8194 https://ssidecoc.onechurchsoftware.com/public/events",
   "_if": {
    "hours": "Saturday: 10-11am",
    "access": "drive thru",
@@ -1113,21 +1127,22 @@
  },
  "Wake Forest Community Table - Olive Branch Baptist Church|Wake Forest": {
   "address": "Olive Branch Baptist Church, 326 E. Juniper Ave., Wake Forest, NC 27587",
-  "hours": "Wed 6–6:30 pm",
+  "hours": "Wed 6–6:30 pm. Through February 2027, the meals are indoors, across the street at the Alston-Massenburg Center (N. Taylor St. and E. Juniper Ave.).",
   "description": "Free take-home meals, casseroles, produce and groceries",
   "url": "https://www.wakeforestnc.gov/organizational-performance/northern-community-food-security-team-ncfst",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "phone"
-  ],
-  "_why": "Checked 2026-11-10: Town of Wake Forest NCFST page (current, 2026 items) lists Community Table Wednesdays at Olive Branch Baptist 6-7pm; church is at 326 E. Juniper Ave. https://www.wakeforestnc.gov/organizational-performance/northern-community-food-security-team Checked 2027-01-01: https://www.wakeforestnc.gov/organizational-performance/northern-community-food-security-team-ncfst",
+  "_why": "Checked 2026-11-10: Town of Wake Forest NCFST page (current, 2026 items) lists Community Table Wednesdays at Olive Branch Baptist 6-7pm; church is at 326 E. Juniper Ave. https://www.wakeforestnc.gov/organizational-performance/northern-community-food-security-team Checked 2027-01-01: https://www.wakeforestnc.gov/organizational-performance/northern-community-food-security-team-ncfst Rechecked in Chrome 2027-01-01: https://wakeforestcommunitytable.com/free-meals/ https://wakeforestcommunitytable.com/ https://wakeforestcommunitytable.com/news/",
   "_if": {
    "address": "350 Juniper St., Wake Forest, 27587",
    "hours": "Wednesdays, 6-6:30 pm",
    "access": "",
    "phone": "(919) 229-9015",
-   "description": "Mobile Pantry"
-  }
+   "description": "Mobile Pantry",
+   "notes": ""
+  },
+  "phone": "",
+  "access": "Everyone is welcome.",
+  "notes": "The group posts an email address but no phone number: joy.wfcommunitytable@gmail.com. It also serves a hot meal on Mondays at Hope House; see the separate listing."
  },
  "West End Mobile Market at Duke Memorial United Methodist Church (IFFS)|Durham": {
   "hours": "3rd Sat from 10 am. People usually start lining up around 7:30 am.",
@@ -1169,7 +1184,7 @@
  "Iglesia La Semilla: Where Possibilities are Born|Durham": {
   "hours": "2nd Tue from 4 pm",
   "access": "Drive-through food distribution.",
-  "notes": "Held at Asbury United Methodist Church. Some lists say 6 pm, but the church starts at 4 and may be finished by then.",
+  "notes": "Held at Asbury United Methodist Church, which now describes it as its own food distribution. Come at 4: some lists say 6 pm, but it may be over by then.",
   "description": "Free food boxes, drive-through",
   "phone": "(919) 286-0711",
   "url": "https://www.asburyunitedmethodist.com/how-we-serve",
@@ -1177,7 +1192,7 @@
   "unconfirmed": [
    "services"
   ],
-  "_why": "Checked 2026-11-10: Food Shuttle 2026 guides (Mar and Jul 2026) list only a monthly 2nd-Tuesday drive-through at 806 Clarendon (Spanish: 6pm; English: 4pm); no weekly Tue/Sat. https://foodshuttle.org/Find%20Food/August-2026-Spanish-Food-Resources-Guide.pdf Checked 2027-01-01: https://www.asburyunitedmethodist.com/how-we-serve",
+  "_why": "Checked 2026-11-10: Food Shuttle 2026 guides (Mar and Jul 2026) list only a monthly 2nd-Tuesday drive-through at 806 Clarendon (Spanish: 6pm; English: 4pm); no weekly Tue/Sat. https://foodshuttle.org/Find%20Food/August-2026-Spanish-Food-Resources-Guide.pdf Checked 2027-01-01: https://www.asburyunitedmethodist.com/how-we-serve Rechecked in Chrome 2027-01-01: https://www.asburyunitedmethodist.com/how-we-serve https://www.asburyunitedmethodist.com/ https://mailchi.mp/504f2a9d0972/this-month-at-asbury-umc-durham-11049701",
   "_if": {
    "hours": "Tuesday - 6pm; Saturday - 11am",
    "access": "La Semilla is a faith community that strives to be present in service with the Hispanic/Latinx community, along with the larger immigrant community in Durham and its surrounding areas.",
@@ -1196,7 +1211,7 @@
   "unconfirmed": [
    "hours"
   ],
-  "_why": "Checked 2026-11-10: Durham community list and Plentiful say 2nd Sunday 12-1:30 drive-thru; both undated; no church source found. https://directory.plentiful.org/north-carolina/durham/immanuel-temple-sda-church-ee97fad7 Checked 2027-01-01: https://www.immanueltemplechurch.com/service-times/",
+  "_why": "Checked 2026-11-10: Durham community list and Plentiful say 2nd Sunday 12-1:30 drive-thru; both undated; no church source found. https://directory.plentiful.org/north-carolina/durham/immanuel-temple-sda-church-ee97fad7 Checked 2027-01-01: https://www.immanueltemplechurch.com/service-times/ Rechecked in Chrome 2027-01-01: https://www.immanueltemplechurch.com/service-times/ https://www.immanueltemplechurch.com/ https://www.endhungerdurham.org/food-pantries/",
   "_if": {
    "notes": "",
    "hours": "2nd Saturday, 12pm-until no more food",
@@ -1204,7 +1219,8 @@
    "phone": "(919) 957-0032",
    "access": "call for an appointment",
    "description": "Food pantry"
-  }
+  },
+  "address": "2102 S. Alston Ave, Durham, NC 27707"
  },
  "Church Of God Of Prophecy|Raleigh": {
   "_if": {
@@ -1670,14 +1686,14 @@
   "cost": "pay_what_you_can",
   "hours": "January–October: 2nd and 4th Thu 3–4:30 pm. November–December: 1st and 3rd Thu 3–4:30 pm.",
   "phone": "(919) 435-9466",
-  "access": "Takes cash and cards. It doesn't take checks, SNAP/EBT or WIC.",
-  "notes": "It sets up on South Brooks Street, across from the Northern Regional Center. Check the town's page for dates before you go.",
+  "access": "Open to everyone. Takes cash and cards. It doesn't take Apple Pay, Google Pay, checks, SNAP/EBT or WIC.",
+  "notes": "It sets up on South Brooks Street, across from the Northern Regional Center. The town hasn't posted 2027 dates yet, so call or check its page before you go.",
   "url": "https://www.wakeforestnc.gov/organizational-performance/northern-community-food-security-team-ncfst/ncfst-mobile-market",
   "checked": "2027-01-01",
   "unconfirmed": [
    "hours"
   ],
-  "_why": "Checked 2026-11-11: Street suffix Checked 2027-01-01: https://www.wakeforestnc.gov/organizational-performance/northern-community-food-security-team-ncfst/ncfst-mobile-market",
+  "_why": "Checked 2026-11-11: Street suffix Checked 2027-01-01: https://www.wakeforestnc.gov/organizational-performance/northern-community-food-security-team-ncfst/ncfst-mobile-market Rechecked in Chrome 2027-01-01: https://www.wakeforestnc.gov/organizational-performance/northern-community-food-security-team-ncfst/ncfst-mobile-market https://www.wakeforestnc.gov/organizational-performance/northern-community-food-security-team-ncfst https://www.wakeforestnc.gov/meetings-events",
   "_if": {
    "address": "350 E. Holding St., Wake Forest, 27587",
    "hours": "1st & 3rd Thursdays, 3-4:30 pm",
@@ -1712,16 +1728,18 @@
   "_if": {
    "notes": "",
    "hours": "1st & 3rd Tue 4pm-7pm, 2nd & 4th Sat 10am-12pm",
-   "address": "2611 Torquay Crossing, Raleigh, NC 27616"
+   "address": "2611 Torquay Crossing, Raleigh, NC 27616",
+   "access": ""
   },
-  "notes": "The days above are from Wake County's food map. Grace Within's website offers a food pantry but gives no days or address for it, so call before going.",
-  "_why": "Checked 2026-11-11: Not found in any other source. Checked 2027-01-01: https://gracewithintransitions.org/ offers a food pantry and gives the same phone; it lists office hours (Tue-Fri 9-6, Sat by appointment) but no pantry hours.",
+  "notes": "The days above are from Wake County's food map. Grace Within's website offers a food pantry but gives no days or address for it.",
+  "_why": "Checked 2026-11-11: Not found in any other source. Checked 2027-01-01: https://gracewithintransitions.org/ offers a food pantry and gives the same phone; it lists office hours (Tue-Fri 9-6, Sat by appointment) but no pantry hours. Rechecked in Chrome 2027-01-01: https://gracewithintransitions.org/ https://gracewithintransitions.org/contact-us https://gracewithintransitions.org/programs-%26-services",
   "url": "https://gracewithintransitions.org/",
   "checked": "2027-01-01",
   "unconfirmed": [
    "hours",
    "address"
-  ]
+  ],
+  "access": "Phone hours: Tue–Fri 9 am–6 pm."
  },
  "Mom and Pop's Giving Closet|Durham": {
   "description": "Food, clothing and toiletries at Grace Church of Durham",
@@ -1741,13 +1759,13 @@
   }
  },
  "Wake County Minimarket|Raleigh": {
-  "notes": "The address above is the box next to Marbles Kids' Museum. The others are at 521 W. Cabarrus St. (corner of S. Saunders), 1301 Hillsborough St. (corner of Ashe Ave.), 231 Glascock St. (corner of Watauga), 4900 Kaplan Dr. (by the community garden), 2700 Avent Ferry Rd., 1321 Athens Dr., 2723 Clark Ave. and 7506 Falls of Neuse Rd. (front parking lot). Nobody staffs them, so what's in them varies.",
+  "notes": "The address above is the box next to Marbles Kids' Museum. In and near Raleigh, the others are at 521 W. Cabarrus St. (corner of S. Saunders), 125 and 1801 Hillsborough St., 1301 Hillsborough St. (corner of Ashe Ave.), 231 Glascock St. (corner of Watauga), 4900 Kaplan Dr. (by the community garden), 2700 Avent Ferry Rd., 1321 Athens Dr., 201 Dixie Trail, 2723 Clark Ave., 2501 Clark Ave. (may be open only Tue and Thu 11 am–1 pm), 1035 Method Rd., 5101 Oak Park Rd., 4400 Pleasant Grove Church Rd., 4400 Buffaloe Rd., 2409 Crabtree Blvd. #102, 1201 Cross Link Rd. and 7506 Falls of Neuse Rd. (front parking lot). There's also one at 302 N. Pine St. in Wendell and one at 1519 Morrisville Pkwy. in Morrisville. Nobody staffs them, so what's in them varies.",
   "name": "Mini pantries around Raleigh",
-  "description": "Outdoor boxes at nine places: take what you need, leave what you can",
+  "description": "Outdoor food boxes at 21 places around Wake County",
   "hours": "Any time",
   "address": "136 E. Morgan St., Raleigh, NC 27601",
   "url": "https://www.wake.gov/departments-government/wake-county-food-security-program/find-food-wake-county",
-  "_why": "Checked 2026-11-11: Not found in any other source Looked up, not confirmed 2027-01-01: https://www.wake.gov/departments-government/wake-county-food-security-program/find-food-wake-county",
+  "_why": "Checked 2026-11-11: Not found in any other source Looked up, not confirmed 2027-01-01: https://www.wake.gov/departments-government/wake-county-food-security-program/find-food-wake-county Rechecked in Chrome 2027-01-01: https://www.wake.gov/departments-government/wake-county-food-security-program/find-food-wake-county https://www.google.com/maps/d/viewer?mid=1PKhxOZkdHvJsvRmFLn1e-dWXgTCP9gE",
   "_if": {
    "notes": "",
    "hours": "As available",
@@ -1801,7 +1819,7 @@
   "hours": "",
   "access": "Men: call (919) 508-6212. Women and children: call (919) 867-6238. This isn't a drop-in shelter; for emergency shelter they refer people to Wake County's coordinated entry partners.",
   "checked": "2027-01-01",
-  "_why": "Pet policy and locations from the mission's staff by email, 2026-12-30. Source has no website. Checked 2027-01-01: https://www.raleighrescue.org/our-solution/get-help-today/",
+  "_why": "Pet policy and locations from the mission's staff by email, 2026-12-30. Source has no website. Checked 2027-01-01: https://www.raleighrescue.org/our-solution/get-help-today/ Rechecked in Chrome 2027-01-01: https://www.raleighrescue.org/our-solution/get-help-today/ https://www.raleighrescue.org/contact-us/ https://www.raleighrescue.org/our-solution/the-new-life-plan/",
   "_if": {
    "hours": "As needed",
    "address": "314 E Hargett St, Raleigh, NC 27601",
@@ -1866,14 +1884,11 @@
   "name": "Alliance Health",
   "description": "Manages publicly funded mental health, substance use and developmental disability services for Durham, Orange and Wake counties.",
   "phone": "(800) 510-9132",
-  "hours": "Phone line: Mon–Sat 7 am–6 pm",
+  "hours": "Crisis line 24/7. Services line Mon–Sat 7 am–6 pm.",
   "access": "Call (800) 510-9132 to get connected to services. In a crisis, call (877) 223-4617.",
-  "notes": "For people on Medicaid or without insurance.",
+  "notes": "For people on Medicaid or without insurance. Offices see visitors only by appointment.",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "access"
-  ],
-  "_why": "Checked 2027-01-01: https://medicaid.ncdhhs.gov/counties/county-playbook-medicaid-managed-care/resources",
+  "_why": "Checked 2027-01-01: https://medicaid.ncdhhs.gov/counties/county-playbook-medicaid-managed-care/resources Rechecked in Chrome 2027-01-01: https://www.alliancehealthplan.org/ https://www.alliancehealthplan.org/about/how-to-reach-us/ https://www.alliancehealthplan.org/recipients/",
   "_if": {
    "hours": "",
    "address": "",
@@ -1884,16 +1899,12 @@
   }
  },
  "Antioch Baptist Church|Durham": {
-  "access": "Bring ID.",
+  "access": "Bring ID in case they ask for it.",
   "description": "Food pantry",
   "hours": "Thu 9 am–noon",
   "notes": "The church also serves hot meals once a month.",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "phone",
-   "access"
-  ],
-  "_why": "Checked 2027-01-01: https://abc11.com/post/food-pantry-help-families-cost-basic-needs-gas-continue-rise/19252550/",
+  "_why": "Checked 2027-01-01: https://abc11.com/post/food-pantry-help-families-cost-basic-needs-gas-continue-rise/19252550/ Rechecked in Chrome 2027-01-01: https://www.facebook.com/antiochdurham/ https://antiochdurham.org/ https://antiochdurham.org/contact",
   "_if": {
    "hours": "Thursday, 9:00am-12:00pm",
    "address": "1415 holloway St, Durham NC",
@@ -1902,7 +1913,12 @@
    "description": "Food",
    "notes": ""
   },
-  "confirmed_by": "an ABC11 story from June 2026"
+  "confirmed_by": "an ABC11 story from June 2026",
+  "address": "1415 Holloway St, Durham, NC 27703",
+  "url": "https://antiochdurham.org/",
+  "unconfirmed": [
+   "access"
+  ]
  },
  "Believers United for Progress (Community Kitchen)|Durham": {
   "description": "Free hot meals and food boxes at New Visions of Africa",
@@ -1939,16 +1955,13 @@
   }
  },
  "Durham Community Food Pantry|Durham": {
-  "description": "Food pantry run by Catholic Charities. It also lists family and immigration legal services.",
+  "description": "Food pantry run by Catholic Charities. It also offers immigration legal help.",
   "url": "https://www.catholiccharitiesraleigh.org/programs/durham-community-food-pantry/",
-  "hours": "Wed 10 am–1 pm and 5–7 pm; Thu 10 am–1 pm",
-  "access": "Indoor pantry. You can come once every 30 days.",
-  "notes": "It also runs a mobile pantry on the 3rd Friday of each month, 5–6:30 pm, at River Park Elementary School, 240 St Marys Rd, Hillsborough.",
+  "hours": "Wed 10 am–1 pm and 5–7 pm; Thu 10 am–1 pm.",
+  "access": "Indoor pantry. You can come once every 30 days. Bring ID, in case they ask for it.",
+  "notes": "It also runs a mobile pantry on the 3rd Friday of each month, 5–6:30 pm, at River Park Elementary School, 240 St Marys Rd, Hillsborough. The food is free. Immigration help costs $50 for a consultation, plus fees for the case. It's mostly by phone, email or video, and can't take asylum cases or people with a court date coming up.",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "services"
-  ],
-  "_why": "Checked 2027-01-01: https://www.catholiccharitiesraleigh.org/programs/durham-community-food-pantry/",
+  "_why": "Checked 2027-01-01: https://www.catholiccharitiesraleigh.org/programs/durham-community-food-pantry/ Rechecked in Chrome 2027-01-01: https://www.catholiccharitiesraleigh.org/programs/durham-community-food-pantry/ https://www.catholiccharitiesraleigh.org/programs/food-pantries/ https://www.endhungerdurham.org/food-pantries/",
   "_if": {
    "hours": "Wed and Thurs - 10am-1pm & Wednesdays: 5pm-7pm",
    "address": "2020 Chapel hill Rd., Suite 30, Durham NC 27707",
@@ -1956,18 +1969,23 @@
    "access": "food distribution: wednesdays 10-1pm and 5pm-7pm; thursdays 10am-1pm. Drive thru style",
    "description": "diaster services, family advancement services, food pantries, immigration legal services \\",
    "notes": ""
-  }
+  },
+  "cost": "some_free"
  },
  "Durham Spanish SDA Church|Durham": {
   "description": "Food pantry",
-  "access": "Spanish spoken",
-  "phone": "(919) 682-1298",
-  "_why": "Looked up, not confirmed 2027-01-01: https://www.endhungerdurham.org/food-pantries/",
+  "access": "Drive-through. Spanish spoken.",
+  "phone": "(919) 215-1855 (pantry); (919) 682-1298 (church)",
+  "_why": "Looked up, not confirmed 2027-01-01: https://www.endhungerdurham.org/food-pantries/ Rechecked in Chrome 2027-01-01: https://durhamspanishnc.adventistchurch.org/ https://www.endhungerdurham.org/food-pantries/ https://docs.google.com/document/u/0/d/10KoUCBlpLlEp4c98TQAzIkTSFsrUNzJ62FAxmPrXnUg/mobilebasic Checked in Chrome 2027-01-01: https://www.endhungerdurham.org/food-pantries/ gives the same day and time, the pantry phone and Spanish; the Durham Community Fridges list says drive-through.",
   "_if": {
    "phone": "(919) 216-1855",
    "access": "food: every 2nd tuesday of the month, 2pm-4pm; Spanish available",
-   "description": "food"
-  }
+   "description": "food",
+   "hours": "2nd Tuesdays, 2:00-4:00pm",
+   "address": "1606 Liberty St., Durham NC 27703"
+  },
+  "checked": "2027-01-01",
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Elizabeth Street UMC|Durham": {
   "description": "Drive-through food pantry, and a free community meal",
@@ -1997,7 +2015,7 @@
    "description": "Emergency Shelter: Emergency shelter intake interview and referral\nEntry Point Durham is not a housing program and cannot promise shelter or housing. Entry Point will work with you to help resolve your housing crisis and will refer you to shelter or housing programs if they will be helpful and are available."
   },
   "checked": "2027-01-01",
-  "_why": "Checked 2027-01-01: Lobby, hours and White Flag walk-ins are from the city: https://www.durhamnc.gov/4990/Entry-Point and https://www.durhamnc.gov/5489/Durham-Winter-Shelters (read in Chrome 2027-01-01). Weekend phone hours are only on older pages: the food finder (4:30-8 pm) and Families Moving Forward (4-8 pm)"
+  "_why": "Checked 2027-01-01: Lobby, hours and White Flag walk-ins are from the city: https://www.durhamnc.gov/4990/Entry-Point and https://www.durhamnc.gov/5489/Durham-Winter-Shelters (read in Chrome 2027-01-01). Weekend phone hours are only on older pages: the food finder (4:30-8 pm) and Families Moving Forward (4-8 pm) Rechecked in Chrome 2027-01-01: https://www.durhamnc.gov/4990/Entry-Point https://www.durhamnc.gov/5489/Durham-Winter-Shelters https://www.durhamnc.gov/5002/Contact-Us"
  },
  "First Calvary Baptist Church|Durham": {
   "description": "Free groceries, including frozen food",
@@ -2016,10 +2034,10 @@
  "White Rock Baptist Church|Durham": {
   "description": "Emergency help with rent, electric, gas, water or heating oil bills, plus a monthly food distribution",
   "address": "3400 Fayetteville St, Durham, NC 27707",
-  "hours": "Rent and utility help: 3rd Tuesday 8:30–11 am. Food: 2nd Saturday (call for the time).",
-  "access": "First come, first served, in person. The bill or eviction notice must be in your name. Up to $200 per household, once a year. Questions: (984) 569-3187.",
+  "hours": "Rent and utility help: 3rd Tuesday 8:30–11 am. Food (drive-through): 2nd Saturday, call for the time.",
+  "access": "First come, first served, in person. Bring a photo ID and a paper cut-off or eviction notice in your name, on the company's letterhead; handwritten notices and bills on a phone aren't accepted. It can't help with hotel bills, closed accounts, phone bills or deposits. Up to $200 per household, once a year. Questions: (984) 569-3187.",
   "checked": "2027-01-01",
-  "_why": "Checked 2027-01-01: https://whiterockbaptistchurch.org/emergency-assistance-ministry/",
+  "_why": "Checked 2027-01-01: https://whiterockbaptistchurch.org/emergency-assistance-ministry/ Rechecked in Chrome 2027-01-01: https://whiterockbaptistchurch.org/emergency-assistance-ministry/ https://whiterockbaptistchurch.org/ https://whiterockbaptistchurch.org/events/month/2027-01/",
   "_if": {
    "hours": "(919) 688-8136Open 3rd Tuesday of month, 8:30am-11am",
    "address": "3400 Fayetteville St. Durham, NC 27707 \n (919) 688-8136Open 3rd Tuesday of month, 8:30am-11am",
@@ -2047,14 +2065,14 @@
  },
  "Chatham Chuckwagon: St. Bartholomew's Episcopal Church|Pittsboro": {
   "address": "204 W. Salisbury St, Pittsboro, NC",
-  "hours": "Pittsboro: Tuesdays 4:30–6 pm. Siler City: Fridays 11:30 am–1 pm at Countryside Antiques Mall, 219 Chatham Square.",
-  "access": "All are welcome. Meals are frozen, so you'll need a way to heat them.",
+  "hours": "Pittsboro: Tuesdays 4:30–6 pm. Siler City: Fridays 11:30 am–1 pm at Countryside Antiques Mall, 219 Chatham Square (its calendar says 245).",
+  "access": "All are welcome. Meals are frozen, so you'll need a way to heat them. Drive-through pickup. If you need food right away, email communications@chathamalliance.org.",
   "url": "https://www.chathamalliance.org/chatham-chuckwagon",
   "checked": "2027-01-01",
   "unconfirmed": [
    "phone"
   ],
-  "_why": "Checked 2027-01-01: https://www.chathamalliance.org/chatham-chuckwagon",
+  "_why": "Checked 2027-01-01: https://www.chathamalliance.org/chatham-chuckwagon Rechecked in Chrome 2027-01-01: https://www.chathamalliance.org/chatham-chuckwagon https://www.chathamalliance.org/requests https://www.chathamalliance.org/events",
   "_if": {
    "hours": "Every Tuesday from 4:30-6p.m.",
    "address": "204 Rectory Street, Pittsboro, NC",
@@ -2064,12 +2082,13 @@
   }
  },
  "Chatham County Aging Services:Pittsboro|Pittsboro": {
+  "url": "https://www.chathamcountync.gov/government/departments-programs-a-h/aging-services",
   "checked": "2027-01-01",
   "unconfirmed": [
    "hours",
    "access"
   ],
-  "_why": "Checked 2027-01-01: https://www.ncdhhs.gov/home-delivered-meal-directory/open",
+  "_why": "Checked 2027-01-01: https://www.ncdhhs.gov/home-delivered-meal-directory/open. The old county link is dead; the aging-services page confirms the address and phone.",
   "_if": {
    "hours": "Monday through Friday 8 am - 5 pm",
    "address": "365 NC Highway 87 N., Pittsboro, NC",
@@ -2079,9 +2098,9 @@
   }
  },
  "Haw River Baptist Church|Pittsboro": {
-  "phone": "(919) 545-5612",
+  "phone": "(919) 545-5612 or (919) 542-2214",
   "address": "1372 Mt. Gilead Church Rd, Pittsboro, NC 27312",
-  "_why": "Looked up, not confirmed 2027-01-01: https://www.homelessshelterdirectory.org/shelter/nc_haw-river-baptist-church",
+  "_why": "Looked up, not confirmed 2027-01-01: https://www.homelessshelterdirectory.org/shelter/nc_haw-river-baptist-church Rechecked in Chrome 2027-01-01: https://hawriverbaptistchurch.org/ https://hawriverbaptistchurch.org/contact https://www.chathamcountync.gov/government/departments-programs-i-z/social-services/economic-assistance-programs/food-assistance/additional-food-resources",
   "_if": {
    "address": "1099 Mount Gilead Church Rd, Pittsboro, NC 27312",
    "phone": "(919) 542-2214"
@@ -2094,7 +2113,7 @@
   "unconfirmed": [
    "hours"
   ],
-  "_why": "Checked 2027-01-01: https://static.wixstatic.com/media/8e4300_10f401ecb2344052ac20a64f25e9b740~mv2.jpg",
+  "_why": "Checked 2027-01-01: https://static.wixstatic.com/media/8e4300_10f401ecb2344052ac20a64f25e9b740~mv2.jpg Rechecked in Chrome 2027-01-01: https://www.martinstreetbaptist.org/our-ministries https://www.martinstreetbaptist.org/current-events https://www.martinstreetbaptist.org/monthly-calendar",
   "_if": {
    "hours": "2nd Saturday of each month, 10am-11am",
    "address": "1001 E Martin St, Raleigh NC 27601",
@@ -2127,11 +2146,11 @@
   "description": "Free prescription medicines by mail",
   "phone": "(866) 331-1348",
   "hours": "Mon–Fri 8 am–4:30 pm",
-  "access": "For North Carolina residents with no health insurance and income up to 300% of the federal poverty level. Some people on Medicare may qualify. Apply online or ask for a paper application.",
-  "notes": "Medicines are mailed to your home at no cost. Pharmacy: (704) 943-9639.",
+  "access": "For North Carolina residents with no health insurance and income up to 300% of the federal poverty level. Some people on Medicare may qualify. Apply online or ask for a paper application, and send proof of address and of income (or of no income) with it. You also need a current prescription from your provider; it can't be transferred from another pharmacy.",
+  "notes": "Medicines are mailed to your home at no cost. Only some medicines are available, so check the list on its site first. Pharmacy: (704) 943-9639.",
   "url": "https://medassist.org/how-to-enroll/",
   "checked": "2027-01-01",
-  "_why": "Checked 2027-01-01: https://medassist.org/how-to-enroll/",
+  "_why": "Checked 2027-01-01: https://medassist.org/how-to-enroll/ Rechecked in Chrome 2027-01-01: https://medassist.org/how-to-enroll/ https://medassist.org/free-pharmacy-program/ https://medassist.org/contact/",
   "_if": {
    "hours": "",
    "address": "4428 Taggart Creek Rd., Suite 101, Charlotte, NC 28208",
@@ -2161,9 +2180,9 @@
   "phone": "(800) 799-7233",
   "hours": "24/7",
   "description": "Free, confidential help by phone, text or chat",
-  "access": "Call (800) 799-7233, text START to 88788, or chat on the website. Deaf callers: video phone 855-812-1001. StrongHearts Native Helpline: 844-762-8483.",
+  "access": "Call (800) 799-7233, text START to 88788, or chat on the website. Deaf callers: video phone 855-812-1001. StrongHearts Native Helpline: 844-762-8483. The site also has an AI chat; to reach a person, call, text or choose the live chat.",
   "checked": "2027-01-01",
-  "_why": "Checked 2027-01-01: https://www.thehotline.org/",
+  "_why": "Checked 2027-01-01: https://www.thehotline.org/ Rechecked in Chrome 2027-01-01: https://www.thehotline.org/ https://www.thehotline.org/get-help/",
   "_if": {
    "hours": "",
    "address": "",
@@ -2174,15 +2193,15 @@
  },
  "Hope House Inc|Wake Forest": {
   "description": "Free food and produce, and a weekly hot meal",
-  "hours": "Food and produce: Thursdays from 1 pm. Hot meal: Mondays 5–5:30 pm.",
+  "hours": "Food and produce: Thursdays from 1 pm, and Sundays after church services. Hot meal: Mondays 5–5:30 pm.",
   "access": "",
-  "notes": "A town list from December 2026 shows the Thursday food only twice that month, so call before a first visit.",
+  "notes": "A town list from December 2026 shows the Thursday food only twice that month, so call before a first visit. The Sunday food is given out with Friendship Chapel Baptist Church; call for the time. There's also an outdoor mini pantry at Hope House that's always open.",
   "url": "https://www.hopehousewf.org/programs",
   "checked": "2027-01-01",
   "unconfirmed": [
    "hours"
   ],
-  "_why": "Checked 2027-01-01: https://www.hopehousewf.org/programs",
+  "_why": "Checked 2027-01-01: https://www.hopehousewf.org/programs Rechecked in Chrome 2027-01-01: https://www.hopehousewf.org/programs https://www.hopehousewf.org/contact https://www.rolesvillenc.gov/community-resources/food-security",
   "_if": {
    "hours": "Thursday 1-1:45pm",
    "address": "334 N Allen Rd, Wake Forest NC 27587",
@@ -2193,8 +2212,8 @@
   }
  },
  "Living Word Family Church - Food Distribution Center|Wake Forest": {
-  "notes": "We couldn't find any public food pickup here. The nearest Raleigh Dream Center stop is New Hope Village, 217 N. Allen St, Wake Forest, 2nd and 4th Saturdays 10 am–noon.",
-  "_why": "Looked up, not confirmed 2027-01-01: https://www.lwfc.org/outreach",
+  "notes": "There may be no public food pickup here. Raleigh Dream Center gives out food in Wake Forest at New Hope Village, 217 N. Allen St, on 2nd and 4th Saturdays, 10 am–noon. Come early, because it ends when the food runs out.",
+  "_why": "Looked up, not confirmed 2027-01-01: https://www.lwfc.org/outreach Rechecked in Chrome 2027-01-01: https://lwfc.org/ https://lwfc.org/outreach https://raleighdreamcenter.org/foodwarehouse/",
   "_if": {
    "notes": ""
   }
@@ -2219,13 +2238,13 @@
   "description": "Free groceries, drive-through",
   "hours": "1st Tue, 2nd Wed and 4th Wed, from 11:15 am until the food runs out",
   "address": "5524 N. Roxboro St, Durham, NC 27712",
-  "access": "Call first. An older source gives a 9:30 am start.",
+  "access": "Come at the start: food often runs out within an hour. Call first, because an older source gives a 9:30 am start.",
   "url": "https://www.endhungerdurham.org/food-pantries/",
   "checked": "2027-01-01",
   "unconfirmed": [
    "hours"
   ],
-  "_why": "Checked 2027-01-01: https://www.endhungerdurham.org/food-pantries/",
+  "_why": "Checked 2027-01-01: https://www.endhungerdurham.org/food-pantries/ Rechecked in Chrome 2027-01-01: https://www.endhungerdurham.org/food-pantries/ https://www.endhungerdurham.org/wp-content/uploads/2026/02/EHD-Pantry-Directory-English-02252026.pdf https://community.duke.edu/story/mcgee-passes-tradition-service-youth-supporting-roots/",
   "_if": {
    "hours": "Distribute Food Boxes-1st Tue, 2nd Wed, 4th Wed 8:30 am-11:30am",
    "address": "5524 N. Roxboro St",
@@ -2239,17 +2258,14 @@
   "description": "Food pantry, with diapers",
   "hours": "Tue and Wed 11 am–1:30 pm",
   "address": "214 Broadway St, Durham, NC 27701",
-  "access": "The pantry has requirements, so call first. Come early.",
-  "notes": "CAARE has run transitional housing for people who are homeless. Call to ask whether it still does.",
-  "url": "https://www.caareinc.org/",
+  "access": "Call first to make sure it's open: CAARE no longer has a working website. The pantry has requirements, so ask about those too. Come early.",
+  "notes": "CAARE has run transitional housing for people who are homeless. Call to ask whether it still does. Another Durham list gives the pantry hours as 10 am–1 pm.",
+  "url": "https://www.endhungerdurham.org/food-pantries/",
   "categories": [
    "Food"
   ],
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "services"
-  ],
-  "_why": "Checked 2027-01-01: https://www.caareinc.org/",
+  "_why": "Checked 2027-01-01: https://www.caareinc.org/ Rechecked in Chrome 2027-01-01: https://www.caareinc.org/ https://www.caareinc.org/contact https://www.caareinc.org/housing",
   "_if": {
    "hours": "Tuesday; Wednesday, 11:00am-1:30pm",
    "address": "Admin office: 214 Broadway St, Durham, NC 27701",
@@ -2257,7 +2273,11 @@
    "access": "Eligibility Criteria:\n• Homeless or at-risk of homelessness.\n• In need of extra support to transition to a safe and stable adulthood.\n• Individual’s desire to be involved in meeting the goals of CAARE: The Healing Center by actively participating in activities, services, and programs\n• A drug screen and mental health assessment will be performed for the applicant to be considered for admission. Individuals who require services will be referred for treatment.",
    "description": "Transitional &  Recovery Housing: Provide short term housing for persons experiencing homelessness. The Transitional House Program addresses physical and mental health needs, facilitates goal-setting, life skill development and networking with services to support self-sufficiency.\nApply online at https://www.caare-inc.org/servicesapplication.",
    "notes": ""
-  }
+  },
+  "unconfirmed": [
+   "hours",
+   "services"
+  ]
  },
  "House of Mercy - Celebracion Cristiana|Durham": {
   "hours": "Food: Wed 5–6 pm. Clothing closet: Thu from 5 pm.",
@@ -2294,10 +2314,10 @@
   }
  },
  "Just A Clean House, Inc.|Durham": {
-  "notes": "Costs $146–$171 a week, depending on the house and whether you share a room. Meals are included. Prescribed medication for opioid use disorder is accepted.",
+  "notes": "Costs $146–$171 a week, depending on the house and whether you share a room. Meals are included. Prescribed medication for opioid use disorder is accepted. To apply, call (919) 381-9494 or (919) 808-0126 for a phone interview. People with a record of a sex offense aren't accepted. The house can make exceptions to its admission rules.",
   "url": "https://www.justacleanhouse.com/our-home",
   "checked": "2027-01-01",
-  "_why": "Checked 2027-01-01: https://www.justacleanhouse.com/our-home",
+  "_why": "Checked 2027-01-01: https://www.justacleanhouse.com/our-home Rechecked in Chrome 2027-01-01: https://www.justacleanhouse.com/ https://www.justacleanhouse.com/our-home https://www.justacleanhouse.com/contact",
   "_if": {
    "hours": "",
    "address": "PO Box 15218\nDurham, NC 27704",
@@ -2343,7 +2363,7 @@
   "description": "Free search for affordable rentals, online or by phone",
   "access": "TTY: dial 7-1-1.",
   "checked": "2027-01-01",
-  "_why": "Checked 2027-01-01: https://www.nchousingsearch.com/index.html",
+  "_why": "Checked 2027-01-01: https://www.nchousingsearch.com/index.html Rechecked in Chrome 2027-01-01: https://www.nchousingsearch.com/index.html https://www.nchousingsearch.com/About.html https://www.nchousingsearch.com/Resources.html",
   "_if": {
    "hours": "Monday-Friday, 9:00 a.m. - 8:00 p.m",
    "address": "Monday-Friday, 9:00 a.m. - 8:00 p.m",
@@ -2357,10 +2377,10 @@
   "cost": "unknown",
   "address": "",
   "phone": "(336) 840-5603",
-  "access": "You need to be free of alcohol and drugs for 14 days or more, and 80% of the people in the house have to vote you in. See openings and apply at https://www.oxfordvacancies.com",
-  "notes": "Not free: members split the costs, about $110–$170 a week each, plus a $100–$200 entrance fee. Some help is available with the fee and first month's rent. Durham County has 14 houses: 10 for men, 2 for women and 2 for women with children.",
+  "access": "You need to be free of alcohol and drugs for 14 days or more, and 80% of the people in the house have to vote you in. See openings and apply at https://www.oxfordvacancies.com. Call the house you want to ask about openings; some are closed to applications.",
+  "notes": "Not free: members split the costs, about $110–$170 a week each, plus a $100–$200 entrance fee. Some help is available with the fee and first month's rent. The number above is the contact for the Durham houses. Durham County has 14 houses, most for men and a few for women or women with children.",
   "checked": "2027-01-01",
-  "_why": "Checked 2027-01-01: https://oxfordhousenc.com/",
+  "_why": "Checked 2027-01-01: https://oxfordhousenc.com/ Rechecked in Chrome 2027-01-01: https://oxfordhousenc.com/ https://oxfordhousenc.com/frequently-asked-questions/ https://oxfordhousenc.com/304-2/",
   "_if": {
    "hours": "",
    "address": "13 locations throughout Durham",
@@ -2403,16 +2423,13 @@
   "confirmed_by": "End Hunger Durham's list"
  },
  "Salvation Army|Durham": {
-  "description": "Free food pantry and clothes, with limited help with past-due rent and utility bills",
+  "description": "Free food pantry. Older lists also mention clothes and limited help with past-due rent and utility bills.",
   "address": "909 Liberty St, Durham, NC 27701",
   "hours": "Food pantry: Fri 10 am–noon. Office: Mon–Fri 9 am–3 pm (closed noon–1 pm).",
-  "access": "Bring ID for the pantry. For help with rent, utilities or medicine, call (919) 688-7306 first: money is limited and you need an appointment.",
+  "access": "Bring ID to the pantry in case they ask. The Salvation Army's Durham pages don't mention help with rent, utilities or medicine, so call (919) 688-7306 to ask.",
   "url": "https://www.salvationarmyusa.org/nc/durham/liberty-st-corps/hunger/",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "access"
-  ],
-  "_why": "Checked 2027-01-01: https://www.salvationarmyusa.org/nc/durham/liberty-st-corps/hunger/",
+  "_why": "Checked 2027-01-01: https://www.salvationarmyusa.org/nc/durham/liberty-st-corps/hunger/ Rechecked in Chrome 2027-01-01: https://www.salvationarmyusa.org/nc/durham/liberty-st-corps/hunger/ https://www.salvationarmyusa.org/nc/durham/liberty-st-corps/ https://www.salvationarmyusa.org/nc/durham/liberty-st-corps/contact-us",
   "_if": {
    "hours": "Monday-Thursday 9am-12pm",
    "address": "909 Liberty St\n Durham, NC 27701\n(919) 688-7306\nMonday-Thursday 9am-12pm",
@@ -2422,13 +2439,13 @@
   }
  },
  "Shining Light in Darkness|Durham": {
-  "description": "Free help for survivors of sexual assault, domestic violence and human trafficking: a 24/7 crisis and text line, emotional support, and help with housing, legal, medical and therapy needs",
+  "description": "Help for survivors of sexual assault, domestic violence and human trafficking: a 24/7 crisis and text line, emotional support, and help with housing, legal, medical and therapy needs",
   "phone": "(919) 321-9501",
   "hours": "Crisis line: 24/7",
   "address": "Office: 123 W. Main St, Suite 308, Durham, NC 27701",
-  "notes": "The number above is the crisis line. Office: (919) 791-5578.",
+  "notes": "The number above is the crisis line. If nobody answers, call the office at (919) 791-5578; the state's list gives that number as the crisis line.",
   "checked": "2027-01-01",
-  "_why": "Checked 2027-01-01: https://www.shininglightindarkness.org/",
+  "_why": "Checked 2027-01-01: https://www.shininglightindarkness.org/ Rechecked in Chrome 2027-01-01: https://www.shininglightindarkness.org/ https://www.shininglightindarkness.org/contact-us https://www.shininglightindarkness.org/crisisprogram",
   "_if": {
    "hours": "",
    "address": "3511 Shannon Rd, Suite 300, Durham, NC 27707 (919) 791-5578",
@@ -2436,7 +2453,11 @@
    "access": "",
    "description": "Shining Light In Darkness (SLID) services are free and confidential. • Serves victims and survivors with emotional support, legal and medical information, and referrals to other communities.",
    "notes": ""
-  }
+  },
+  "access": "Serves everyone, including men and LGBTQ+ survivors.",
+  "unconfirmed": [
+   "cost"
+  ]
  },
  "St. Joseph’s Episcopal Church|Durham": {
   "description": "Free breakfast",
@@ -2460,16 +2481,13 @@
   "categories": [
    "Health Care & Harm Reduction"
   ],
-  "description": "Community medical clinic for adults and families",
+  "description": "Community medical clinic run by Lincoln Community Health Center.",
   "hours": "Mon–Fri 8 am–5 pm (closed 12:30–1:30 pm), by appointment",
   "access": "With or without insurance. Fees depend on income and family size: bring proof of income, ID, proof of address, and your insurance card if you have one.",
-  "notes": "Lincoln also offers dental and behavioral health care; ask whether they are at this site.",
+  "notes": "Google lists this clinic as temporarily closed and sends patients to Lincoln's Lyon Park and Holton clinics, but Lincoln's own site still lists it as open. Lincoln's dental care is only at its main site, 1301 Fayetteville St.",
   "url": "https://lincolnchc.org/locations/",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "services"
-  ],
-  "_why": "Checked 2027-01-01: https://lincolnchc.org/locations/",
+  "_why": "Checked 2027-01-01: https://lincolnchc.org/locations/ Rechecked in Chrome 2027-01-01: https://lincolnchc.org/locations/ https://lincolnchc.org/patient-information/ https://lincolnchc.org/financial-assistance/",
   "_if": {
    "hours": "",
    "address": "815 Broad Street, Durham NC 27705",
@@ -2477,20 +2495,20 @@
    "access": "community clinic for individuals with or without insurance. Those without are charged based on income and family size using Lincoln Community Health Centers Sliding scale. No patient is denied care based on ability to pay. Spanish available.",
    "description": "medical clinic: adult medicine, behavorial clinic, dental, family medicine, healthcare for homeless",
    "notes": ""
-  }
+  },
+  "unconfirmed": [
+   "hours"
+  ]
  },
  "Jewels feeding Friends|Durham": {
   "name": "Jewels Feeding Friends",
   "description": "Food pantry, with fresh food",
   "hours": "2nd Sat from 9:30 am",
-  "access": "Call to confirm the time and place.",
+  "access": "Call first to check the place and time. The group's own page says the food is given out at KIPP charter school in Durham, but two Durham lists say 1701 Sherman Ave.",
   "notes": "Hot meals are served every other month at Oakwood Park; see the separate listing.",
   "url": "https://jewelsoutreach.com/outreach/jewels-feeding-friends/",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "hours"
-  ],
-  "_why": "Checked 2027-01-01: https://jewelsoutreach.com/outreach/jewels-feeding-friends/",
+  "_why": "Checked 2027-01-01: https://jewelsoutreach.com/outreach/jewels-feeding-friends/ Rechecked in Chrome 2027-01-01: https://jewelsoutreach.com/outreach/jewels-feeding-friends/ https://jewelsoutreach.com/ https://jewelsoutreach.com/events/",
   "_if": {
    "hours": "2nd Saturdays, 9:30am",
    "address": "1701 Sherman Ave, Durham NC 27707",
@@ -2498,7 +2516,11 @@
    "access": "",
    "description": "Food pantry",
    "notes": ""
-  }
+  },
+  "unconfirmed": [
+   "hours",
+   "address"
+  ]
  },
  "Oak Grove Free Will Baptist Church|Durham": {
   "description": "Food pantry, with some clothes",
@@ -2658,13 +2680,13 @@
  },
  "Raleigh Church of Christ|Raleigh": {
   "hours": "4th Sat 9:30–11 am",
-  "access": "Open to the public.",
+  "access": "For people who need help with food.",
   "url": "https://www.raleighchurchofchrist.org/ministries/",
   "checked": "2027-01-01",
   "unconfirmed": [
    "hours"
   ],
-  "_why": "Checked 2027-01-01: https://www.raleighchurchofchrist.org/ministries/",
+  "_why": "Checked 2027-01-01: https://www.raleighchurchofchrist.org/ministries/ Rechecked in Chrome 2027-01-01: https://www.raleighchurchofchrist.org/ministries/ https://www.raleighchurchofchrist.org/ https://www.raleighchurchofchrist.org/ministry-contacts/",
   "_if": {
    "hours": "4th Saturday 9:30 am -11::00 am",
    "address": "911 Barringer Dr, Raleigh, NC 27606",
@@ -2934,14 +2956,16 @@
   "unconfirmed": [
    "phone"
   ],
-  "_why": "Checked 2027-01-01: https://communitiesinpartnership.org/food-systems",
+  "_why": "Checked 2027-01-01: https://communitiesinpartnership.org/food-systems Rechecked in Chrome 2027-01-01: https://communitiesinpartnership.org/food-systems https://communitiesinpartnership.org/ https://communitiesinpartnership.org/visit",
   "_if": {
    "hours": "Call for Appointment",
    "address": "101 S Driver St Durham NC",
    "phone": "(910) 261-4015",
    "access": "",
-   "description": "Food Pantry"
-  }
+   "description": "Food Pantry",
+   "notes": ""
+  },
+  "notes": "The group doesn't post a phone number on its website. You can use the contact form there or email cip.oldeastdurham@gmail.com."
  },
  "New Bethel Baptist Church|Rolesville": {
   "hours": "2nd and 3rd Tue 10 am–1 pm; about once every three months also a Saturday 8–10 am",
@@ -2988,17 +3012,18 @@
   "address": "334 N. Allen Rd, Wake Forest, NC 27587",
   "url": "https://www.hopehousewf.org/programs",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "phone"
-  ],
-  "_why": "Checked 2027-01-01: https://www.hopehousewf.org/programs",
+  "_why": "Checked 2027-01-01: https://www.hopehousewf.org/programs Rechecked in Chrome 2027-01-01: https://wakeforestcommunitytable.com/free-meals/ https://wakeforestcommunitytable.com/ https://www.facebook.com/wakeforestcommunitytable",
   "_if": {
    "hours": "Mondays, 5-5:30 pm",
    "address": "405 N. Allen St., Wake Forest, 27587",
    "phone": "(919) 229-9015",
    "access": "",
-   "description": "Mobile Pantry"
-  }
+   "description": "Mobile Pantry",
+   "notes": ""
+  },
+  "phone": "(919) 263-1007 (Hope House)",
+  "access": "Walk in or drive through. Everyone is welcome.",
+  "notes": "To reach the group that serves the meals, email joy.wfcommunitytable@gmail.com. It also serves on Wednesdays; see the separate listing."
  },
  "Hearts For Children Intl|Wake Forest": {
   "name": "New Light Baptist Church Community Food Pantry",
@@ -3119,11 +3144,11 @@
  },
  "Salvation Army-Raleigh|Raleigh": {
   "hours": "Tue and Thu 1–1:45 pm, by appointment",
-  "access": "For Wake County residents, once every three months. Call for an appointment. Bring proof that you live in the county, your photo ID, and one form of ID for each other person in your household.",
+  "access": "For Wake County residents, once every three months. Call for an appointment Mon–Thu 8 am–5 pm (closed noon–1 pm) or Fri 8 am–2 pm. Bring proof that you live in the county, your photo ID, and one form of ID for each other person in your household.",
   "notes": "There are also free evening meals in the same building, Mon–Fri 4:30–5:30 pm.",
   "url": "https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/hunger/",
   "checked": "2027-01-01",
-  "_why": "Checked 2027-01-01: https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/hunger/",
+  "_why": "Checked 2027-01-01: https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/hunger/ Rechecked in Chrome 2027-01-01: https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/hunger/ https://www.salvationarmyusa.org/usa-southern-territory/north-and-south-carolina/raleigh-area-command/",
   "_if": {
    "hours": "Tuesday & Thursday 1pm-3pm",
    "address": "1863 Capital Blvd, Raleigh, NC 27604",
@@ -3216,17 +3241,15 @@
   "access": "Open to everyone.",
   "url": "https://www.loveandhopefc.org/events",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "phone"
-  ],
-  "_why": "Checked 2027-01-01: https://www.loveandhopefc.org/events",
+  "_why": "Checked 2027-01-01: https://www.loveandhopefc.org/events Rechecked in Chrome 2027-01-01: https://www.loveandhopefc.org/ https://www.loveandhopefc.org/events https://www.loveandhopefc.org/visit-us",
   "_if": {
    "hours": "1st Saturday 9am-1pm 2nd and 4th Wednesday 5pm-7pm",
    "address": "1809 Garner Station Blvd Raleigh 27603",
    "phone": "(919) 662-8019",
    "access": "",
    "description": "Food Pantry"
-  }
+  },
+  "phone": "(919) 745-1583"
  },
  "Christian Life Fellowship Food Pantry|Raleigh": {
   "address": "3209 Gresham Lake Rd., Suite 136, Raleigh, NC 27615",
@@ -3265,14 +3288,11 @@
  },
  "Islamic Association of Raleigh Food Pantry|Raleigh": {
   "hours": "1st Sat 10 am–noon; every Saturday during Ramadan",
-  "access": "Open to everyone. Fill out a registration form on your first visit.",
+  "access": "Open to everyone. Fill out a registration form on your first visit. At every visit, staff check your name and address and you sign for the food. Come in person, unless you're sick or working; then you need to fill out paperwork for someone else to pick up.",
   "notes": "In the red brick building (Al Iman School) facing Ligon Street.",
   "url": "https://raleighmasjid.org/services/social-services-welfare/food-pantry-service/",
   "checked": "2027-01-01",
-  "unconfirmed": [
-   "address"
-  ],
-  "_why": "Checked 2027-01-01: https://raleighmasjid.org/services/social-services-welfare/food-pantry-service/",
+  "_why": "Checked 2027-01-01: https://raleighmasjid.org/services/social-services-welfare/food-pantry-service/ Rechecked in Chrome 2027-01-01: https://raleighmasjid.org/services/social-services-welfare/food-pantry-service/ https://raleighmasjid.org/services/social-services-welfare/food-pantry-guidelines/ https://raleighmasjid.org/services/social-services-welfare/",
   "_if": {
    "hours": "1st Saturday, 10 am to 12 noon",
    "address": "3032 Ligon Street Raleigh NC 27607",
@@ -3283,13 +3303,13 @@
   }
  },
  "Grace Christian Church|Raleigh": {
-  "access": "Drive-through only: stay in your car. The church asks you to register ahead on its website.",
+  "access": "The church doesn't post pantry dates. Drive-through only: stay in your car. The church asks you to register ahead on its website.",
   "url": "https://www.gracechristianchurchnc.org/community-news",
   "checked": "2027-01-01",
   "unconfirmed": [
    "hours"
   ],
-  "_why": "Checked 2027-01-01: https://www.gracechristianchurchnc.org/community-news",
+  "_why": "Checked 2027-01-01: https://www.gracechristianchurchnc.org/community-news Rechecked in Chrome 2027-01-01: https://www.gracechristianchurchnc.org/community-news https://www.gracechristianchurchnc.org/events https://www.gracechristianchurchnc.org/",
   "_if": {
    "hours": "4th Sat 9am-12pm quarterly ( Jan, April, July & Oct)",
    "address": "7715 Louisburg Rd, Raleigh, NC 27616",
@@ -3356,14 +3376,16 @@
   "unconfirmed": [
    "hours"
   ],
-  "_why": "Checked 2027-01-01: https://www.williamsgrovebaptist.org/ministries",
+  "_why": "Checked 2027-01-01: https://www.williamsgrovebaptist.org/ministries Rechecked in Chrome 2027-01-01: https://www.williamsgrovebaptist.org/ministries https://www.williamsgrovebaptist.org/ https://www.williamsgrovebaptist.org/calendar",
   "_if": {
    "hours": "1st & 4th Sat 10:30 am - 12:30 pm",
    "address": "735 Rock Quarry Rd, Raleigh, NC 27610",
    "phone": "(919) 829-1282",
    "access": "",
    "description": "Food Pantry"
-  }
+  },
+  "phone": "(919) 696-6683 (food bank); (919) 829-1282 (church)",
+  "access": "The church doesn't post pantry days, and its January 2027 calendar doesn't show any."
  },
  "The Ship Outreach & Comm Cntr|Raleigh": {
   "notes": "Its website doesn't mention this 1st Saturday pantry. It does list weekly community meals and a low-cost grocery that gives out food vouchers, open Tue–Fri 10 am–5 pm and Sat 9 am–1 pm.",
@@ -3432,14 +3454,15 @@
   "unconfirmed": [
    "hours"
   ],
-  "_why": "Checked 2027-01-01: https://faithmissionarybc.org/outreach-and-missionary",
+  "_why": "Checked 2027-01-01: https://faithmissionarybc.org/outreach-and-missionary Rechecked in Chrome 2027-01-01: https://faithmissionarybc.org/outreach-and-missionary https://faithmissionarybc.org/contact-us https://faithmissionarybc.org/",
   "_if": {
    "hours": "1st & 3rd Wed 10:30-12:00 pm",
    "address": "908 Suffolk Blvd, Raleigh, NC 27603",
    "phone": "(919) 779-2509",
    "access": "",
    "description": "Food Pantry"
-  }
+  },
+  "access": "The church doesn't post its pantry hours. The ones here come from Wake County's food map."
  },
  "Orange County Department on Aging- Passmore Center|Hillsborough": {
   "phone": "(919) 245-2015",
@@ -3502,13 +3525,34 @@
   "unconfirmed": [
    "hours"
   ],
-  "_why": "Checked 2027-01-01: https://jewelsoutreach.com/outreach/jewels-feeding-friends/",
+  "_why": "Checked 2027-01-01: https://jewelsoutreach.com/outreach/jewels-feeding-friends/ Rechecked in Chrome 2027-01-01: https://jewelsoutreach.com/outreach/jewels-feeding-friends/ https://jewelsoutreach.com/ https://jewelsoutreach.com/events/",
   "_if": {
    "hours": "2nd Saturday, every other month, 12:00pm-2:00pm",
    "address": "411 Holloway St, Durham NC 27701",
    "phone": "(919) 323-7931",
    "access": "Call to confirm",
    "description": "Food pantry"
+  }
+ },
+ "Feed My Sheep of Durham|Durham": {
+  "description": "Food pantry that also gives out Senior Boxes",
+  "address": "1815 Glen School Rd, Durham, NC 27704",
+  "hours": "Senior Boxes: 4th Saturday, 11:45 am–1:30 pm, drive-up.",
+  "access": "Ask whether you can get a box.",
+  "notes": "One list also shows a food pantry on the 2nd Saturday, 9–10:30 am, at 107 N. Driver St., Durham.",
+  "checked": "2027-01-01",
+  "unconfirmed": [
+   "hours"
+  ],
+  "confirmed_by": "the group's HandsOn Triangle page",
+  "_why": "Read in Chrome 2027-01-01, all undated: https://www.handsontriangle.org/agency/detail/?agency_id=112626 https://www.handsontriangle.org/need/detail/?need_id=1009678 and the food list linked from durhamcommunityfridges.com",
+  "_if": {
+   "hours": "Will be told after Calling",
+   "address": "1815 Glen School Road",
+   "phone": "(919) 641-3481",
+   "access": "Call to see if Eligible",
+   "description": "Distributes Senior Boxes",
+   "notes": ""
   }
  }
 }

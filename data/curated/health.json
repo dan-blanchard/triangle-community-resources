@@ -4,7 +4,7 @@
    "Health Care & Harm Reduction"
   ],
   "org_type": "nonprofit",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "name": "Planned Parenthood – Durham Health Center",
   "city": "Durham",
   "description": "Birth control, emergency contraception, STI/HIV testing and treatment, pregnancy testing, cancer screenings, vaccines and abortion. In person or telehealth.",
@@ -12,10 +12,10 @@
   "url": "https://www.plannedparenthood.org/health-center/north-carolina/durham/27704/durham-health-center-4171-90860",
   "phone": "(919) 286-2872",
   "hours": "Mon 9am–5pm; Tue 9am–3pm; Wed 10am–5pm; Thu 11am–6pm; Fri 9am–3pm",
-  "access": "Insurance not required. Booking is best. You can walk in any time the center is open for emergency contraception or to ask for a same-day slot. Walk-in visits for services such as STI tests, birth control and pregnancy tests are Mon, Wed, Thu and Fri, if there is room. Se habla español.",
+  "access": "Insurance not required. Booking is best. You can walk in any time the center is open for emergency contraception or to ask for a same-day slot. Walk-in visits for services such as STI tests, birth control and pregnancy tests are Mon, Wed, Thu and Fri, if there is room. Se habla español. Abortion is by appointment only.",
   "cost": "sliding_scale",
   "source_url": "https://www.plannedparenthood.org/health-center/north-carolina/durham/27704/durham-health-center-4171-90860",
-  "notes": "Low- or no-cost birth control, STI/HIV testing and treatment, pregnancy tests and cancer screenings for those who qualify under Title X, through at least March 31, 2027 (call 1-800-230-7526 to check)."
+  "notes": "Low- or no-cost birth control, STI/HIV testing and treatment, pregnancy tests and cancer screenings for those who qualify under Title X, through at least March 31, 2027 (call 1-800-230-7526 to check). Without insurance or Title X help, an STI visit costs about $248 to $305 and a birth control visit $55. To talk about cost before you go, call 1-844-477-7285. Closed on major holidays."
  },
  {
   "categories": [
@@ -33,14 +33,14 @@
   "access": "Insurance not required. Booking is best. You can walk in any time the center is open for emergency contraception or to ask for a same-day slot. Walk-in visits for services such as STI tests, birth control and pregnancy tests are Tuesdays only, if there is room. Se habla español.",
   "cost": "",
   "source_url": "https://www.plannedparenthood.org/health-center/north-carolina/chapel-hill/27514/chapel-hill-health-center-4169-90860",
-  "notes": "Payment is due at the visit unless arranged ahead; ask about lower-cost options."
+  "notes": "Payment is due at the visit unless arranged ahead; ask about lower-cost options. Without insurance or Title X help, an STI visit costs about $248 to $305 and a birth control visit $55. To talk about cost before you go, call 1-844-477-7285. Closed on major holidays."
  },
  {
   "categories": [
    "Health Care & Harm Reduction"
   ],
   "org_type": "nonprofit",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "name": "Planned Parenthood – Raleigh Health Center",
   "city": "Raleigh",
   "description": "Birth control, emergency contraception, STI testing and treatment and vaccines. In person or telehealth. This center does not provide abortion.",
@@ -48,9 +48,9 @@
   "url": "https://www.plannedparenthood.org/health-center/north-carolina/raleigh/27603/raleigh-health-center-3338-90860",
   "phone": "(919) 833-7526",
   "hours": "Mon 9am–5pm; Tue 10am–6pm; Wed 9am–5pm; Thu 10am–6pm; Fri 9am–3pm",
-  "access": "Insurance not required. Walk-ins welcome (including for emergency contraception). Se habla español.",
+  "access": "Insurance not required. Walk-ins are seen if there's room (including for emergency contraception), so booking is best. Se habla español.",
   "cost": "",
   "source_url": "https://www.plannedparenthood.org/health-center/north-carolina/raleigh/27603/raleigh-health-center-3338-90860",
-  "notes": "Payment is due at the visit unless arranged ahead; ask about lower-cost options."
+  "notes": "Payment is due at the visit unless arranged ahead; ask about lower-cost options. Without insurance or Title X help, an STI visit costs about $248 to $305 and a birth control visit $55. To talk about cost before you go, call 1-844-477-7285. Closed on major holidays."
  }
 ]

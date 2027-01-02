@@ -20,6 +20,7 @@ MAX_BYTES = 3_000_000
 MIN_TEXT = 150  # fewer letters than this is an empty shell waiting for a script
 WORKERS = 16
 SAME_HOST_PAUSE = 0.5  # seconds between requests to one site
+SITE_SECONDS = 240  # per pass; one site that hangs on every page can't run the daily job past its time limit
 _NOT_FOUND = re.compile(r"\b(?:page|content|file|site) (?:was |is |could |can ?)?not (?:be )?found\b|^\W*404\b|"
                         r"\b404 (?:error|not found|page)|\berror 404\b|\bnothing found\b|page (?:doesn|does no)['’]?t exist", re.I)
 _BOT_CHECK = re.compile(r"just a moment|checking your browser|verify(?:ing)? (?:that )?you are (?:a )?human|are you a robot|"
@@ -105,8 +106,11 @@ def _pass(urls, ua: str | None) -> dict[str, Page]:
         by_host.setdefault(urlparse(u).netloc.lower().removeprefix("www."), []).append(u)
 
     def one_site(site: list[str]) -> list[tuple[str, Page]]:
-        out = []
+        out, start = [], time.monotonic()
         for i, u in enumerate(site):
+            if time.monotonic() - start > SITE_SECONDS:
+                out.append((u, Page("blocked")))
+                continue
             if i and not SKIP.search(u):
                 time.sleep(SAME_HOST_PAUSE)
             out.append((u, fetch(u, ua)))

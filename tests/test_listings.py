@@ -110,6 +110,11 @@ def test_call_links(text, links):
     ("Booking opens around December 20, 2026.", True),
     ("No food distribution through December 31, 2026.", True),
     ("No food distribution through January 31, 2027.", False),
+    ("By appointment, through fall 2026.", True),
+    ("By appointment, through spring 2027.", False),
+    ("Launched in fall 2026.", False),
+    ("Nobody loses coverage before December 1, 2026.", True),
+    ("Mondays 5–7 pm starting February 1, 2027.", False),
 ])
 def test_expired_dates(sentence, expired):
     assert bool(events.expired_sentences(sentence, TODAY)) is expired

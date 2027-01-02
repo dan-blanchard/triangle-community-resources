@@ -1,30 +1,31 @@
 [
  {
-  "name": "Durham Community Fridges – St. Joseph's Episcopal Church",
+  "name": "Durham Community Fridge – St. Joseph's Episcopal Church",
   "city": "Durham",
   "categories": [
    "Food",
-   "Mutual Aid & Organizing"
+   "Mutual Aid & Organizing",
+   "Free Stuff"
   ],
   "org_type": "mutual_aid",
-  "description": "Outdoor community fridge and pantry run by Durham Community Fridges, a volunteer mutual-aid project (\"solidarity, not charity\"). Take what you need, leave what you can. This was the group's first fridge, opened in 2022.",
+  "description": "Outdoor community fridge and pantry run by Durham Community Fridges, a volunteer mutual-aid project (\"solidarity, not charity\"). This was the group's first fridge, opened in 2022.",
   "address": "1902 W. Main St., Durham, NC 27705",
   "url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
   "phone": "",
   "hours": "24/7",
-  "access": "No ID, no questions asked, no limits",
+  "access": "No questions asked",
   "cost": "free",
   "source_url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
-  "notes": "Bus route 11 stops at Broad/Main. The website's locations page has the fridge's latest status. The same church hosts a free 24/7 naloxone vending machine. Fresh Start Durham's shower trailer has also visited on Wednesday mornings; confirm current schedule with Fresh Start.",
-  "checked": "2026-12-01",
-  "unconfirmed": ["hours"]
+  "notes": "Bus route 11 stops at Broad/Main. The website's locations page has the fridge's latest status. The same church hosts a free 24/7 naloxone vending machine. Fresh Start Durham offers free showers here on Wednesdays, 6–9 am.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Durham Community Fridges – Scrap Exchange (Lakewood)",
   "city": "Durham",
   "categories": [
    "Food",
-   "Mutual Aid & Organizing"
+   "Mutual Aid & Organizing",
+   "Free Stuff"
   ],
   "org_type": "mutual_aid",
   "description": "Outdoor community fridge and pantry shelf at The Scrap Exchange in Lakewood, run by the volunteers of Durham Community Fridges. Free fresh food for anyone.",
@@ -35,19 +36,19 @@
   "access": "No ID, no questions asked",
   "cost": "free",
   "source_url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
-  "notes": "Bus route 10 stops at Chapel Hill/Palmer. The website's locations page has the fridge's latest status. Durham Food Not Bombs also shares food outside the Scrap Exchange on the first Saturday of each month.",
-  "checked": "2026-12-01",
-  "unconfirmed": ["hours"]
+  "notes": "Bus route 10 stops at Chapel Hill/Palmer. The website's locations page has the fridge's latest status. Durham Food Not Bombs also shares food outside the Scrap Exchange on the first Saturday of each month, 1–3 pm; check Instagram @durhamfnb first.",
+  "checked": "2027-01-01"
  },
  {
-  "name": "Durham Community Fridges – Braggtown",
+  "name": "Durham Community Fridge – Braggtown Baptist Church",
   "city": "Durham",
   "categories": [
    "Food",
-   "Mutual Aid & Organizing"
+   "Mutual Aid & Organizing",
+   "Free Stuff"
   ],
   "org_type": "mutual_aid",
-  "description": "Outdoor community fridge and pantry at Braggtown Baptist Church in north Durham, run by Durham Community Fridges. Take what you need, leave what you can.",
+  "description": "Outdoor community fridge and pantry at Braggtown Baptist Church in north Durham, run by Durham Community Fridges.",
   "address": "3218 N. Roxboro St., Durham, NC 27704",
   "url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
   "phone": "",
@@ -56,8 +57,7 @@
   "cost": "free",
   "source_url": "https://www.durhamcommunityfridges.com/locations--check-in.html",
   "notes": "Bus route 4 stops at Roxboro/Channing. The website's locations page has the fridge's latest status.",
-  "checked": "2026-12-01",
-  "unconfirmed": ["hours"]
+  "checked": "2027-01-01"
  },
  {
   "name": "Durham Food Not Bombs",
@@ -71,12 +71,12 @@
   "address": "Outside The Scrap Exchange, 2050 Chapel Hill Rd., Durham, NC 27707",
   "url": "https://linktr.ee/durhamfnb",
   "phone": "",
-  "hours": "First Saturday of each month (plus pop-ups at events around town)",
+  "hours": "First Saturday of each month, 1–3 pm (plus pop-ups at events around town)",
   "access": "Open to anyone, no ID or questions",
   "cost": "free",
   "source_url": "https://linktr.ee/durhamfnb",
-  "notes": "Distributions are posted as on; weather cancellations are announced on its Linktree. The start time isn't posted; check Instagram @durhamfnb. Email durhamfnb@proton.me.",
-  "checked": "2026-12-30"
+  "notes": "Cancellations are announced on its Linktree, so check there or on Instagram @durhamfnb before you go. It's also at the Durham Really Really Free Market. Email durhamfnb@proton.me.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Durham Really Really Free Market",
@@ -95,9 +95,8 @@
   "access": "Open to all; you don't have to bring anything to take something",
   "cost": "free",
   "source_url": "https://triangleonthecheap.com/durham-really-really-free-market/",
-  "notes": "The October 2026 market was at Orchard Park. Check @durham.rrfm for weather cancellations.",
-  "checked": "2026-11-10",
-  "unconfirmed": ["all"]
+  "notes": "Check Instagram @durham.rrfm for weather cancellations.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Feed Durham",
@@ -118,7 +117,7 @@
   "cost": "free",
   "source_url": "https://civileats.com/?p=61730",
   "notes": "There is no fixed distribution site or schedule, so follow @feeddurhamnc for upcoming giveaways and repair clinics.",
-  "checked": "2026-12-01"
+  "checked": "2027-01-01"
  },
  {
   "name": "Changed Paths Durham",
@@ -130,17 +129,16 @@
    "Mutual Aid & Organizing"
   ],
   "org_type": "mutual_aid",
-  "description": "East Durham mutual-aid project. It cooks and hands out about 100 free hot meals a week, along with clothing, produce and harm reduction supplies.",
+  "description": "East Durham mutual-aid project that hands out free hot meals, water and produce every Sunday. It has also given out clothing and harm reduction supplies.",
   "address": "",
   "url": "https://linktr.ee/changedpathsdurham",
   "phone": "",
   "hours": "",
-  "access": "Free, no ID",
+  "access": "",
   "cost": "free",
   "source_url": "https://givebutter.com/changedpathsdurham",
-  "notes": "Its Linktree listed a winter supply drive as of Dec 30, 2026. An undated community food list puts the hot meal on Sundays at 4:30 pm at Long Meadow Park, but parts of that park are closing for renovation. Confirm the current spot on Instagram @changedpathsdurham.",
-  "checked": "2026-12-30",
-  "unconfirmed": ["all"]
+  "notes": "In October 2026 the group said it can no longer set up at the park and was looking for a new spot. Message it on Instagram, @changedpathsdurham, to ask where and when to go.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Triangle Mask Bloc",
@@ -154,12 +152,12 @@
   "address": "",
   "url": "https://trianglemaskbloc.carrd.co/",
   "phone": "",
-  "hours": "Request online anytime",
-  "access": "Online request form; no eligibility requirements stated",
+  "hours": "Individual and family requests are closed until February 2027",
+  "access": "When requests are open, fill out the form by the Thursday night before the day you want to pick up, in Raleigh, Durham or Chapel Hill/Carrboro. You can ask for help with delivery.",
   "cost": "free",
   "source_url": "https://trianglemaskbloc.carrd.co/",
-  "notes": "Separate request forms for individuals/families and for events/organizations. Instagram @trianglemaskbloc.",
-  "checked": "2026-12-30"
+  "notes": "Separate request forms for individuals/families and for events/organizations. Instagram @trianglemaskbloc. Allow two weeks for a reply to an event or organization request.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Fresh Start Durham – Mobile Showers",
@@ -169,17 +167,16 @@
    "Clothing & Household"
   ],
   "org_type": "nonprofit",
-  "description": "Free mobile shower trailer with private stalls for people experiencing homelessness. Also hands out clean socks, underwear, shirts and towels, and a barber is often on site.",
+  "description": "Free mobile shower trailer with private stalls for people experiencing homelessness. Also hands out clean socks, underwear, shirts and towels, and there are haircuts on Tuesdays.",
   "address": "Behind Trinity United Methodist Church, 215 N. Church St., Durham, NC 27701 (Tuesdays)",
-  "url": "",
+  "url": "https://freshstartdurham.com/",
   "phone": "",
-  "hours": "Tuesdays, about 7:30–11 am at Trinity UMC; Wednesdays 7–10 am at St. Joseph's Episcopal, 1902 W. Main St. (per Feb 2025 report)",
-  "access": "Sign-up sheet on site. It often fills before 8:30 am on Tuesdays, so come early.",
+  "hours": "Tuesdays 6:30–10:30 am behind Trinity UMC, across from City Hall. Wednesdays 6–9 am at St. Joseph's Episcopal, 1902 W. Main St.",
+  "access": "Sign-up sheet on site. It often fills before 8:30 am on Tuesdays, so come early. In winter it may start an hour later.",
   "cost": "free",
-  "source_url": "https://9thstreetjournal.org/2025/02/07/serving-the-homeless-with-showers-on-wheels/",
-  "notes": "The Wednesday St. Joseph's stop could not be confirmed, so check with Fresh Start Durham before going. Showers are also offered at the Open Table Ministry Free Store on Tuesdays.",
-  "checked": "2026-12-01",
-  "unconfirmed": ["all"]
+  "source_url": "https://freshstartdurham.com/",
+  "notes": "St. Joseph's also serves a free weekday breakfast: coffee at 7 am, food at 8. Open Table Ministry, which has its Free Store at the Tuesday stop, can answer questions at (919) 412-7011.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Open Table Ministry – Free Store",
@@ -199,7 +196,7 @@
   "cost": "free",
   "source_url": "https://www.opentableministry.org/events",
   "notes": "Its calendar lists the Free Store every Tuesday through at least Apr 20, 2027. It operates out of Trinity UMC but is a separate 501(c)(3).",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  {
   "name": "Urban Ministries of Durham – Community Café, Pantry & Clothing Closet",
@@ -209,7 +206,7 @@
    "Clothing & Household"
   ],
   "org_type": "nonprofit",
-  "description": "Durham's main anchor for free meals: the Community Café serves 3 free meals a day, every day of the year. Also runs a food pantry and clothing closet for low-resource households and shelter residents.",
+  "description": "The Community Café serves 3 free meals a day, every day of the year. Also runs a food pantry and clothing closet for low-resource households and shelter residents.",
   "address": "410 Liberty St., Durham, NC 27701",
   "url": "https://umdurham.org/",
   "phone": "(919) 682-0538",
@@ -217,8 +214,26 @@
   "access": "Café: anyone who needs a meal. Pantry and clothing closet: once every 30 days, first 20 households each session, so come 10–15 minutes early. Bring photo ID.",
   "cost": "free",
   "source_url": "https://umdurham.org/",
-  "notes": "Anchor listing. The pantry meets in the St. Philip's Episcopal Church parking lot (403 E. Main St); the clothing closet is on the Queen St. side of the shelter. Call to confirm pantry and clothing times and ID rules, since that page still has COVID-era notices. Lincoln CHC's Health Care for the Homeless clinic is next door at 412 Liberty St.",
-  "checked": "2026-12-01"
+  "notes": "The pantry meets in the St. Philip's Episcopal Church parking lot (403 E. Main St); the clothing closet is on the Queen St. side of the shelter. The pantry page lists who can come and what ID to bring, but also says those rules are suspended, so call to ask. You can get diapers without an appointment if you bring ID for you and your child and proof of a Durham County address. Lincoln CHC's Health Care for the Homeless clinic is next door at 412 Liberty St.",
+  "checked": "2027-01-01"
+ },
+ {
+  "name": "Urban Ministries of Durham – Shelter",
+  "city": "Durham",
+  "categories": [
+   "Housing & Shelter"
+  ],
+  "org_type": "nonprofit",
+  "description": "Durham's main public shelter for single men and women, with nine rooms for families as a backup. Case managers help you plan for housing, and there's help finding work.",
+  "address": "410 Liberty St., Durham, NC 27701",
+  "url": "https://umdurham.org/shelter/",
+  "phone": "Entry Point Durham, to get in: (984) 287-8313; shelter front desk: (919) 682-0538 ext. 5288",
+  "hours": "Front desk 24/7",
+  "access": "Contact Entry Point Durham first: you need an intake with them to get a bed, except on White Flag nights. Entry Point's listing has its hours and what to do when it's closed.",
+  "cost": "free",
+  "source_url": "https://umdurham.org/shelter/",
+  "notes": "Everyone gets a 30-day check-in and an exit date. You don't have to join the housing program to stay.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Durham Bike Co-op",
@@ -255,7 +270,7 @@
   "cost": "free",
   "source_url": "https://godurhamtransit.org/news/",
   "notes": "GoDurham news headline: \"GoDurham is fare-free through June 2027!\" The city budget (May 2026) kept fares free, but long-term funding is uncertain.",
-  "checked": "2026-12-01"
+  "checked": "2027-01-01"
  },
  {
   "name": "Splat Space (Hackerspace)",
@@ -275,7 +290,7 @@
   "cost": "low_cost_membership",
   "source_url": "https://www.meetup.com/splatspace/",
   "notes": "Membership is $25/mo (associate), $35/mo (student) or $60/mo (full, 24/7 key); see splatspace.org/membership. The door is hard to find, so check the site's Contact page.",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  {
   "name": "Durham County Library – Innovation Lab (Makerspace)",
@@ -295,7 +310,7 @@
   "cost": "some_free",
   "source_url": "https://durhamcountylibrary.org/steam-services",
   "notes": "Hours depend on staff availability, so call ahead. Per-item fees are listed on each equipment page. STEAM kits can be checked out through the library; see the STEAM kits page or call 919-560-0100.",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  {
   "name": "Digging Durham Seed Library",
@@ -313,7 +328,7 @@
   "cost": "free",
   "source_url": "https://durhamcountylibrary.org/digging-durham-seed-library",
   "notes": "First come, first served while supplies last.",
-  "checked": "2026-12-01"
+  "checked": "2027-01-01"
  },
  {
   "name": "Durham County Library – Free Computers, Wi-Fi & Hotspot Lending",
@@ -331,13 +346,14 @@
   "cost": "free",
   "source_url": "https://durhamcountylibrary.org/computer-services/",
   "notes": "Printing costs a small fee (card or cash); scanning and fax are free. Hotspots need a library card; ask staff about card rules. Hotspot rules: durhamcountylibrary.org/services/hotspot-checkout/.",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  {
   "name": "Keep Durham Beautiful – Tool Lending Library",
   "city": "Durham",
   "categories": [
-   "Borrow Things"
+   "Borrow Things",
+   "Gardens & Seeds"
   ],
   "org_type": "nonprofit",
   "description": "Free loans of landscaping, cleanup and beautification tools for community service projects, such as neighborhood cleanups and community gardens.",
@@ -349,7 +365,7 @@
   "cost": "free",
   "source_url": "https://keepdurhambeautiful.squarespace.com/tool-lending-library",
   "notes": "Not for personal home projects. Return tools within a week of the project. Get permission from the property owner before working on their land. Use the Tool Lending Form on the page. Email info@keepdurhambeautiful.org.",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  {
   "name": "Durham County Public Health – Safe Syringe Program",
@@ -363,10 +379,10 @@
   "url": "https://dconc.gov/Public-Health/Community-Programming/Substance-Use-and-Addiction/Safe-Syringe-Program",
   "phone": "(919) 560-7632",
   "hours": "Tue & Thu 9 am–12 pm; Wed & Fri 1–4 pm",
-  "access": "Confidential; ID requirement not stated",
+  "access": "Anonymous, and anyone can use it.",
   "cost": "free",
   "source_url": "https://dconc.gov/Public-Health/Community-Programming/Substance-Use-and-Addiction/Safe-Syringe-Program",
-  "notes": "For mobile SSP, text (919) 998-8152. Call first.",
+  "notes": "For mobile SSP, text (919) 998-8152. Call first. Bring used syringes in a sharps container or a hard plastic one, such as a laundry detergent bottle.",
   "checked": "2027-01-01"
  },
  {
@@ -376,16 +392,16 @@
    "Health Care & Harm Reduction"
   ],
   "org_type": "public",
-  "description": "Free nasal naloxone (Narcan) from vending machines. Anyone can use them, no questions asked.",
+  "description": "Free nasal naloxone (Narcan) from vending machines.",
   "address": "24/7 machines: Durham County Detention Center lobby, 219 S. Mangum St.; St. Joseph's Episcopal Church, 1902 W. Main St.; Morse Clinic, 4119 Capitol St. Weekday machine: Human Services Building lobby, 414 E. Main St.",
   "url": "https://dconc.gov/Public-Health/Community-Programming/Substance-Use-and-Addiction/Safe-Syringe-Program",
   "phone": "(919) 560-7632",
   "hours": "24/7 at three sites; 414 E. Main St. Mon–Fri 8 am–5 pm",
-  "access": "Anyone, no ID",
+  "access": "The St. Joseph's machine is outside, on the Iredell St side of the church by the free food fridge. The jail machine is just inside the Mangum St entrance.",
   "cost": "free",
   "source_url": "https://dconc.gov/Public-Health/Community-Programming/Substance-Use-and-Addiction/Safe-Syringe-Program",
   "notes": "",
-  "checked": "2026-12-01"
+  "checked": "2027-01-01"
  },
  {
   "name": "NC Harm Reduction Coalition – Durham Syringe Services",
@@ -394,16 +410,16 @@
    "Health Care & Harm Reduction"
   ],
   "org_type": "nonprofit",
-  "description": "Peer-based harm reduction: syringe exchange, naloxone and safer-use supplies, with deliveries, mobile outreach and a weekly fixed site. Nonjudgmental, and serves people regardless of immigration status.",
+  "description": "Peer-based harm reduction: syringe exchange, naloxone and safer-use supplies, with deliveries, mobile outreach and a weekly fixed site.",
   "address": "Recovery Community of Durham office, Elizabeth St. UMC, 1209 N. Elizabeth St., Durham, NC 27701 (Fridays)",
   "url": "https://www.nchrc.org/syringe-services-programs/",
   "phone": "(919) 370-0671",
   "hours": "Deliveries Mon 1–6 pm; mobile outreach Wed 1–6 pm; fixed site Fri 3–6 pm",
   "access": "Call, text or Signal to set up a delivery or find the mobile location. At the fixed site, knock at the Elizabeth St. door by the back lot.",
   "cost": "free",
-  "source_url": "https://www.ncdhhs.gov/syringe-services-programs-north-carolina/download",
-  "notes": "These times come from the state's May 2025 program list, so call or text before you go. That list also says free, low-barrier buprenorphine, wound care and primary care are available every other Wednesday. Contact: Loftin Wilson, loftin@nchrc.org.",
-  "checked": "2026-11-10"
+  "source_url": "https://www.nchrc.org/locations/durham/",
+  "notes": "For a Monday delivery, call, text or Signal before noon that day or the day before. Wound care is every Wednesday; primary care and low-barrier buprenorphine are every other Wednesday. They can also check drugs, and test for HIV and hepatitis C by appointment. Contact: Loftin Wilson, loftin@nchrc.org.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Durham Recovery Response Center (Crisis Receiving Center)",
@@ -418,11 +434,11 @@
   "url": "https://recoveryinnovations.org/location/durham-crisis-receiving-center/",
   "phone": "(919) 560-7305",
   "hours": "24/7",
-  "access": "Walk-ins welcome, no appointment",
+  "access": "Adults 18 and older. Walk-ins welcome, no appointment. For ages 4–20, the Hope Center for Youth and Family Crisis in Fuquay-Varina is open 24/7.",
   "cost": "free",
   "source_url": "https://recoveryinnovations.org/location/durham-crisis-receiving-center/",
-  "notes": "The site says there is no charge to guests. Its outpatient MOUD program closed in June 2025, but crisis services continue.",
-  "checked": "2026-12-01"
+  "notes": "Its outpatient medication program for opioid use closed in 2025, but crisis services continue.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Durham HEART – 911 Crisis Response",
@@ -435,12 +451,12 @@
   "address": "",
   "url": "https://www.durhamnc.gov/HEART",
   "phone": "911",
-  "hours": "",
+  "hours": "Not overnight. In May 2026 its director said it runs 15 hours a day, seven days a week.",
   "access": "Call 911. You can ask for a HEART response, but dispatch decides.",
   "cost": "free",
   "source_url": "https://nc-durham.civicplus.com/5461/911-Crisis-Response-HEART",
-  "notes": "Covers the City of Durham. Calls go through 911, where dispatch decides the response. The co-response unit pairs a clinician with a CIT-trained police officer, so not every response is unarmed. Response hours aren't posted.",
-  "checked": "2026-12-01"
+  "notes": "Covers the City of Durham. Calls go through 911, where dispatch decides the response. The co-response unit pairs a clinician with a CIT-trained police officer, so not every response is unarmed. For something that isn't an emergency, call (919) 560-4600. On White Flag (freezing) nights HEART may be able to drive you to a shelter.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Lincoln Community Health Center – Health Care for the Homeless Clinic",
@@ -454,7 +470,7 @@
   "url": "https://www.lincolnchc.org/locations/",
   "phone": "(919) 808-5640",
   "hours": "Mon–Fri 1–5 pm; walk-ins 12:30–1 pm",
-  "access": "Walk-ins accepted; care regardless of insurance or ability to pay",
+  "access": "Walk-in spots are limited and first come, first served, and Lincoln's pages give different walk-in times (12:30–1 pm, or 1–5 pm), so call for an appointment if you can. For people without stable housing, including people in cars, tents, hotels or recovery housing, or doubled up without a lease, and for up to a year after you get stable housing. Care regardless of insurance or ability to pay.",
   "cost": "sliding_scale",
   "source_url": "https://www.lincolnchc.org/locations/",
   "notes": "",
@@ -473,10 +489,10 @@
   "url": "https://www.lincolnchc.org/",
   "phone": "(919) 956-4000",
   "hours": "Mon–Thu 8 am–8 pm; Fri 8 am–5 pm; Sat 8 am–12 pm",
-  "access": "Uninsured welcome",
+  "access": "Uninsured welcome. To get the discounted rate, bring proof of income, ID, proof of address, any insurance card and your co-pay.",
   "cost": "sliding_scale",
   "source_url": "https://www.lincolnchc.org/locations/",
-  "notes": "For appointments, call (919) 956-4034. Other sites include Lakewood, Holton (401 N. Driver St.), Lyon Park and Walltown.",
+  "notes": "For appointments, call (919) 956-4034, Mon–Fri 7:30 am–5 pm. Other sites include Lakewood, Holton (401 N. Driver St.), Lyon Park and Walltown (Walltown may be temporarily closed).",
   "checked": "2027-01-01"
  },
  {
@@ -486,15 +502,15 @@
    "Health Care & Harm Reduction"
   ],
   "org_type": "faith_based",
-  "description": "Free, charitable medical and vision clinic for uninsured and underserved people, regardless of ability to pay. Lab work is included.",
+  "description": "Free, charitable medical and vision clinic for uninsured and underserved people, regardless of ability to pay. Lab work is included. The vision clinic isn't taking new patients right now.",
   "address": "3205 University Dr., Suite 107, Durham, NC 27707",
   "url": "https://www.samaritanhealthcenter.org/",
   "phone": "(919) 407-8223",
   "hours": "Mon 12–5 pm; Tue 10 am–8 pm; Wed 9 am–5 pm; Thu 9 am–2 pm & 5:30–8:30 pm; Fri 9 am–1 pm",
-  "access": "Apply online or call the New Patient Line at (919) 407-8154. You need ID and one month of income proof for everyone earning money in the household. No religious participation required (clinicians offer prayer only if you ask).",
+  "access": "Apply online or call the New Patient Line at (919) 407-8154. You need ID and one month of income proof for everyone earning money in the household. Then wait for a call to set your first appointment. People of any faith are welcome, and staff may offer a short prayer.",
   "cost": "free",
   "source_url": "https://www.samaritanhealthcenter.org/become-a-patient",
-  "notes": "Faith-based. For people with no health insurance who don't qualify for Medicaid and have household income under 300% of the federal poverty level; eligibility is renewed every year. A $20 donation per visit is suggested but not required.",
+  "notes": "Faith-based. For people with no health insurance who don't qualify for Medicaid and have household income under 300% of the federal poverty level; eligibility is renewed every year. A $20 donation per visit is suggested but not required. Current patients can call (919) 407-8226 about appointments.",
   "checked": "2027-01-01"
  },
  {
@@ -510,11 +526,11 @@
   "url": "https://elfuturo-nc.org/",
   "phone": "(919) 688-7101",
   "hours": "Durham office Mon–Thu 9 am–6 pm, Fri 11 am–5 pm; new clients can walk in Tue, Wed & Thu 9–11:30 am. Siler City office Mon & Tue 10 am–6 pm; walk-ins 10 am–noon.",
-  "access": "Spanish-speaking clinicians. Ages 6 and up, with or without insurance. Walk-in spots are limited and first come, first served; you can register, but a same-day evaluation is not guaranteed.",
+  "access": "Spanish-speaking clinicians. Ages 6 and up, with or without insurance. Walk-in spots are limited and first come, first served; you can register, but a same-day evaluation is not guaranteed. Wear a mask inside the clinic. Bring your Medicaid, Medicare or other insurance card if you have one.",
   "cost": "",
   "source_url": "https://elfuturo-nc.org/",
   "notes": "The website doesn't list fees or a sliding scale, so call to ask about costs. Also has an office at 401 N. Ivey Ave., Siler City.",
-  "checked": "2026-12-01"
+  "checked": "2027-01-01"
  },
  {
   "name": "LGBTQ Center of Durham",
@@ -526,7 +542,7 @@
    "Mental Health & Crisis"
   ],
   "org_type": "community_org",
-  "description": "Community center with drop-in hours, drop-in case management, the Joifull Bellies food pantry, the Queer Giving Closet (free clothing), name-change navigation help, a youth drop-in and support groups.",
+  "description": "Community center with drop-in hours, drop-in case management, a food pantry, the Queer Giving Closet (free clothing), name-change navigation help, a youth drop-in and support groups.",
   "address": "118 Hunt St., Durham, NC 27701",
   "url": "https://www.lgbtqcenterofdurham.org/",
   "phone": "(919) 827-1436",
@@ -534,8 +550,8 @@
   "access": "Drop in anytime during open hours, no appointment needed. Call ahead for the clothing closet to make sure it is staffed.",
   "cost": "free",
   "source_url": "https://www.lgbtqcenterofdurham.org/events/",
-  "notes": "Youth drop-in and support groups are on the events calendar. Name-change help is the 2nd Friday of the month, 10 am–2 pm, or by appointment. Check the calendar for food pantry dates.",
-  "checked": "2026-12-30"
+  "notes": "Food pantry: by appointment only, on the 3rd Thursday and the Saturday after it; fill out the intake form on its site first. Drop-in case management: Thursdays 4:30–5:30 pm. Name-change help: 2nd Friday of the month, 10 am–2 pm; appointments preferred. Free HIV/STI testing runs on some evenings at 114 Hunt St. Dates for these, youth drop-in and support groups are on the events calendar. The Center also runs the Southern Queer Survivor Network (sqsn.org) for LGBTQ+ survivors of abuse anywhere in North Carolina.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Durham Crisis Response Center",
@@ -550,10 +566,10 @@
   "url": "https://www.thedcrc.org/",
   "phone": "24-hr help line (919) 403-6562",
   "hours": "Help line 24/7; office Mon–Fri 8:30 am–5 pm",
-  "access": "Confidential",
+  "access": "Confidential. The office takes walk-ins. To get into the shelter, call the help line first; if it's full, an advocate can call other shelters for you.",
   "cost": "free",
   "source_url": "https://www.thedcrc.org/",
-  "notes": "The shelter can't take pets (service dogs are welcome), but staff can sometimes help find a place for them, so call anyway. Administrative line (919) 403-9425. Services include crisis services, legal advocacy, emergency shelter, and counseling and groups.",
+  "notes": "The shelter can't take pets (service dogs are welcome), but staff can sometimes help find a place for them, so call anyway. Administrative line (919) 403-9425. Services include crisis services, legal advocacy, emergency shelter, and counseling and groups. DCRC can't pay for hotels or give money right now.",
   "checked": "2027-01-01"
  },
  {
@@ -591,7 +607,7 @@
   "cost": "free",
   "source_url": "https://legalaidnc.org/project/durham-eviction-diversion-program/",
   "notes": "Legal Aid NC's general helpline is 1-866-219-5262. Open to Durham tenants facing eviction; free for qualifying tenants. Offices and the helpline close for some holidays, so call ahead.",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  {
   "name": "El Centro Hispano – Durham",
@@ -606,12 +622,12 @@
   "address": "2000 Chapel Hill Rd., Suite 26A, Durham, NC 27707",
   "url": "https://elcentronc.org/",
   "phone": "(919) 687-4635",
-  "hours": "",
+  "hours": "Mon & Wed 9 am–7 pm; Tue & Thu 9 am–5 pm; closed Fri",
   "access": "Spanish spoken",
   "cost": "",
   "source_url": "https://elcentronc.org/",
-  "notes": "Program hours and fees aren't posted, so call. Other offices: Carrboro (919) 945-0132 and Raleigh (984) 208-2158. A Lincoln CHC WIC clinic is in the same shopping center.",
-  "checked": "2026-12-30"
+  "notes": "Fees aren't posted, so call to ask. Other offices: Carrboro (919) 945-0132 and Raleigh (984) 208-2158. A Lincoln CHC WIC clinic is in the same shopping center.",
+  "checked": "2027-01-01"
  },
  {
   "name": "World Relief Durham – Immigration Legal Services",
@@ -629,7 +645,7 @@
   "cost": "low_cost_membership",
   "source_url": "https://worldrelief.org/durham/for-clients/ils-clients/",
   "notes": "Some directories still list Suite 102, so confirm the suite when you book. A consultation costs $50, paid by money order, credit or debit card (no cash or checks), so this is low-cost rather than free. Faith-based, but no religious participation is required for services. Clients who speak neither English nor Spanish must bring an interpreter.",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  {
   "name": "Siembra NC – ICE Activity Hotline & Rapid Response",
@@ -648,27 +664,28 @@
   "cost": "free",
   "source_url": "https://stphilipsdurham.org/?p=13931",
   "notes": "The number comes from a Durham church's Nov 2025 resource post and a Duke rapid-response page. The siembranc.org hotline page returned 404, so confirm the number on Siembra's channels.",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Triangle Tenant Union (NC Tenants Union)",
-  "city": "Durham",
+  "city": "Triangle-wide",
   "categories": [
    "Housing & Shelter",
    "Legal & Immigration",
    "Mutual Aid & Organizing"
   ],
   "org_type": "community_org",
-  "description": "Grassroots tenant union that helps renters organize building-level unions to fight unsafe conditions, broken elevators, pests and retaliation. In 2025 it won Durham's tenant-defense ordinance (rent refunds when units are unlivable).",
+  "description": "Member-run tenant union for the whole Triangle, and the local chapter of the NC Tenants Union. It helps renters organize in their buildings and neighborhoods to fight unsafe conditions, slow repairs and retaliation. In 2025 it helped win a Durham ordinance that bars landlords from collecting rent on homes the city finds imminently dangerous.",
   "address": "",
-  "url": "https://nctenantsunion.org/",
+  "url": "https://triangletenantunion.org/",
   "phone": "",
   "hours": "",
-  "access": "Open to tenants; join online",
-  "cost": "",
-  "source_url": "https://nctenantsunion.org/2026/03/27/willard-street-united-ashton-seniors-in-action-launch/",
-  "notes": "Two new Durham building unions launched in March 2026. Dues info isn't published. Contact through nctenantsunion.org or Instagram @nctenantsunion.",
-  "checked": "2026-11-10"
+  "access": "Any tenant, including unhoused people and public housing residents. Homeowners can join as non-voting supporters. Landlords and people affiliated with police can't join. If the online form isn't working, email triangletenantunion@gmail.com.",
+  "cost": "low_cost_membership",
+  "source_url": "https://triangletenantunion.org/about-us/",
+  "notes": "Dues are $1 to $25 a month, with a $0 option if money is tight. Don't stop paying rent over bad conditions without legal advice: you can be evicted for it. For legal help, the union sends people to Legal Aid NC. Instagram: @triangletenants.",
+  "checked": "2027-01-01",
+  "formerly": "Triangle Tenant Union (NC Tenants Union)|Durham"
  },
  {
   "name": "Durham Beyond Policing",
@@ -686,7 +703,7 @@
   "cost": "free",
   "source_url": "https://www.triangletribune.com/news/2026/07/13/local/youth-engagement-a-necessity-durham-beyond-policing-say/",
   "notes": "Active July 2026 (East Durham community design kickoff). Contact via the form on its site or Instagram @DurhamBeyondPolicing.",
-  "checked": "2026-12-01"
+  "checked": "2027-01-01"
  },
  {
   "name": "Community Empowerment Fund – Durham",
@@ -696,16 +713,16 @@
    "Housing & Shelter"
   ],
   "org_type": "nonprofit",
-  "description": "Relationship-based financial support and advocacy for people facing poverty and homelessness. Offers one-on-one support with savings, budgeting and housing goals, a resource database, and free community classes such as fraud prevention.",
+  "description": "Relationship-based financial support and advocacy for people facing poverty and homelessness. Offers one-on-one support with savings, budgeting and housing goals.",
   "address": "2634 Durham-Chapel Hill Blvd., Suite 6, Durham, NC 27707",
   "url": "https://communityempowermentfund.org/",
   "phone": "(919) 797-9233",
   "hours": "Mon–Thu 10 am–noon, 1–3 pm & 5–7 pm (Wed 1–3 pm is orientation, by appointment); closed Fri",
   "access": "Open to anyone. New members join a wait-list for orientation online or by calling (919) 797-9233.",
-  "cost": "",
+  "cost": "free",
   "source_url": "https://communityempowermentfund.org/",
-  "notes": "A third-party list mentions a CEF community fridge inside the Durham office, but I couldn't confirm it.",
-  "checked": "2026-12-30"
+  "notes": "There's a community fridge in the office, open during office hours. CEF's pages give two times for Wednesday orientation (1–3 pm and 10:30 am–noon), so ask when you book.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Diaper Bank of North Carolina",
@@ -724,7 +741,7 @@
   "cost": "free",
   "source_url": "https://www.ncdiaperbank.org/need-help",
   "notes": "Families get diapers through a partner agency in their region, not from the bank directly; partners usually distribute monthly and only some offer walk-in emergency diapers. Find Triangle partners via the Get Assistance link on the Need Help page. Email info@ncdiaperbank.org.",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  {
   "name": "Durham Literacy Center",
@@ -742,7 +759,7 @@
   "cost": "free",
   "source_url": "https://durhamliteracy.org/",
   "notes": "English (ESOL) classes are free. Registration for spring classes is open January 1 until January 10, 2027; classes start February 3. You need an email address, and new students take a placement test. For other programs, call (919) 489-8383 or email info@durhamliteracy.org. See durhamliteracy.org/locations-hours for hours.",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  {
   "name": "Book Harvest – Free Books & Family Space",
@@ -775,7 +792,7 @@
   "access": "",
   "notes": "Run by Raleigh Dream Center, a Christian ministry. Groceries are free. Volunteers may offer to pray with you or talk about faith, but nothing we found says you have to take part. Call (919) 867-4446 to confirm days and times.",
   "source_url": "https://raleighdreamcenter.org/resources/",
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "description": "Mobile food pantry run by Raleigh Dream Center: free groceries handed out at this neighborhood stop.",
   "name": "Rolling Hills – Raleigh Dream Center mobile pantry",
   "city": "Durham",
