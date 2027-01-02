@@ -630,14 +630,8 @@
    "notes": "",
    "address": "644 Bon Air Ave, Durham",
    "description": "Food pantry"
-  }
- },
- "Focus Church Food Pantry|Raleigh": {
-  "notes": "This pantry has probably ended. Focus Church no longer lists a Raleigh location, and one directory lists the pantry as closed.",
-  "_why": "Checked 2026-11-10: FeedAM status shows closed; Plentiful and an undated WCPSS list still give Sun 12-1:30 pm. No church website or tier-1/2026 source found to confirm either way. https://feedam.org/resource/189025 Looked up, not confirmed 2027-01-01: https://focus.church",
-  "_if": {
-   "notes": ""
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Revelation Missionary Baptist Church|Raleigh": {
   "notes": "The church's own pages give two times, 10 am–noon and a 10:30 am start. Call to confirm the time before going. They also give out hygiene products.",
@@ -763,7 +757,8 @@
    "access": "clothing closet",
    "description": "Food pantry",
    "notes": ""
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Burning Bush Ministries Food Pantry|Garner": {
   "_if": {
@@ -809,7 +804,8 @@
    "address": "4400 Old Poole Rd, Raleigh, NC 27610",
    "access": "",
    "description": "Food Pantry"
-  }
+  },
+  "confirmed_by": "the Food Shuttle's October 2026 guide"
  },
  "Crabtree Valley Baptist Church|Raleigh": {
   "notes": "Open most Wednesdays, so call first in a holiday week.",
@@ -863,7 +859,8 @@
    "phone": "(919) 333-2118",
    "description": "Mobile Pantry",
    "notes": ""
-  }
+  },
+  "confirmed_by": "the Food Shuttle's October 2026 guide"
  },
  "St Mark AME Zion Church|Durham": {
   "access": "Call for an appointment first; other requirements apply",
@@ -877,14 +874,8 @@
    "address": "531 South Roxboro St",
    "phone": "(919) 688-2092",
    "description": "Food pantry"
-  }
- },
- "Care Pantry - Apex The Point Church|Apex": {
-  "notes": "Point Church's website now lists only its Cary pantry, at 1503 Walnut St, Saturdays 10:30 am–noon. Call before going to the Apex address.",
-  "_why": "Checked 2026-11-10: No church page found. Plentiful says Sat 3–4pm; FeedAM shows closed snapshot; The Point's Cary pantry is Sat 11–noon. Unresolved. https://directory.plentiful.org/north-carolina/apex/point-care-pantry-413faaf5 Looked up, not confirmed 2027-01-01: https://pointchurch.com/care/",
-  "_if": {
-   "notes": ""
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Wendell Baptist Church|Wendell": {
   "notes": "There's also a blessing box in front of the church office at 302 N. Pine St.",
@@ -918,7 +909,8 @@
    "phone": "",
    "access": "",
    "description": "Food pantry"
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Bethlehem Baptist Church|Raleigh": {
   "notes": "This pantry may have ended. The church's calendar hasn't shown one since early 2024. Call before going.",
@@ -1031,13 +1023,6 @@
    "description": "Food Pantry"
   }
  },
- "The Stone Chapel|Wake Forest": {
-  "notes": "Another church, Wake Forest Christian Church, now uses this address and lists no pantry here, so this one may be gone. Call before going.",
-  "_why": "Checked 2026-11-10: Plentiful/FeedAM give Sun 12:15-1:15 pm and 919-554-4151; no church source found; nothing tier-1. https://directory.plentiful.org/north-carolina/wake-forest/the-stone-chapel-e158969f Looked up, not confirmed 2027-01-01: https://www.google.com/maps/d/kml?mid=1PKhxOZkdHvJsvRmFLn1e-dWXgTCP9gE&forcekml=1",
-  "_if": {
-   "notes": ""
-  }
- },
  "Pleasant Grove Baptist Church|Wendell": {
   "notes": "This is a temporary site while there is construction at the church, 952 Morphus Bridge Rd. Call before going.",
   "hours": "1st and 3rd Tue 9:30–10:30 am",
@@ -1085,7 +1070,8 @@
    "phone": "(919) 286-5680",
    "access": "Call for appointment",
    "description": "Food pantry"
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "First Cosmopolitan MBC|Raleigh": {
   "_if": {
@@ -1170,7 +1156,8 @@
    "phone": "(919) 638-2227",
    "access": "Call for appointment",
    "description": "Food pantry"
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Faith Gospel Tabernacle|Durham": {
   "notes": "Lists disagree about the days and the phone number. The newest we found, from July 2025, says 2nd and 4th Saturdays 10 am–noon, and gives (919) 251-8007. Call before going.",
@@ -1648,83 +1635,6 @@
    "description": "Prepared Meal"
   }
  },
- "The Nest - Beltline Center Wake Technical Community College|Raleigh": {
-  "name": "Wake Tech – The Nest student food pantry (Beltline Center)",
-  "notes": "Wake Tech's pages disagree on whether you can pick up food at Beltline, so call before making the trip.",
-  "hours": "Call for pick-up times",
-  "phone": "(919) 866-6111",
-  "access": "For students currently taking classes at Wake Tech.",
-  "url": "https://www.waketech.edu/student-services/care-center/nest",
-  "checked": "2027-01-01",
-  "unconfirmed": [
-   "services"
-  ],
-  "_why": "Checked 2026-11-11: Students only Checked 2027-01-01: https://www.waketech.edu/student-services/care-center/nest",
-  "_if": {
-   "notes": "",
-   "hours": "Monday: 12-2pm Tuesday: 6-8pm Thursday: 12-2pm",
-   "address": "Beltline Education Center 3200 Bush Street Raleigh 27609",
-   "phone": "(919) 532-5964",
-   "access": "",
-   "description": "Food Pantry"
-  }
- },
- "The Nest - Health Sciences Campus Wake Technical Community College advocacy/the-nest|Raleigh": {
-  "name": "Wake Tech – The Nest student food pantry (Perry Health Sciences Campus)",
-  "hours": "By appointment",
-  "phone": "(919) 866-6111",
-  "address": "Perry Health Sciences Campus, Building A, Room 155, 2901 Holston Ln., Raleigh, NC 27610",
-  "access": "For students currently taking classes at Wake Tech. Call for an appointment, or order online and pick up from the self-service Care Box.",
-  "url": "https://www.waketech.edu/student-services/care-center/nest",
-  "checked": "2027-01-01",
-  "_why": "Checked 2026-11-11: Students only; stray text in name Checked 2027-01-01: https://www.waketech.edu/student-services/care-center/nest",
-  "_if": {
-   "notes": "",
-   "hours": "Monday: 3-5pm Thursday: 10am-12pm",
-   "address": "Perry Health Sciences Campus 2901 Holston Ln Raleigh 27610",
-   "phone": "(919) 532-5964",
-   "access": "",
-   "description": "Food Pantry"
-  }
- },
- "The Nest - North Campus Wake Technical Community College|Raleigh": {
-  "name": "Wake Tech – The Nest student food pantry (Northern Wake Campus)",
-  "hours": "Mon–Fri 8 am–5 pm",
-  "phone": "(919) 866-6111",
-  "address": "Scott Northern Wake Campus, Building B, Room 136, 6600 Louisburg Rd, Raleigh, NC 27616",
-  "access": "For students currently taking classes at Wake Tech. Order online or in person.",
-  "url": "https://www.waketech.edu/student-services/care-center/nest",
-  "checked": "2027-01-01",
-  "_why": "Checked 2026-11-11: Students only Checked 2027-01-01: https://www.waketech.edu/student-services/care-center/nest",
-  "_if": {
-   "notes": "",
-   "hours": "Tuesday: 10am-12pm Wednesday: 3-5pm Thursday: 1-3pm",
-   "address": "Northern Wake Campus 6600 Louisburg Rd Raleigh 27616",
-   "phone": "(919) 532-5964",
-   "access": "",
-   "description": "Food Pantry"
-  }
- },
- "The Nest - South Campus|Raleigh": {
-  "name": "Wake Tech – The Nest student food pantry (Southern Wake Campus)",
-  "org_type": "public",
-  "hours": "Mon–Fri 8 am–5 pm",
-  "phone": "(919) 866-6111",
-  "address": "Southern Wake Campus, Building L, Room 138, 9101 Fayetteville Rd, Raleigh, NC 27603",
-  "access": "For students currently taking classes at Wake Tech. Order online or in person.",
-  "url": "https://www.waketech.edu/student-services/care-center/nest",
-  "checked": "2027-01-01",
-  "_why": "Checked 2026-11-11: Students only; public college, not a nonprofit Checked 2027-01-01: https://www.waketech.edu/student-services/care-center/nest",
-  "_if": {
-   "org_type": "nonprofit",
-   "notes": "",
-   "hours": "Monday: 1-3pm Tuesday: 3-5pm Friday: 10am-12pm",
-   "address": "Southern Wake Main Campus 9101 Fayetteville Rd Raleigh 27603",
-   "phone": "(919) 866-5066",
-   "access": "",
-   "description": "Food Pantry"
-  }
- },
  "Blinkley Baptist Church|Chapel Hill": {
   "name": "Binkley Baptist Church",
   "phone": "(919) 942-4964",
@@ -1783,13 +1693,6 @@
   },
   "notes": "We couldn't find this in any other current source (checked Nov 2026), so it may have ended. Call before going.",
   "_why": "Checked 2026-11-11: Not found in any other source"
- },
- "South Raleigh Inwood Care Pantry|Raleigh": {
-  "notes": "This pantry has probably ended. Inwood became part of Point Church, which now lists only its Cary pantry: 1503 Walnut St., Saturdays 10:30 am–noon.",
-  "_why": "Checked 2026-11-11: Not found in any other source Looked up, not confirmed 2027-01-01: https://chrishankins.com/revitalization-mergers-church-planting-come-together-for-kingdom-growth/",
-  "_if": {
-   "notes": ""
-  }
  },
  "Iglesia Pentecostal Puerta Al Cielo|Raleigh": {
   "_if": {
@@ -1868,14 +1771,6 @@
    "description": "Mini pantry: take what you need, leave what you can"
   }
  },
- "Fayetteville St Elementary- #Durham EATS|Durham": {
-  "notes": "This was part of a 2025 campaign and has probably ended. BaggingIt4Kids, which ran it, now gives out food every Saturday from about 9 to 11 am at 1925 Yearby Ave, Durham, NC 27705.",
-  "url": "https://baggingit4kids.wixsite.com/baggingit4kids",
-  "_why": "Checked 2026-11-11: Not found Looked up, not confirmed 2027-01-01: https://baggingit4kids.wixsite.com/baggingit4kids",
-  "_if": {
-   "notes": ""
-  }
- },
  "Faith In Action|Garner": {
   "_if": {
    "notes": ""
@@ -1925,22 +1820,6 @@
    "phone": "(919) 240-5794",
    "access": "",
    "description": "Hot Meals (free or pay what you can)"
-  }
- },
- "Carolina Pantry Network|Chapel Hill": {
-  "description": "Free food pantries around the UNC-Chapel Hill campus",
-  "access": "For UNC-Chapel Hill students, faculty and staff. Questions: (919) 966-4042 or dos@unc.edu.",
-  "hours": "Carolina Cupboard: Mon–Fri 9 am–5 pm. Bondurant Hall: Mon–Fri 7:30 am–5 pm. Bynum Hall: Mon–Fri 10 am–3 pm. The Landing (Kenan-Flagler): Mon–Fri 10 am–4 pm. Closed on university holidays and breaks.",
-  "address": "Carolina Cupboard: SASB North, room 1129, 450 Ridge Rd, Chapel Hill, NC",
-  "url": "https://dos.unc.edu/student-support/basicneeds/food-resources/",
-  "checked": "2027-01-01",
-  "_why": "Checked 2027-01-01: https://dos.unc.edu/student-support/basicneeds/food-resources/",
-  "_if": {
-   "hours": "Monday-Friday (hours vary over breaks and holidays) 9:00 A.M.-5:00 P.M.",
-   "address": "",
-   "phone": "(919) 966-4042",
-   "access": "Contact Number: 919-966-4042 Contact Email: dos@unc.edu",
-   "description": "Food Pantry for UNC-Chapel Hill Students, faculty, and staff; 6 locations across UNC-Chapel Hill campus; Visit https://dos.unc.edu/student-support/basicneeds/food-resources/ for individual pantry locations and times"
   }
  },
  "Heavenly Groceries|Chapel Hill": {
@@ -2022,7 +1901,8 @@
    "access": "Thursdays: 9am - 12pm. Bring ID.",
    "description": "Food",
    "notes": ""
-  }
+  },
+  "confirmed_by": "an ABC11 story from June 2026"
  },
  "Believers United for Progress (Community Kitchen)|Durham": {
   "description": "Free hot meals and food boxes at New Visions of Africa",
@@ -2352,7 +2232,8 @@
    "phone": "(919) 358-2048",
    "access": "All; Call first to confirm",
    "description": "Food pantry"
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Healing with CAARE|Durham": {
   "description": "Food pantry, with diapers",
@@ -2454,7 +2335,8 @@
    "phone": "(919) 395-7539",
    "access": "wednesday from 10am - 2pm. Requirements:",
    "description": "food bank"
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "NC Housing Search|Durham": {
   "address": "",
@@ -2517,7 +2399,8 @@
    "phone": "(919) 682-2523",
    "access": "All; Call first to confirm",
    "description": "Food Bank: Wednesday 9am-12pm"
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Salvation Army|Durham": {
   "description": "Free food pantry and clothes, with limited help with past-due rent and utility bills",
@@ -2628,7 +2511,8 @@
    "phone": "(919) 680-2927",
    "access": "Call for appointment",
    "description": "Food pantry"
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "St. Johns House of Refuge|Durham": {
   "notes": "This phone number belongs to Walltown Neighborhood Ministries, which runs a food pantry at 917 Onslow St on the last Thursday of the month, 11 am–1 pm. Call before going to Knox St.",
@@ -2805,7 +2689,8 @@
    "phone": "(919) 220-2896",
    "access": "Call for an appointment",
    "description": "Food pantry"
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Community Health Coalition|Durham": {
   "hours": "3rd Thu 1–3 pm",
@@ -2835,7 +2720,8 @@
    "phone": "(919) 489-3963",
    "access": "ID required",
    "description": "Food pantry"
-  }
+  },
+  "confirmed_by": "the Durham Skywriter and End Hunger Durham's list"
  },
  "Fisher Memorial United Holy Church|Durham": {
   "hours": "Wed noon–1 pm",
@@ -2847,7 +2733,8 @@
    "phone": "(919) 682-7416",
    "access": "",
    "description": "Food pantry"
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Durham Neighborhood Food Pantry (ICNA food relief)|Durham": {
   "name": "ICNA Relief Food Pantry",
@@ -2925,7 +2812,8 @@
    "phone": "(919) 682-6466",
    "access": "Drive thru, must fill out an application",
    "description": "Food pantry"
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "One Love Ministries|Durham": {
   "name": "One Love Christian Church",
@@ -2952,7 +2840,8 @@
    "phone": "(919) 698-3360",
    "access": "",
    "description": "Food pantry"
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Greater Refuge Temple|Durham": {
   "hours": "3rd Wed 10 am–noon",
@@ -2965,7 +2854,8 @@
    "phone": "(919) 608-7525",
    "access": "Tercer miercoles",
    "description": "Food pantry"
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Saving Grace United for Christ Church|Durham": {
   "description": "Food and clothing",
@@ -2980,7 +2870,8 @@
    "access": "",
    "description": "Food pantry",
    "notes": ""
-  }
+  },
+  "confirmed_by": "End Hunger Durham's list"
  },
  "Walltown Neighborhood Ministries|Durham": {
   "description": "Food, paper goods and cleaning supplies",
@@ -3005,7 +2896,7 @@
   "access": "",
   "notes": "In Rougemont, at the north end of Durham County.",
   "checked": "2027-01-01",
-  "_why": "Checked 2027-01-01: https://www.endhungerdurham.org/wp-content/uploads/2026/02/EHD-Pantry-Directory-English-02252026.pdf",
+  "_why": "Checked 2027-01-01: https://www.endhungerdurham.org/wp-content/uploads/2026/02/EHD-Pantry-Directory-English-02252026.pdf The pantry's own Facebook page (read in Chrome 2027-01-01) gives the same days and times, and a December 15, 2026 post confirms them.",
   "_if": {
    "hours": "1st and 3rd Saturdays, 9am-10am",
    "address": "105 Red Mountain Rd, Rougemont NC",

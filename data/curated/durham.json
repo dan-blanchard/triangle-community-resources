@@ -781,5 +781,24 @@
   "city": "Durham",
   "address": "412 E. Pilot St, Durham, NC 27707",
   "hours": "2nd & 4th Sat 10 am–12 pm"
+ },
+ {
+  "name": "BaggingIt4Kids – Saturday walk-up food table",
+  "city": "Durham",
+  "categories": [
+   "Food",
+   "Mutual Aid & Organizing"
+  ],
+  "org_type": "mutual_aid",
+  "description": "Free food table run by volunteers who rescue surplus groceries. Expect fresh fruit and vegetables, and usually bread, prepared food and canned goods.",
+  "address": "1925 Yearby Ave, Durham, NC 27705",
+  "url": "https://baggingit4kids.wixsite.com/baggingit4kids/food-distributions",
+  "phone": "",
+  "hours": "Every Saturday, about 9–11 am, year-round",
+  "access": "Fill a bag with what you like and need.",
+  "cost": "free",
+  "source_url": "https://baggingit4kids.wixsite.com/baggingit4kids/food-distributions",
+  "notes": "Food isn't portioned out in advance. Questions: baggingit4kids@gmail.com.",
+  "checked": "2027-01-01"
  }
 ]

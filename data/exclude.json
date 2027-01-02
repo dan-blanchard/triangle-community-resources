@@ -196,5 +196,45 @@
   "pattern": "^St\\.\\ Philip\\ Lutheran\\ Church$",
   "reason": "Volunteers pack bag lunches at the church and deliver them elsewhere; no meal is served there (st-philip.org/serving-opportunities/brown-bag-ministry)",
   "kind": "out_of_scope"
+ },
+ {
+  "pattern": "^Focus Church Food Pantry$",
+  "reason": "Probably closed: the church's own site (focus.church) no longer lists a Raleigh location, and Google Maps shows no church at the address. Still in the Wake County map.",
+  "kind": "probably_closed",
+  "checked": "2027-01-01"
+ },
+ {
+  "pattern": "^South Raleigh Inwood Care Pantry$",
+  "reason": "Probably closed: Inwood merged into Point Church, whose care page lists only its Cary pantry (https://pointchurch.com/care/), and Treasuring Christ Church now has the building. Still in the Wake County map.",
+  "kind": "probably_closed",
+  "checked": "2027-01-01"
+ },
+ {
+  "pattern": "^Care Pantry - Apex The Point Church$",
+  "reason": "Probably closed: Point Church's care page (https://pointchurch.com/care/) lists only its Cary pantry, and its partner Carolina Care Center publishes no other location. Still in the Wake County map.",
+  "kind": "probably_closed",
+  "checked": "2027-01-01"
+ },
+ {
+  "pattern": "^The Stone Chapel$",
+  "reason": "Probably closed: Wake Forest Christian Church now has the building, and its Community Care page lists no pantry there (it sends food to Tri-Area Ministry). Still in the Wake County map.",
+  "kind": "probably_closed",
+  "checked": "2027-01-01"
+ },
+ {
+  "pattern": "^Fayetteville St Elementary- #Durham EATS$",
+  "reason": "Probably ended: a 2025 campaign by BaggingIt4Kids, whose distributions page now lists only Saturdays at 1925 Yearby Ave and a Wednesday partnership (https://baggingit4kids.wixsite.com/baggingit4kids/food-distributions). That giveaway has its own listing. Still in Durham Open Data.",
+  "kind": "probably_closed",
+  "checked": "2027-01-01"
+ },
+ {
+  "pattern": "^The Nest - ",
+  "reason": "Wake Tech students only (https://www.waketech.edu/student-services/care-center/nest)",
+  "kind": "out_of_scope"
+ },
+ {
+  "pattern": "^Carolina Pantry Network$",
+  "reason": "UNC-Chapel Hill students, faculty and staff only (https://dos.unc.edu/student-support/basicneeds/food-resources/)",
+  "kind": "out_of_scope"
  }
 ]
