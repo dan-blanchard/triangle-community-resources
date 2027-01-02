@@ -327,13 +327,10 @@
    "https://www.durhamnc.gov/572/NCWorks-Career-Center": "2027-01-02",
    "https://www.durhamnc.gov/HEART": "2027-01-02",
    "https://www.harnett.org/dss/downloads/harnett-county-food-pantry-list-11-25.pdf": "2027-01-02",
-   "https://www.harnett.org/health/?btid=7&bid=2764": "2027-01-02",
    "https://www.hawriverbaptistchurch.org/": "2027-01-02",
    "https://www.immanueltemplechurch.com/service-times/": "2027-01-02",
    "https://www.med.unc.edu/shac/programs/dental-clinic/": "2027-01-02",
    "https://www.med.unc.edu/shac/programs/medical-clinic/": "2027-01-02",
-   "https://www.nchousingsearch.com/About.html": "2027-01-02",
-   "https://www.nchousingsearch.com/index.html": "2027-01-02",
    "https://www.raleighchurchofchrist.org/ministries/": "2027-01-02",
    "https://www.self-help.org/personal/services-support/financial-wellness/free-financial-coaching": "2027-01-02",
    "https://www.tablenc.org/request-food/": "2027-01-02"
@@ -1094,7 +1091,7 @@
   "Wake County Food Finder map": 255,
   "Web search": 350
  },
- "last_run": "2027-01-02T00:25:04-05:00",
+ "last_run": "2027-01-02T00:29:52-05:00",
  "last_total": 605,
  "moved_to": {}
 }
