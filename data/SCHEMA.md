@@ -58,3 +58,38 @@ checked: YYYY-MM-DD date the entry was last compared with its sources, all field
   you do that, including when you correct something. List what the sources don't back up in `unconfirmed`.
 confirmed_by (data/overrides.json only): whose list or story backs a scraped listing up when the program's own page doesn't,
   worded to follow "from": "End Hunger Durham's list". Never the list it was copied from.
+
+## Calendars (data/calendars.json)
+
+One entry per calendar the daily build reads:
+
+```json
+{
+ "url": "https://example.org/events/?ical=1",
+ "page": "https://example.org/events/",
+ "max_events": 30,
+ "ignore": "choir",
+ "listings": {
+  "Name|Town": [{"event": "Food Distribution", "like": "food", "times": ["2nd Sat 08:30-14:00"], "show": "food"}]
+ },
+ "_why": "Kept up by hand."
+}
+```
+
+url: an iCal feed the site's robots.txt allows. Not Google's.
+page: the calendar as people see it, for the review issue. Open it first: some redirect somewhere else.
+max_events (optional): how many events the feed stops at (30 for many WordPress sites). Dates past the end of a full feed
+  are unknown, so they aren't reported as taken off.
+ignore (optional): a pattern (regex, any case) for event titles, and phrases in descriptions, that sound like a closure and aren't.
+  Anything else that sounds like one is reported, and dates that day stay off the cards.
+listings: each listing the calendar covers, by the name on the site.
+event: the program's usual event title, in full.
+like: a broader pattern for titles that might be about the program. One that matches this but isn't `event` is reported, and its
+  day stays off the card: "Food Distribution CANCELLED", "Food distribution moved to the gym".
+times: every time that agrees with the listing's hours, as the calendar has it: "Sat 08:30-14:00", "2nd Sat 08:30-14:00" when
+  the listing names a week of the month, "Mon 11:30" with no end time, or "Mon" for all day. Any other time is treated like
+  an unusual title. When a time changes, fix the listing's hours and this together.
+show (optional): put the dates on the card as "Upcoming: ...", with this text after each ("" for none). Only for a calendar someone
+  keeps up. Events that repeat by themselves for years don't prove a program is running. Times are left off because
+  they often include setup. These replace dates typed into the listing's `upcoming`, which only show until the calendar
+  has listed the program once.

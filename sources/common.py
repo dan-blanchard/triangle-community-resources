@@ -5,11 +5,13 @@ import hashlib
 import math
 import re
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "data" / "cache"
+TZ = ZoneInfo("America/New_York")
 UA = "Mozilla/5.0 (compatible; TriangleCommunityResources/1.0; daily community resource directory)"
 
 CITIES = [

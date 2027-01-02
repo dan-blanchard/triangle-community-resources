@@ -1,0 +1,46 @@
+[
+ {
+  "url": "https://whiterockbaptistchurch.org/events/?ical=1",
+  "page": "https://whiterockbaptistchurch.org/events/",
+  "max_events": 30,
+  "ignore": "mentoring",
+  "listings": {
+   "White Rock Baptist Church|Durham": [
+    {"event": "COMMUNITY FOOD DISTRIBUTION", "like": "food (distribution|pantry|giveaway)", "times": ["2nd Sat 08:30-14:00"], "show": "food"},
+    {"event": "EMERGENCY ASSISTANCE - MS. PHYLLIS THOMAS-THORPE & COMMITTEE", "like": "emergency (financial )?assistance", "times": ["3rd Tue 08:30-11:00"], "show": "rent and utility help"}
+   ]
+  },
+  "_why": "Kept up. The food event also books the kitchen, so its times may include setup: the card shows the date and says to call for the time. Its mentoring group is often listed as suspended, which has nothing to do with these."
+ },
+ {
+  "url": "https://the-way.church/events.ics",
+  "page": "https://the-way.church/events",
+  "listings": {
+   "The Way Church|Garner": [
+    {"event": "Food Truck Distribution", "like": "food|giveaway", "times": ["Mon 08:00-09:00"], "show": ""}
+   ]
+  },
+  "_why": "Kept up, and the only place the dates are posted. The end time is a placeholder: the event says 8 am until the food is gone."
+ },
+ {
+  "url": "https://grace-cod.org/events/?ical=1",
+  "page": "https://grace-cod.org/events/",
+  "max_events": 30,
+  "listings": {
+   "Mom and Pop's Giving Closet|Durham": [
+    {"event": "Mom & Pops Food Pantry", "like": "pantry|mom (&|and) pop|giving closet", "times": ["Tue 16:00-18:00", "2nd Sat 09:00-12:00"]}
+   ]
+  },
+  "_why": "Repeats by itself and was last edited in August 2025, so a date here doesn't prove the pantry is open. Not shown on the card."
+ },
+ {
+  "url": "https://hillsboroughadventist.org/events/?ical=1",
+  "page": "https://hillsboroughadventist.org/events/",
+  "listings": {
+   "Hillsborough Seventh-day Adventist Church – Monthly Food Distribution|Hillsborough": [
+    {"event": "Food Distribution", "like": "food", "times": ["3rd Mon 11:30"]}
+   ]
+  },
+  "_why": "Repeats by itself until 2030 and was last edited in October 2025, so a date here doesn't prove it's running. Not shown on the card."
+ }
+]

@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["requests", "openpyxl", "jinja2", "pillow"]
+# dependencies = ["requests", "openpyxl", "jinja2", "pillow", "recurring-ical-events"]
 # ///
 """Build the Triangle community resources page.
 
@@ -26,7 +26,6 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlencode, urlparse
-from zoneinfo import ZoneInfo
 
 import requests
 from jinja2 import Environment, FileSystemLoader
@@ -35,16 +34,17 @@ from markupsafe import Markup, escape
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
-from sources import common, cws, curated, dcia, events, geocode, logos, opendata, orange_ext, pages  # noqa: E402
+from sources import calendars, common, cws, curated, dcia, events, geocode, logos, opendata, orange_ext, pages  # noqa: E402
 
 SOURCES = [curated, dcia, cws, orange_ext, opendata.durham, opendata.wake, opendata.chatham]  # curated first: it wins when merging duplicates
-TZ = ZoneInfo("America/New_York")
+TZ = common.TZ
 STATE = ROOT / "data" / "state.json"
 EXCLUDE = ROOT / "data" / "exclude.json"
 ALIASES = ROOT / "data" / "aliases.json"
 LGBTQ = ROOT / "data" / "lgbtq_affirming.json"
 OVERRIDES = ROOT / "data" / "overrides.json"
 EVIDENCE = ROOT / "data" / "evidence.json"
+CALENDARS = ROOT / "data" / "calendars.json"
 SITE = ROOT / "site"
 
 ORG_TYPE_LABEL = {
@@ -413,7 +413,7 @@ def check_pages(entries: list[dict], state: dict, today: dt.date, review: Review
 
     def lasted(kind: str, key: str, days: int = WAIT_DAYS) -> bool:
         first = since[kind].get(key)
-        return bool(first) and (today - dt.date.fromisoformat(first)).days >= days
+        return bool(first) and events.days_since(first, today) >= days
 
     if live:
         # Only reported on a day we saw it gone, so one miss followed by days we couldn't read the page isn't enough.
@@ -451,6 +451,42 @@ def check_pages(entries: list[dict], state: dict, today: dt.date, review: Review
             e["link_warning"] = ""
         if u in fallback:
             e["url"] = fallback[u]
+
+
+# ---------- programs' calendars ----------
+def check_calendars(entries: list[dict], state: dict, today: dt.date, review: Review, live: bool = True) -> None:
+    """Put the dates on programs' calendars in `upcoming`, and list closures and changes for review.
+
+    live=False, or a calendar we can't read, repeats what we last saw. Until we've read one, a card keeps
+    the dates typed into its entry, apart from any the calendar rules out."""
+    cals = json.loads(CALENDARS.read_text())
+    by_key = {f"{e['name']}|{e['city']}": e for e in entries}
+    feeds = calendars.fetch_all(cals, today) if live else {}
+    old, state["calendars"] = state.get("calendars", {}), {}
+    for cal in cals:
+        saved = old.get(cal["url"], {})
+        if cal["url"] in feeds:
+            saved = calendars.compare(cal, saved, feeds[cal["url"]], today)
+        elif live:
+            saved = {**saved, "failing_since": saved.get("failing_since", today.isoformat())}
+        state["calendars"][cal["url"]] = saved
+
+        here = [by_key[k] for k in cal["listings"] if k in by_key]
+        for k in cal["listings"].keys() - by_key.keys():
+            review.add("Calendars that match no listing (renamed or gone; fix data/calendars.json)", k)
+        if not here:
+            continue
+        whole = (_label(here[0]) + (f" and {len(here) - 1} more" if here[1:] else ""), next(filter(is_urgent, here), here[0]))
+        failing = saved.get("failing_since")
+        if failing and events.days_since(failing, today) >= WAIT_DAYS:
+            review.add("Calendars we can't read (find where it went, then fix data/calendars.json)", f"{whole[0]}: {cal['url']}", whole[1])
+        if "programs" in saved:
+            for e in here:
+                e["upcoming"] = calendars.upcoming(cal, saved, f"{e['name']}|{e['city']}", e.get("upcoming") or [])
+        for section, listing, what, last_day in saved.get("found", []):
+            if (listing is None or listing in by_key) and (last_day is None or last_day >= today.isoformat()):
+                label, e = (_label(by_key[listing]), by_key[listing]) if listing else whole
+                review.add(section, f"{label}: {what}. {cal['page']}", e)
 
 
 # ---------- what we couldn't confirm ----------
@@ -691,7 +727,7 @@ def render(entries: list[dict], meta: dict) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--no-links", action="store_true", help="skip link checking")
+    ap.add_argument("--no-links", action="store_true", help="skip link and calendar checking")
     ap.add_argument("--force", action="store_true", help="publish even if the resource count dropped sharply")
     ap.add_argument("--no-logos", action="store_true", help="don't fetch new logos (use cached ones)")
     args = ap.parse_args()
@@ -744,6 +780,8 @@ def main() -> int:
         no_single_place = e["city"] == "Triangle-wide"
         e["region_wide"] = e.get("region_wide") is True and not no_single_place  # the flag is for town listings
         e["serves_region"] = e["region_wide"] or no_single_place
+
+    check_calendars(entries, state, now.date(), review, live=not args.no_links)
 
     # Event dates: show the ones still to come. Prose that promises a date already past can't be
     # fixed automatically, so it goes on the review list.

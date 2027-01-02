@@ -7,6 +7,15 @@ import re
 
 SHOW_NEXT = 4  # upcoming dates shown per listing
 
+
+def when(day: dt.date) -> str:
+    return f"{day:%a %b} {day.day}, {day.year}"
+
+
+def days_since(iso: str, today: dt.date) -> int:
+    return (today - dt.date.fromisoformat(iso)).days
+
+
 _MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_abbr) if m} | {"spr": 5, "sum": 8, "fal": 11}  # not winter: it spans two years
 _MONTH = (r"(?P<month>Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|"
           r"Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?|[Ss]pring|[Ss]ummer|[Ff]all)\b\.?")
@@ -37,8 +46,8 @@ def add_upcoming(e: dict, today: dt.date) -> bool:
     if ahead:
         parts = []
         for x in ahead[:SHOW_NEXT]:
-            when = dt.date.fromisoformat(x["date"]).strftime("%a %b %-d, %Y")
-            parts.append(f"{when} ({x['text']})" if x.get("text") else when)
+            day = when(dt.date.fromisoformat(x["date"]))
+            parts.append(f"{day} ({x['text']})" if x.get("text") else day)
         e["notes"] = f"Upcoming: {'; '.join(parts)}. {e.get('notes') or ''}".strip()
     return bool(events) and not ahead
 
@@ -51,7 +60,7 @@ LOOK_AGAIN_DAYS = 21
 
 def look_again(e: dict, today: dt.date) -> list[str]:
     """Sentences saying something wasn't out yet, once the entry was last checked a few weeks ago."""
-    if e.get("checked") and (today - dt.date.fromisoformat(e["checked"])).days < LOOK_AGAIN_DAYS:
+    if e.get("checked") and days_since(e["checked"], today) < LOOK_AGAIN_DAYS:
         return []
     return [s.strip() for f in ("description", "hours", "access", "notes")
             for s in _SENTENCE.split(e.get(f) or "") if _NOT_YET.search(s)]
