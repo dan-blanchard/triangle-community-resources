@@ -91,5 +91,5 @@ times: every time that agrees with the listing's hours, as the calendar has it: 
   an unusual title. When a time changes, fix the listing's hours and this together.
 show (optional): put the dates on the card as "Upcoming: ...", with this text after each ("" for none). Only for a calendar someone
   keeps up. Events that repeat by themselves for years don't prove a program is running. Times are left off because
-  they often include setup. These replace dates typed into the listing's `upcoming`, which only show until the calendar has been read
-  once.
+  they often include setup. These replace dates typed into the listing's `upcoming`, which only show until the calendar
+  has listed the program once.

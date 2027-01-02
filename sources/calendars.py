@@ -59,11 +59,18 @@ class Event:
     def days(self) -> set[dt.date]:
         return {self.day + dt.timedelta(days=n) for n in range((self.last - self.day).days + 1)}
 
+    def about(self, p: dict) -> bool:
+        return self.title.casefold() == p["event"].casefold() or bool(re.search(p["like"], self.title, re.I))
+
+    def rules_out(self, p: dict, ignore: re.Pattern) -> bool:
+        """Does it say "no food distribution today", even if it's an entry for something else, like a holiday?"""
+        return self.says(re.compile(rf"\bno (?:\w+ )?(?:{p['like']})", re.I), ignore)
+
     def as_usual(self, p: dict, ignore: re.Pattern) -> bool:
         """Is this the program's normal event? "2nd Sat 08:30-14:00" in `times` also means the right week."""
         nth = ("1st", "2nd", "3rd", "4th", "5th")[(self.day.day - 1) // 7]
         return (self.title.casefold() == p["event"].casefold() and (self.time in p["times"] or f"{nth} {self.time}" in p["times"])
-                and not self.trouble(ignore) and not re.search(rf"\bno (?:\w+ )?(?:{p['like']})", ignore.sub("", self.text), re.I))
+                and not self.trouble(ignore) and not self.rules_out(p, ignore))
 
 
 @dataclass
@@ -137,10 +144,6 @@ def read(ics: bytes, today: dt.date, max_events: int | None = None) -> Feed | No
     return Feed(sorted(events, key=lambda ev: (ev.day, ev.time)), max(_local(e.start).date() for e in everything) if full else None)
 
 
-def _about(p: dict, ev: Event) -> bool:
-    return ev.title.casefold() == p["event"].casefold() or bool(re.search(p["like"], ev.title, re.I))
-
-
 def compare(cal: dict, old: dict, feed: Feed, today: dt.date) -> dict:
     """What to remember about a calendar: each program's days, and what a person should look at.
 
@@ -148,7 +151,7 @@ def compare(cal: dict, old: dict, feed: Feed, today: dt.date) -> dict:
     ignore = re.compile(cal.get("ignore", r"(?!)"), re.I)  # by default, matches nothing
     events = [ev for ev in feed.events if not ignore.search(ev.title)]
     everyone = [p for listed in cal["listings"].values() for p in listed]
-    trouble = [ev for ev in events if ev.trouble(ignore) and not any(_about(p, ev) for p in everyone)]
+    trouble = [ev for ev in events if ev.trouble(ignore) and not any(ev.about(p) for p in everyone)]
     closed = {day for ev in events if ev in trouble or ev.says(_ALL, ignore) for day in ev.days()}
     found = [[CLOSED, None, str(ev), ev.last.isoformat()] for ev in trouble]
     programs = {}
@@ -156,7 +159,7 @@ def compare(cal: dict, old: dict, feed: Feed, today: dt.date) -> dict:
         programs[listing] = {}
         for p in listed:
             was = old.get("programs", {}).get(listing, {}).get(p["event"], {})
-            mine = [(ev, ev.as_usual(p, ignore)) for ev in events if _about(p, ev)]
+            mine = [(ev, ev.as_usual(p, ignore)) for ev in events if ev.about(p) or ev.rules_out(p, ignore)]
             programs[listing][p["event"]], notes = _program(p, was, mine, closed, feed.until, today)
             found += [[section, listing, what, day] for section, what, day in notes]
     return {"programs": programs, "found": found}
@@ -187,17 +190,20 @@ def _program(p: dict, was: dict, mine: list[tuple[Event, bool]], closed: set[dt.
     if gone:
         notes.append((GONE, f"{p['event']} on " + "; ".join(when(d) for d in sorted(gone)), max(gone).isoformat()))
 
-    quiet = None if mine else was.get("quiet_since") or today.isoformat()
+    listed = any(ev.about(p) for ev, _ in mine)
+    quiet = None if listed else was.get("quiet_since") or today.isoformat()
     if quiet and days_since(quiet, today) >= QUIET_DAYS:
         notes.append((QUIET, f"no {p['event']} listed since {when(dt.date.fromisoformat(quiet))}", None))
-    return {"days": days, "quiet_since": quiet, "seen": bool(mine) or was.get("seen", False)}, notes
+    return {"days": days, "not_on": sorted(d.isoformat() for d in not_on), "quiet_since": quiet, "seen": listed or was.get("seen", False)}, notes
 
 
-def upcoming(cal: dict, saved: dict, listing: str) -> list[dict] | None:
-    """The dates for a listing's card. None to leave it alone: its calendar isn't one we show (no `show`), or has
-    never listed the program."""
+def upcoming(cal: dict, saved: dict, listing: str, typed: list[dict]) -> list[dict]:
+    """The dates for a listing's card: the calendar's if it's one we show (`show`) and it has ever listed the program,
+    else the ones typed into the entry, without any the calendar rules out."""
     programs = saved["programs"].get(listing, {})
     shown = [(p["show"], programs[p["event"]]) for p in cal["listings"][listing] if "show" in p and p["event"] in programs]
-    if not any(seen["seen"] for _, seen in shown):
-        return None
-    return [{"date": day, "text": text} for text, seen in shown for day, status in seen["days"].items() if status == "on"]
+    if any(seen["seen"] for _, seen in shown):
+        return [{"date": day, "text": text} for text, seen in shown for day, status in seen["days"].items() if status == "on"]
+    # A typed date doesn't say which program it's for, so one that's off takes it down: better a missing date than a wrong one.
+    not_on = {day for seen in programs.values() for day in seen["not_on"]}
+    return [x for x in typed if x["date"] not in not_on]

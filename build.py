@@ -458,7 +458,7 @@ def check_calendars(entries: list[dict], state: dict, today: dt.date, review: Re
     """Put the dates on programs' calendars in `upcoming`, and list closures and changes for review.
 
     live=False, or a calendar we can't read, repeats what we last saw. Until we've read one, a card keeps
-    the dates typed into its entry."""
+    the dates typed into its entry, apart from any the calendar rules out."""
     cals = json.loads(CALENDARS.read_text())
     by_key = {f"{e['name']}|{e['city']}": e for e in entries}
     feeds = calendars.fetch_all(cals, today) if live else {}
@@ -482,9 +482,7 @@ def check_calendars(entries: list[dict], state: dict, today: dt.date, review: Re
             review.add("Calendars we can't read (find where it went, then fix data/calendars.json)", f"{whole[0]}: {cal['url']}", whole[1])
         if "programs" in saved:
             for e in here:
-                dates = calendars.upcoming(cal, saved, f"{e['name']}|{e['city']}")
-                if dates is not None:
-                    e["upcoming"] = dates
+                e["upcoming"] = calendars.upcoming(cal, saved, f"{e['name']}|{e['city']}", e.get("upcoming") or [])
         for section, listing, what, last_day in saved.get("found", []):
             if (listing is None or listing in by_key) and (last_day is None or last_day >= today.isoformat()):
                 label, e = (_label(by_key[listing]), by_key[listing]) if listing else whole

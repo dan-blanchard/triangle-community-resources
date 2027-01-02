@@ -95,6 +95,11 @@ def test_anything_unusual_is_reported_and_kept_off_the_card(cal, event):
     assert cal.dates == ["01-25"] and list(cal.review) == [calendars.ODD]
 
 
+def test_ruled_out_by_an_entry_for_something_else(cal):
+    cal.check(0, food("11"), food("25"), ("20270111", "20270112", "Holiday", "DESCRIPTION:No food giveaway today"))
+    assert cal.dates == ["01-25"] and list(cal.review) == [calendars.ODD]
+
+
 def test_cancelled_by_a_second_event_over_several_days(cal):
     cal.check(0, food("11"), food("25"), ("20270108", "20270115", "No food giveaway"))
     assert cal.dates == ["01-25"] and list(cal.review) == [calendars.ODD]
@@ -217,6 +222,13 @@ def test_typed_dates_are_used_until_the_calendar_has_been_read(cal):
     typed = [{"date": "2027-01-11"}, {"date": "2027-01-25"}]
     assert cal.check(0, readable=False, upcoming=typed).dates == ["01-11", "01-25"]
     assert cal.check(1, food("11", "Food giveaway cancelled"), food("25"), upcoming=typed).dates == ["01-25"]
+
+
+@pytest.mark.parametrize("event", [("20270111", "20270112", "Church closed"), ("20270111", "20270112", "Holiday", "DESCRIPTION:No food giveaway today")])
+def test_typed_dates_the_calendar_rules_out(cal, event):
+    typed = [{"date": "2027-01-11"}, {"date": "2027-01-25"}]
+    assert cal.check(0, event, upcoming=typed).dates == ["01-25"] and len(cal.review) == 1
+    assert cal.check(1, readable=False, upcoming=typed).dates == ["01-25"]
 
 
 def test_typed_dates_dont_come_back_once_the_calendars_dates_have_passed(cal):
