@@ -503,7 +503,7 @@ _SOCIAL = {"facebook": "https://www.facebook.com/", "fb": "https://www.facebook.
            "threads": "https://www.threads.net/@", "bluesky": "https://bsky.app/profile/"}
 
 
-_PHONE_RE = re.compile(r"(?<!\d)(?:1[\s.-])?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}(?!\d)|^\d{3}$")
+_PHONE_RE = re.compile(r"(?<!\d)(?:1[\s.-]?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}(?!\d)|^\d{3}$")
 
 
 def phone_links(text: str) -> Markup:

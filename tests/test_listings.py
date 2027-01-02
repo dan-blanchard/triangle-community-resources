@@ -95,6 +95,7 @@ def test_card_source_names_whose_list_confirmed_it():
     ("24/7 crisis line: 919-555-0100", ["+19195550100"]),
     ("919-555-0100 or 919-555-0101", ["+19195550100", "+19195550101"]),
     ("Call the front desk", []),
+    ("+19195551234", ["+19195551234"]),
 ])
 def test_call_links(text, links):
     html = build.phone_links(text)
