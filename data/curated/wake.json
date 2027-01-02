@@ -144,22 +144,23 @@
   "checked": "2026-11-10"
  },
  {
-  "name": "Wake County Drop-In Overnight Shelter (Second Street Place / temporary Bramer Dr site)",
+  "name": "Second Street Place – Wake County Drop-In Overnight Shelter",
   "city": "Raleigh",
   "categories": [
    "Housing & Shelter"
   ],
   "org_type": "public",
-  "description": "Wake County's low-barrier emergency shelter for men and women. No referral is needed for emergency access, and it doesn't require sobriety or background checks.",
-  "address": "3211 Bramer Dr, Raleigh, NC 27604",
-  "url": "https://www.wake.gov/departments-government/housing-affordability-community-revitalization/find-services/second-street-place",
+  "description": "Wake County's low-barrier emergency shelter for single men and women, open every night of the year. You don't need a referral. It moved back here from its temporary site on Bramer Dr in December 2026.",
+  "address": "5010 Second St, Raleigh, NC 27609",
+  "url": "https://wakenc507.org/",
   "phone": "",
-  "hours": "Temporary site: 7 pm–7 am (overnight intake 6–8 pm)",
-  "access": "Walk-in; adults experiencing homelessness",
+  "hours": "Every night, 7 pm–7 am. Check-in is at 7 pm.",
+  "access": "Walk in. Beds are first come, first served. Single adults only: families with children can go to the Salvation Army, 1863 Capital Blvd, from 5 pm.",
   "cost": "free",
-  "source_url": "https://www.wake.gov/departments-government/housing-affordability-community-revitalization/find-services/second-street-place",
-  "notes": "Second Street Place (5010 Second St, Raleigh 27609, normally 24/7) closed for renovation in April 2026, and we haven't seen an announcement that it's open again. Until then, the Women's Center runs the drop-in shelter at 3211 Bramer Dr (hours are from wcwc.org/gethelp). Call 211 to check which site is open.",
-  "checked": "2026-11-10"
+  "source_url": "https://wakenc507.org/whiteflag/",
+  "notes": "GoRaleigh buses 2, 14 and 23L. Some lists give the address as 5020 Second St, and some pages still send people to 3211 Bramer Dr, which now takes women only. In severe weather, \"White Flag\" nights add beds from 5 pm to 7 am: Healing Transitions for men (1251 Goode St) and for women (3304 Glen Royal Rd), the Women's Center for women (3211 Bramer Dr), and the Salvation Army for families with children. Call (919) 856-6565 for a recording that says whether White Flag is on and which shelters are open.",
+  "checked": "2027-01-01",
+  "formerly": "Wake County Drop-In Overnight Shelter (Second Street Place / temporary Bramer Dr site)|Raleigh"
  },
  {
   "name": "South Wilmington Street Center (men's shelter)",
