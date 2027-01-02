@@ -70,6 +70,19 @@ def test_recorded_quotes():
         assert facts and all(x["url"].startswith("http") and x["quote"].strip() for x in facts), key
 
 
+def test_calendars():
+    for cal in json.loads(build.CALENDARS.read_text()):
+        assert set(cal) <= {"url", "page", "max_events", "ignore", "listings", "_why"} and cal["_why"] and cal["listings"], cal["url"]
+        assert cal["url"].startswith("https://") and cal["page"].startswith("https://"), cal["url"]
+        assert not cal["url"].startswith("https://calendar.google.com/"), "Google blocks bots from these"
+        for listing, programs in cal["listings"].items():
+            assert listing.rsplit("|", 1)[-1] in common.CITIES, listing
+            for p in programs:
+                assert set(p) <= {"event", "like", "times", "show"}, listing
+                assert re.search(p["like"], p["event"], re.I), f"{listing}: `like` should match `event`"
+                assert p["times"] and all(re.fullmatch(r"((1st|2nd|3rd|4th|5th) )?(Mon|Tue|Wed|Thu|Fri|Sat|Sun)( \d\d:\d\d(-\d\d:\d\d)?)?", t) for t in p["times"]), listing
+
+
 def test_exclusions():
     for r in json.loads(build.EXCLUDE.read_text()):
         re.compile(r["pattern"])

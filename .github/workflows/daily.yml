@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # the newest commit, with what the build before this one saved
 
       - uses: astral-sh/setup-uv@v6
 
@@ -73,8 +75,19 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/state.json data/geocache.json data/logos.json data/logos
-          git diff --cached --quiet || git commit -m "Daily rebuild $(date -u +%F)" && git push
+          files="data/state.json data/geocache.json data/logos.json data/logos"
+          git add $files
+          git diff --cached --quiet && exit 0
+          git commit -m "Daily rebuild $(date -u +%F)"
+          # Something may have been merged while this ran. A file it changed stays as merged, and the next build catches up.
+          git fetch origin "$GITHUB_REF_NAME"
+          theirs=$(git diff --name-only --no-renames HEAD~1 FETCH_HEAD -- $files)
+          if [ -n "$theirs" ]; then
+            git restore --source=FETCH_HEAD --staged --worktree -- $theirs
+            git commit --amend --no-edit --allow-empty
+          fi
+          git rebase FETCH_HEAD
+          git push
 
       - uses: actions/upload-pages-artifact@v3
         with:

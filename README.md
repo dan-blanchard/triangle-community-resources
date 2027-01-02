@@ -35,7 +35,13 @@ are A–Z. Region-wide services with no single location are listed once, in thei
    right away. Facebook, Instagram, Google Docs and similar sites can't be tested, and a page that
    refuses automated requests, shows a bot check or has no text to read counts as "couldn't read",
    never as fine.
-4. **Renders** `site/index.html` (works without JavaScript, prints cleanly, and follows the
+4. **Reads programs' calendars** (`sources/calendars.py`, listed in `data/calendars.json`): puts the
+   next dates on the card, and reports closures, cancellations, changed times and dates that
+   were taken off. A date goes on a card only if the calendar is kept up by hand, the event has its
+   usual title and time, and nothing that day looks closed or cancelled. An event missing from a calendar never hides
+   or changes a listing, because many programs run for years without updating theirs. Google's iCal
+   feeds aren't read, because Google blocks bots from them.
+5. **Renders** `site/index.html` (works without JavaScript, prints cleanly, and follows the
    reader's light or dark device setting) plus `site/resources.csv` and `site/resources.json`,
    then deploys to GitHub Pages.
 
@@ -50,6 +56,7 @@ and the previous page stays up.
 | Add or fix a mutual-aid / sharing resource | `data/curated/*.json` (schema in `data/SCHEMA.md`); set `checked` to today |
 | Hide something | add a rule to `data/exclude.json`: `pattern` (regex on the name), `reason`, and `kind` (below) |
 | Merge a duplicate or fix a misspelled name | add `"source spelling": "Canonical Name"` to `data/aliases.json` |
+| Have the build read a program's calendar | `data/calendars.json` (format in `data/SCHEMA.md`) |
 | Change the page design | `templates/index.html.j2` |
 
 Pushing any of these to `main` triggers a rebuild right away.
@@ -63,7 +70,7 @@ Pushing any of these to `main` triggers a rebuild right away.
   that have gone from the page they came from, unreadable pages on listings nobody has checked in
   90 days, "isn't posted yet" notes worth looking at again, corrections whose source has
   changed or that no longer match a listing, text that still presents a past date as
-  upcoming, duplicate merges whose source spelling
+  upcoming, closures and changes on programs' calendars, duplicate merges whose source spelling
   disappeared, and listings new in the last 7 days that look like something removed on purpose
   or share a phone/address with an existing listing. The issue gets a comment when the list
   changes and closes itself when it's empty. Crisis lines, domestic violence programs and shelters
