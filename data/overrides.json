@@ -1163,5 +1163,18 @@
   "url": "https://www.raleighrescue.org/",
   "notes": "No pets at either location: the men's downtown campus here, or The Garden, 1820 Uplift Ave, Knightdale.",
   "_why": "Pet policy and locations from the mission's staff by email, 2026-12-30. Source has no website."
+ },
+ "Entry Point Durham|Durham": {
+  "address": "Durham Human Services Building, 414 E. Main St., 1st floor, across from Lobby 9, Durham, NC 27701",
+  "hours": "In person Mon–Fri 8 am–5 pm. Phone Mon–Fri 8 am–8 pm (until 9 pm on White Flag nights).",
+  "access": "Call (984) 287-8313 or go in person. You have to go through Entry Point to get into the Urban Ministries of Durham or Families Moving Forward shelters, except on White Flag nights (see the note). If you're fleeing violence, call Durham Crisis Response Center at (919) 403-6562 instead.",
+  "notes": "The city lists weekday phone hours only, but some older pages say the line is also answered on weekends from about 4 to 8 pm, so try it. When Entry Point is closed, call Durham's 911 center at its non-emergency number, (919) 560-4600, to ask about shelter. White Flag nights are called from November 1 to February 28 when it's 32°F or below, or 35°F or below with rain or snow. On those nights adults can walk in to Urban Ministries of Durham, 410 Liberty St, after 8 pm, and anyone can walk in to Durham Rescue Mission after 5 pm (1201 E. Main St and 507 E. Knox St, (919) 688-9641). HEART may be able to drive you there. To see whether tonight is a White Flag night, go to durhamnc.gov/5489 or call Entry Point.",
+  "_why": "Lobby, hours and White Flag walk-ins are from the city: https://www.durhamnc.gov/4990/Entry-Point and https://www.durhamnc.gov/5489/Durham-Winter-Shelters (read in Chrome 2027-01-01). Weekend phone hours are only on older pages: the food finder (4:30-8 pm) and Families Moving Forward (4-8 pm)",
+  "_if": {
+   "hours": "",
+   "address": "Admin office: 414 E. Main Street\nLobby 27 (2nd Floor) Monday-Friday\n8am to 5pm; Saturday-Sunday\n4:30pm to 8:00 pm (phone only)",
+   "phone": "(984) 287-8313",
+   "access": ""
+  }
  }
 }
