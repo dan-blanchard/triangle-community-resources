@@ -149,7 +149,7 @@
  },
  "St Thomas Moore Church|Chapel Hill": {
   "cost": "free",
-  "_why": "Cost checked 2026-11-10: https://5520.sites.ecatholic.com/financial-assistance-ministry Checked 2026-11-10: The parish's Financial Assistance Ministry page says it helps Chapel Hill/Carrboro residents with a utility disconnect notice once every 12 months, and 'We do not provide rental assistance.' The ministry line is 919-942-6216, Monday 8:30–11:30am. 919-942-1040 is the parish office. stmchapelhill.org returns 403. I read the ministry page through search results because a direct fetch also returned 403. https://5520.sites.ecatholic.com/financial-assistance-ministry Checked 2026-11-11: scope note.",
+  "_why": "Cost checked 2026-11-10: https://5520.sites.ecatholic.com/financial-assistance-ministry Checked 2026-11-10: The parish's Financial Assistance Ministry page says it helps Chapel Hill/Carrboro residents with a utility disconnect notice once every 12 months, and 'We do not provide rental assistance.' The ministry line is 919-942-6216, Monday 8:30–11:30am. 919-942-1040 is the parish office. stmchapelhill.org returns 403. I read the ministry page through search results because a direct fetch also returned 403. https://5520.sites.ecatholic.com/financial-assistance-ministry Checked 2026-11-11: scope note. Checked 2027-01-01 on the same page: closed, reopens Monday, January 4, 2027; also helps parishioners, with no disconnect notice mentioned.",
   "_if": {
    "description": "Rental assistance",
    "address": "",
@@ -158,13 +158,13 @@
    "access": ""
   },
   "name": "St. Thomas More Catholic Church – Financial Assistance Ministry",
-  "description": "Help paying a utility bill for Chapel Hill and Carrboro residents who have a disconnect notice, once every 12 months. Does not provide rental assistance.",
+  "description": "Help paying a utility bill for St. Thomas More parishioners, and for Chapel Hill and Carrboro residents who have a disconnect notice. Does not provide rental assistance.",
   "address": "940 Carmichael St, Chapel Hill, NC 27514",
   "phone": "(919) 942-6216",
   "url": "https://5520.sites.ecatholic.com/financial-assistance-ministry",
   "hours": "Mondays 8:30–11:30am (phone only)",
   "access": "Call Monday mornings 8:30–11:30am and leave a message; messages left at other times are not returned. No walk-ins or email requests.",
-  "notes": "Helps with utility bills only (not rent), once every 12 months; parishioners get priority."
+  "notes": "Closed until Monday, January 4, 2027. Help is limited to once every 12 months per household; parishioners get priority."
  },
  "Self-Help|Durham": {
   "cost": "some_free",
@@ -581,9 +581,9 @@
   },
   "address": "St. Luke's Episcopal Church, 1737 Hillandale Rd, Durham NC 27705",
   "phone": "(919) 282-6175",
-  "hours": "1st, 2nd & 5th Sat 8:30 am (10:30 am in winter months)",
+  "hours": "1st, 2nd & 5th Sat 8:30 am (10:30 am in winter months). No food distribution through January 31, 2027.",
   "access": "Tickets handed out around 7 am for the 8:30 am start.",
-  "_why": "Checked 2026-11-10: Food Shuttle's 2026 guides (Mar and Jul 2026 updates) both list the distribution at St. Luke's Episcopal, 1st/2nd/5th Sat 8:30am, phone 919-282-6175. https://foodshuttle.org/Find%20Food/August-2026-Food-Resources-Guide.pdf"
+  "_why": "Checked 2026-11-10: Food Shuttle's 2026 guides (Mar and Jul 2026 updates) both list the distribution at St. Luke's Episcopal, 1st/2nd/5th Sat 8:30am, phone 919-282-6175. https://foodshuttle.org/Find%20Food/August-2026-Food-Resources-Guide.pdf Checked 2027-01-01: the church's Facebook page (https://www.facebook.com/ElBuenPastorDurham/) says the 01/02/2027 distribution is canceled; \"No January distribution\" in https://foodshuttle.org/Find%20Food/2026%20Holiday%20Food%20Resources%20Guide_Lynette%20DuCharme.pdf"
  },
  "Mt Bethel United Methodist Church (Fish & Loaves)|Durham": {
   "_if": {
@@ -762,11 +762,27 @@
   "phone": "(919) 867-4446",
   "org_type": "faith_based",
   "description": "Mobile food pantry run by Raleigh Dream Center: free groceries handed out at this neighborhood stop.",
-  "notes": "Raleigh Dream Center's current stop list (Nov 2026) doesn't include this stop, so it may have ended. Call (919) 867-4446 before going.",
+  "notes": "The calendar calls this stop Hunt's Mobile Home Park. Run by Raleigh Dream Center, a Christian ministry. Groceries are free. Volunteers may offer to pray with you or talk about faith, but nothing we found says you have to take part. Dates can change, so check the calendar on its website or call (919) 867-4446 before going.",
   "_if": {
-   "phone": "(919) 876-4446"
+   "hours": "2nd & 4th Thursdays, 10:45 am - 12 noon"
   },
-  "_why": "Checked 2026-11-10 against https://raleighdreamcenter.org/resources/: the feed's 876-4446 is a typo for RDC's 867-4446; schedule per RDC's own stop list."
+  "_why": "Checked 2026-11-10 against https://raleighdreamcenter.org/resources/: the feed's 876-4446 is a typo for RDC's 867-4446. Checked 2027-01-01: that page leaves this stop out, but the calendar on https://raleighdreamcenter.org/mobilefoodpantry/ has it on the dates in `upcoming`, 11:30 am–12:30 pm.",
+  "hours": "About every other Thursday, 11:30 am–12:30 pm",
+  "url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "upcoming": [
+   {
+    "date": "2027-01-14"
+   },
+   {
+    "date": "2027-02-04"
+   },
+   {
+    "date": "2027-02-18"
+   },
+   {
+    "date": "2027-03-04"
+   }
+  ]
  },
  "Casa De Luna Apartments|Raleigh": {
   "name": "Casa De Luna Apartments – Raleigh Dream Center mobile pantry",
@@ -819,11 +835,27 @@
   "phone": "(919) 867-4446",
   "org_type": "faith_based",
   "description": "Mobile food pantry run by Raleigh Dream Center: free groceries handed out at this neighborhood stop.",
-  "notes": "Raleigh Dream Center's current stop list (Nov 2026) doesn't include this stop, so it may have ended. Call (919) 867-4446 before going.",
+  "notes": "Run by Raleigh Dream Center, a Christian ministry. Groceries are free. Volunteers may offer to pray with you or talk about faith, but nothing we found says you have to take part. Dates can change, so check the calendar on its website or call (919) 867-4446 before going.",
   "_if": {
-   "phone": "(919) 876-4446"
+   "hours": "2nd & 4th Wednesdays, 10:45 am - 12:30 pm"
   },
-  "_why": "Checked 2026-11-10 against https://raleighdreamcenter.org/resources/: the feed's 876-4446 is a typo for RDC's 867-4446; schedule per RDC's own stop list."
+  "_why": "Checked 2026-11-10 against https://raleighdreamcenter.org/resources/: the feed's 876-4446 is a typo for RDC's 867-4446. Checked 2027-01-01: that page leaves this stop out, but the calendar on https://raleighdreamcenter.org/mobilefoodpantry/ has it on the dates in `upcoming`, 11:30 am–12:30 pm.",
+  "hours": "About every other Wednesday, 11:30 am–12:30 pm",
+  "url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "upcoming": [
+   {
+    "date": "2027-01-06"
+   },
+   {
+    "date": "2027-01-20"
+   },
+   {
+    "date": "2027-02-10"
+   },
+   {
+    "date": "2027-02-24"
+   }
+  ]
  },
  "New Hope Village 1|Wake Forest": {
   "name": "New Hope Village 1 – Raleigh Dream Center mobile pantry",
@@ -933,11 +965,29 @@
   "phone": "(919) 867-4446",
   "org_type": "faith_based",
   "description": "Mobile food pantry run by Raleigh Dream Center: free groceries handed out at this neighborhood stop.",
-  "notes": "Raleigh Dream Center's current stop list (Nov 2026) doesn't include this stop, so it may have ended. Call (919) 867-4446 before going.",
+  "notes": "Run by Raleigh Dream Center, a Christian ministry. Groceries are free. Volunteers may offer to pray with you or talk about faith, but nothing we found says you have to take part. Dates can change, so check the calendar on its website or call (919) 867-4446 before going.",
   "_if": {
-   "phone": "(919) 876-4446"
+   "hours": "1st & 3rd Wednesdays, 10:45 am - 12:30 pm",
+   "address": "1328 Steinbech Dr., Raleigh, NC 27609"
   },
-  "_why": "Checked 2026-11-10 against https://raleighdreamcenter.org/resources/: the feed's 876-4446 is a typo for RDC's 867-4446; schedule per RDC's own stop list."
+  "_why": "Checked 2026-11-10 against https://raleighdreamcenter.org/resources/: the feed's 876-4446 is a typo for RDC's 867-4446. Checked 2027-01-01: that page leaves this stop out, but the calendar on https://raleighdreamcenter.org/mobilefoodpantry/ has it on the dates in `upcoming`, 11:30 am–12:30 pm.",
+  "hours": "About every other Wednesday, 11:30 am–12:30 pm",
+  "url": "https://raleighdreamcenter.org/mobilefoodpantry/",
+  "upcoming": [
+   {
+    "date": "2027-01-13"
+   },
+   {
+    "date": "2027-02-03"
+   },
+   {
+    "date": "2027-02-17"
+   },
+   {
+    "date": "2027-03-03"
+   }
+  ],
+  "address": "1328 Steinbeck Dr, Raleigh, NC 27609"
  },
  "Washington Terrace|Raleigh": {
   "name": "Washington Terrace – Raleigh Dream Center mobile pantry",
@@ -1066,8 +1116,9 @@
   "_if": {
    "notes": ""
   },
-  "notes": "We couldn't find this in any other current source (checked Nov 2026), so it may have ended. Call before going.",
-  "_why": "Checked 2026-11-11: Not found in any other source"
+  "notes": "The days above are from Wake County's food map. Grace Within's website offers a food pantry but gives no days or address for it, so call before going.",
+  "_why": "Checked 2026-11-11: Not found in any other source. Checked 2027-01-01: https://gracewithintransitions.org/ offers a food pantry and gives the same phone; it lists office hours (Tue-Fri 9-6, Sat by appointment) but no pantry hours.",
+  "url": "https://gracewithintransitions.org/"
  },
  "Mom and Pop's Giving Closet|Durham": {
   "_if": {
