@@ -51,4 +51,7 @@ unconfirmed (optional): fields the program's own page (or another current source
 org_type: mutual_aid | cooperative | community_org | nonprofit | faith_based | public | business (only for
   something free that a business lets anyone use, such as overnight parking; see README "Inclusion criteria")
 cost: free | some_free | pay_what_you_can | sliding_scale | low_cost_membership (some_free: several services, some free and some paid; say which in notes)
-checked: YYYY-MM-DD date the entry was last confirmed against a live 2025+ page (update it whenever you re-verify)
+checked: YYYY-MM-DD date the entry was last compared with its sources, all fields, on live 2025+ pages. Update it every time
+  you do that, including when you correct something. List what the sources don't back up in `unconfirmed`.
+confirmed_by (data/overrides.json only): whose list or story backs a scraped listing up when the program's own page doesn't,
+  worded to follow "from": "End Hunger Durham's list". Never the list it was copied from.

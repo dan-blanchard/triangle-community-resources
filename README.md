@@ -61,12 +61,16 @@ Pushing any of these to `main` triggers a rebuild right away.
   entries not re-checked in 90+ days. It also keeps one open issue labeled
   `build-review` listing anything that needs a person's judgment: dead or moved pages, facts
   that have gone from the page they came from, unreadable pages on listings nobody has checked in
-  90 days, "isn't posted yet" notes worth looking at again, corrections skipped because
-  the source changed or that no longer match a listing, text that still presents a past date as
+  90 days, "isn't posted yet" notes worth looking at again, corrections whose source has
+  changed or that no longer match a listing, text that still presents a past date as
   upcoming, duplicate merges whose source spelling
   disappeared, and listings new in the last 7 days that look like something removed on purpose
   or share a phone/address with an existing listing. The issue gets a comment when the list
-  changes and closes itself when it's empty.
+  changes and closes itself when it's empty. Crisis lines, domestic violence programs and shelters
+  get a separate issue, labeled `urgent-review`, which mentions the owner on the first day a page
+  is dead, a link moves or a fact disappears. Visitors still see nothing until day 3.
+- **On every pull request and push to `main` (GitHub Actions):** runs `tests/`, which cover the page checks, call
+  links, corrections and expired dates, and look for typos in the data files.
 - **Twice a month (scheduled Claude agent):** re-verifies entries (oldest `checked`
   first), works through open `report-change` and `suggest-resource` issues, looks for new
   groups, and opens a **pull request** for review. Nothing reaches the live page until the PR
@@ -83,6 +87,9 @@ Pushing any of these to `main` triggers a rebuild right away.
   has been gone for 3 days.
 - **"(may be out of date)"** Last checked more than 90 days ago.
 
+`checked` is the day someone last compared a listing with its sources. Anything that comparison
+couldn't back up goes in `unconfirmed`; it doesn't hold the date back.
+
 To confirm a scraped listing, give it a `checked` date in `data/overrides.json`, with the source's
 current values under `_if`:
 
@@ -90,8 +97,12 @@ current values under `_if`:
 "Example Church|Raleigh": {"_if": {"hours": "1st Saturday 9 am"}, "checked": "2027-01-01", "url": "https://example.org/pantry"}
 ```
 
-If the source later changes its hours, the override stops applying, the listing goes back to "Not
-confirmed", and the review issue says so. When a fact in `data/evidence.json` disappears, re-read
+If the source later changes its hours, the listing shows the new hours with "We couldn't confirm the
+hours", and the review issue says so. The rest of the correction keeps applying, and a field it
+blanks (`"address": ""`) stays blank. If the address and phone have both changed, it may be another
+place with the same name, so the correction is dropped and the listing says "Not confirmed" again. When only another group's list backs a listing up, name it in
+`confirmed_by` ("End Hunger Durham's list") and the card says where the hours came from. The list
+the listing was copied from doesn't count. When a fact in `data/evidence.json` disappears, re-read
 the page, fix the listing, and replace or delete the quote.
 Don't record quotes about a single date ("Saturday, April 10"): they drop off the page once it passes.
 
@@ -125,8 +136,9 @@ directory. No flag means "not confirmed". Research notes: `data/research/lgbtq_*
 
 **Closures.** Hide a listing as `probably_closed` only with evidence such as a map service
 marking the place itself closed, a state record (e.g. nonprofit "withdrawn"), the name not
-existing anywhere else, or conflicting listings plus physical evidence (e.g. a fire). A
-user-reported "closed" flag in a pantry directory (FeedAM/Feed America, Plentiful and similar)
+existing anywhere else, or conflicting listings plus physical evidence (e.g. a fire). Two more
+count: every schedule the operator publishes has dropped it (read all of them, calendars
+included), or another group now has the building. A user-reported "closed" flag in a pantry directory (FeedAM/Feed America, Plentiful and similar)
 or simply having no web presence is not enough: those listings get a "call before
 going" note instead, and are never hidden automatically however long they stay unconfirmed.
 
@@ -170,6 +182,7 @@ shelters), PO boxes and listings with no single location are never mapped.
 uv run build.py             # full build, including the link check
 uv run build.py --no-links  # quicker, for editing the template
 open site/index.html
+uv run --with-requirements build.py --with pytest --with pyyaml pytest -q tests
 ```
 
 ## Inclusion criteria
@@ -179,8 +192,9 @@ aligned with reproductive rights and LGBTQ+ inclusion: crisis pregnancy centers 
 anti-abortion or anti-LGBTQ providers (e.g. conversion therapy) are excluded (`data/exclude.json`). Mutual aid,
 co-ops, and grassroots groups are tagged green and can be picked in the Type filter. Each town is listed A–Z. Excluded:
 paid thrift and retail stores, for-profit businesses, and programs that require religious
-participation. The exception is something free that a business lets anyone use, such as overnight
-parking (`org_type: business`).
+participation. There are two exceptions: something free that a business lets anyone use, such as
+overnight parking (`org_type: business`), and recovery housing that charges rent (Oxford House, Just
+A Clean House), because people leaving treatment have few other options. Those cards state the cost.
 
 **"Faith-based" tag** (what "Hide faith-based" hides): the group running the service is a
 congregation or a religious ministry. A program merely hosted in a church (e.g. a community

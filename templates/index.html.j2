@@ -136,6 +136,7 @@ dl.facts dd.key{font-size:1rem;font-weight:600;line-height:1.32}  /* where to go
 .src{font-size:.75rem;color:var(--muted);padding-top:.2rem;margin-top:auto}  /* sits at the foot of a stretched card */
 .src a{color:var(--muted)}
 .src a.report{display:inline-block;margin-bottom:.15rem}
+.via{color:var(--muted)}
 .src .stale{color:var(--warn);font-weight:600}
 .empty{padding:2rem;text-align:center;color:var(--muted)}
 footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0 3rem;font-size:.9rem;color:var(--muted)}
@@ -237,7 +238,7 @@ article.r.flash{outline:3px solid var(--accent);outline-offset:2px}
           {% if e.description %}<p{{ cls(e.description, "desc") }}>{{ e.description|linkify }}</p>{% endif %}
           {% if e.confirm_note or e.link_warning %}<p class="warn">{{ [e.confirm_note, e.link_warning]|select|join(" ") }} {{ "Call" if e.phone else "Check" }} before you go.</p>{% endif %}
           <dl class="facts">
-            {% if e.hours %}<dt>When</dt><dd{{ cls(e.hours) }}>{{ e.hours|linkify }}</dd>{% endif %}
+            {% if e.hours %}<dt>When</dt><dd{{ cls(e.hours) }}>{{ e.hours|linkify }}{% if e.confirmed_by and "hours" not in e.unconfirmed %} <span class="via">(from {{ e.confirmed_by }})</span>{% endif %}</dd>{% endif %}
             {% if e.address %}<dt>Where</dt><dd class="key">{% set m = e|maps %}{% if m %}<a class="act" href="{{ m }}" rel="noopener">{{ e.address }}</a>{% else %}{{ e.address }}{% endif %}</dd>{% endif %}
             {% if e.phone %}<dt>Call</dt><dd class="key">{{ e.phone|phone_links }}</dd>{% endif %}
             {% if e.url %}<dt>Web</dt><dd><a class="act" href="{{ e.url }}" rel="noopener">{{ e.url|domain }}</a></dd>{% endif %}
