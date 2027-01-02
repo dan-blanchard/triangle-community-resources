@@ -112,13 +112,13 @@
   "description": "Multi-service center for people at risk of or experiencing homelessness. Free showers and laundry on weekdays, three meals a day on weekends and holidays, care coordinators, public computers, phones and lockable phone charging, plus an on-site clinic and HIV/STD/Hep C testing. Coordinated Entry access site for shelter referrals.",
   "address": "1430 S Wilmington St, Raleigh, NC 27603",
   "url": "https://oakcitycares.org/",
-  "phone": "",
+  "phone": "(984) 344-9599",
   "hours": "Mon–Fri 9 am–5 pm (last shower 4:30, last laundry 3:30); Sat, Sun and holidays meals at 9 am, 12:30 pm and 3 pm",
   "access": "Walk-in; no appointment; no fees",
   "cost": "free",
   "source_url": "https://oakcitycares.org/services/",
   "notes": "GoRaleigh route 21 from downtown. Care Coordinators see people Mon–Fri 9 am–3 pm (until 1 pm on Wednesdays). Shelter referrals are in person only. Amplify Health (formerly Advance Community Health) runs walk-in primary care here Mon, Tue and Thu 9 am–1 pm.",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Women's Center of Wake County – Day Shelter",
@@ -338,13 +338,13 @@
   "description": "Free naloxone (Narcan) kits and syringe services, prioritizing people who use drugs and their families. Mobile and peer exchange is available by call or text.",
   "address": "804 E Edenton St, Raleigh, NC",
   "url": "https://www.nchrc.org/",
-  "phone": "(919) 523-4303",
+  "phone": "(984) 800-4124 (call or text)",
   "hours": "Wed–Fri noon–5 pm",
   "access": "No ID; call or text before visiting",
   "cost": "free",
-  "source_url": "https://www.wake.gov/departments-government/health-human-services/public-health-and-medical-services/health-promotion-and-chronic-disease-prevention/drug-use-and-overdose-prevention/wake-county-drug-overdose-prevention-coalition/access-naloxone-and-syringe-exchange",
-  "notes": "NCHRC says staff are mostly in the field, so call or text first. Its contact page lists its main office at 4024 Barrett Dr, Suite 101.",
-  "checked": "2026-11-10"
+  "source_url": "https://www.nchrc.org/locations/wake/",
+  "notes": "Most staff work in the field, so call or text before you visit. On Tuesdays, noon–5 pm, NCHRC delivers supplies in Wake County; ask for a delivery with the form at nchrc.org/locations/wake. The Raleigh site also offers wound care, a food pantry, and free clothing when it has some.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Wake County Public Health Pharmacy – Free Naloxone",
