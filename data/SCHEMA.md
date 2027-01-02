@@ -21,6 +21,9 @@ Each research file is a JSON array of objects:
 }
 ```
 
+One entry per program. A field left "" stays blank on the site, even when a scraped list has a value for it,
+so type the value in once you've confirmed it.
+
 ## Allowed values
 
 city (pick the one where it physically operates; use "Triangle-wide" only when there is no single
@@ -45,7 +48,13 @@ formerly (optional): "Old name|Old town" when you rename, move or split an entry
 upcoming (optional): one-off event dates, as [{"date": "2027-01-09", "text": "Cary: Kirk of Kildaire"}] (text is
   optional). The build adds the next few to the notes as "Upcoming: ..." and drops each once it passes. Put event
   dates here, not in notes or hours. When none are left, the entry goes on the build-review issue.
+unconfirmed (optional): fields the program's own page (or another current source) doesn't back up, from: hours, address,
+  phone, access, cost, services, or ["all"] when no page could be read. The card says "We couldn't confirm the hours. Call
+  before you go." List only what would matter to someone about to go, and remove it once confirmed.
 org_type: mutual_aid | cooperative | community_org | nonprofit | faith_based | public | business (only for
   something free that a business lets anyone use, such as overnight parking; see README "Inclusion criteria")
-cost: free | some_free | pay_what_you_can | sliding_scale | low_cost_membership (some_free: several services, some free and some paid; say which in notes)
-checked: YYYY-MM-DD date the entry was last confirmed against a live 2025+ page (update it whenever you re-verify)
+cost: free | some_free | pay_what_you_can | sliding_scale | low_cost_membership (shown as "Low cost"; small fees as well as memberships) (some_free: several services, some free and some paid; say which in notes)
+checked: YYYY-MM-DD date the entry was last compared with its sources, all fields, on live 2025+ pages. Update it every time
+  you do that, including when you correct something. List what the sources don't back up in `unconfirmed`.
+confirmed_by (data/overrides.json only): whose list or story backs a scraped listing up when the program's own page doesn't,
+  worded to follow "from": "End Hunger Durham's list". Never the list it was copied from.

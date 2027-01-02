@@ -34,7 +34,7 @@
   "access": "Anyone who self-identifies as having a disability, in Raleigh-Durham and the surrounding area. If you can't get through by phone, use the online referral form.",
   "cost": "free",
   "source_url": "https://adanc.org/",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "The site says all services are free to people who self-identify as having a disability. Referral form: adanc.org/referral/. The old adacil.org domain now belongs to an unrelated New Jersey group."
  },
  {
@@ -52,7 +52,7 @@
   "access": "Statewide, for people of all ages and abilities. Contact the Raleigh Center or email ATIntake@dhhs.nc.gov.",
   "cost": "free",
   "source_url": "https://www.ncdhhs.gov/ncatp-centers",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "NCDHHS pages don't state loan fees. NCATP's 2025 federal AT Act report shows reused devices given out at $0, so confirm terms when you call. Intake line: (919) 855-3564. Equipment exchange and reuse contact: (919) 664-1254. An online lending catalog (AT4ALL) has been announced."
  },
  {
@@ -71,7 +71,7 @@
   "access": "Adults 18+ with IDD or autism",
   "cost": "low_cost_membership",
   "source_url": "https://triangledisability.org/services-programs/commprog/",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Dues are $25 a year. Scholarships may be available for financial need: call (919) 816-7388. TDAS also runs a free Supported Retirement program for adults 50+ with IDD (must qualify, limited space). The Arc of NC lists no Arc chapter in Wake, Durham, Orange or Chatham."
  },
  {
@@ -83,7 +83,7 @@
    "Legal & Immigration"
   ],
   "org_type": "faith_based",
-  "description": "Christian nonprofit serving refugee families in Wake County. Runs multi-level adult ESL classes year-round at its North Raleigh Welcome Center, an ESL Kids' Club for learners' children, homework help from kindergarten through college, an early-learning club for ages 3 to pre-K, teen mentoring, and help coordinating medical appointments.",
+  "description": "Christian nonprofit serving refugee families in Wake County. Runs multi-level adult ESL classes year-round at its North Raleigh Welcome Center, citizenship classes, an ESL Kids' Club for learners' children, homework help from kindergarten through college, an early-learning club for ages 3 to pre-K, teen mentoring, and help coordinating medical appointments.",
   "address": "6625 Falls of Neuse Rd, Suite 015, Raleigh, NC 27615",
   "url": "https://refugeehopepartners.org/",
   "phone": "(919) 390-2462",
@@ -91,8 +91,8 @@
   "access": "Refugees in the Raleigh area. The group says none of its services depend on joining its faith-based programs (Bible studies are optional).",
   "cost": "free",
   "source_url": "https://refugeehopepartners.org/education-and-enrichment/",
-  "checked": "2026-11-10",
-  "notes": "Its own site doesn't state fees. The National Literacy Directory lists its English classes as free (listing last updated Feb 2024). Email: info@refugeehopepartners.org."
+  "checked": "2027-01-01",
+  "notes": "It also has a newer site in South Raleigh with adult English classes, childcare and health support; call for the address. Its own site doesn't state fees. The National Literacy Directory lists its English classes as free (listing last updated Feb 2024). Email: info@refugeehopepartners.org."
  },
  {
   "name": "Refugee Support Center",
@@ -150,7 +150,7 @@
   "access": "Adults of any background. No church membership needed. The program says it doesn't proselytize, and Bible study is offered separately.",
   "cost": "free",
   "source_url": "https://www.genesis-umc.org/esl",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "The page still shows the full fall 2026 roster. Join the waiting list there, or call to ask about spring. Email: esl@genesis-umc.org. The National Literacy Directory listing was updated Aug 2026."
  },
  {
@@ -204,11 +204,11 @@
   "address": "128 E Cabarrus St, Raleigh, NC 27601",
   "url": "https://www.lgbtcenterofraleigh.com/youth-and-family",
   "phone": "(919) 832-4484",
-  "hours": "Transgender Discussion Group: 2nd Monday 7 pm. SOFFA: 3rd Saturday 9 am on Zoom. Youth Coffee House meets in Raleigh and Fuquay-Varina. Check the Center calendar for other dates.",
-  "access": "Transgender Discussion Group is a closed group for trans and gender-questioning adults 18+ and their supporters. Email info@lgbtcenterofraleigh.com to join SOFFA. Book TransGens at transgens@lgbtcenterofraleigh.com.",
+  "hours": "Transgender Discussion Group: 2nd Monday 7 pm. SOFFA: 3rd Saturday 9 am on Zoom. Nonbinary Tea Time: usually the last Sunday, 4:30–6:30 pm. Youth Coffee House: usually the 2nd Wednesday in Raleigh and the 4th Thursday in Fuquay-Varina, 5–7 pm. Check the Center calendar.",
+  "access": "Transgender Discussion Group is a closed group for trans and gender-questioning adults 18+ and their supporters. Youth Coffee House meets at cafés, not at the Center: Blackbird Books and Coffee, 323 Blake St, Raleigh, and Stick Boy Bread Co, 127 S Main St, Fuquay-Varina. Email info@lgbtcenterofraleigh.com to join SOFFA. Book TransGens at transgens@lgbtcenterofraleigh.com.",
   "cost": "free",
   "source_url": "https://www.lgbtcenterofraleigh.com/trans-gender-expansive",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "The Center is closed for winter break through January 11, 2027, but its calendar still shows the Transgender Discussion Group that evening, 7–8 pm. The Center doesn't list fees for these peer groups. Its Drop-In Sundays, TpartE trans youth group and youth book club are paused as of Nov 2026. Center hours: Wed–Thu 12–6 pm, Fri 12–4 pm, Sat 11 am–2 pm."
  },
  {
@@ -223,12 +223,12 @@
   "address": "128 E Cabarrus St, Raleigh, NC 27601",
   "url": "https://www.lgbtcenterofraleigh.com/health-wellness",
   "phone": "(919) 832-4484",
-  "hours": "Testing every other Monday 5–7 pm; check the calendar for testing nights",
+  "hours": "Testing: every other Monday, 5–7 pm. There is none in January; the next date is February 1, 2027. Check the calendar before you go.",
   "access": "No appointment needed for testing. The support group is virtual; check the page for in-person meetings.",
   "cost": "free",
   "source_url": "https://www.lgbtcenterofraleigh.com/health-wellness",
-  "checked": "2026-11-10",
-  "notes": "The Center is closed for winter break through January 11, 2027."
+  "checked": "2027-01-01",
+  "notes": "The Center is closed for winter break through January 11, 2027. The support group and the yoga aren't on the Center's calendar for January or February 2027, so call before you go."
  },
  {
   "name": "LGBTQ+ Youth Center (LGBTQ Center of Durham)",
@@ -242,9 +242,9 @@
   "description": "Youth center inside the LGBTQ Center of Durham for ages 12–24, with a drop-in space, programs and events. Staff also meet with middle and high school Gender & Sexuality Alliances.",
   "address": "118 Hunt St, Durham, NC 27701",
   "url": "https://www.lgbtqcenterofdurham.org/program/youthcenter/",
-  "phone": "",
+  "phone": "(919) 827-1436 (main LGBTQ Center line)",
   "hours": "Youth drop-in is usually Wednesdays: ages 13–17 4:30–6 pm, ages 18–20 5:30–7 pm. Check the Center calendar.",
-  "access": "LGBTQ+ youth ages 12–24. Drop in during listed hours.",
+  "access": "For LGBTQ+ youth ages 12–24. The weekly drop-in is for ages 13–20, so email to ask what's open to you if you're 12 or 21–24.",
   "cost": "free",
   "source_url": "https://www.lgbtqcenterofdurham.org/events/",
   "checked": "2027-01-01",
@@ -262,11 +262,11 @@
   "url": "https://www.durhamnaacp.org/#/resources",
   "phone": "(919) 294-6143",
   "hours": "",
-  "access": "Download the complaint form from the website and return it by email or mail. Review takes at least 2 weeks.",
+  "access": "Download the complaint form from the website and return it by email or mail. Review takes at least 2 weeks. The form says to stop if the problem is more than 30 days old. If you file for someone else, attach proof that you're their guardian or can act for them.",
   "cost": "free",
   "source_url": "https://www.durhamnaacp.org/#/resources",
-  "checked": "2026-11-10",
-  "notes": "Email the form to Pres.durhamnaacp@outlook.com. No filing fee is mentioned. The branch is not a law firm and doesn't give legal advice or representation. It generally won't take criminal, divorce, custody or domestic violence matters, or cases that already have a lawyer. For urgent matters, contact an attorney. Mailing address: PO Box 3312, Durham, NC 27702."
+  "checked": "2027-01-01",
+  "notes": "Email the form to Pres.durhamnaacp@outlook.com. No filing fee is mentioned. The branch is not a law firm and doesn't give legal advice or representation. It generally won't take criminal, divorce, custody or domestic violence matters, or cases that already have a lawyer. Mailing address: PO Box 3312, Durham, NC 27702."
  },
  {
   "name": "Raleigh-Apex NAACP – Legal Redress Committee",
@@ -275,16 +275,19 @@
    "Legal & Immigration"
   ],
   "org_type": "community_org",
-  "description": "Local NAACP branch serving Raleigh, Apex, Cary, Fuquay-Varina, Garner, Holly Springs and Morrisville. Its Legal Redress Committee investigates reported discrimination cases.",
+  "description": "Local NAACP branch serving Raleigh, Apex, Cary, Fuquay-Varina, Garner, Holly Springs and Morrisville. Its Legal Redress Committee looks into cases people report to the branch.",
   "address": "144 Annaron Ct, Raleigh, NC 27603",
   "url": "https://raleighapexnaacp.org/",
   "phone": "(919) 662-5006",
   "hours": "",
-  "access": "Call the branch or use the Join/Contact page.",
+  "access": "Call the branch or use the Join/Contact page. Or email president.raleighapex@gmail.com.",
   "cost": "",
   "source_url": "https://raleighapexnaacp.org/branch-committees/",
-  "checked": "2026-11-10",
-  "notes": "The site doesn't describe an intake process or fees, so call first. Mailing address: #5436 PO Box 25427, Raleigh, NC 27611."
+  "checked": "2027-01-01",
+  "unconfirmed": [
+   "services"
+  ],
+  "notes": "Call first to ask whether the committee is taking cases: the site doesn't say how to report one or whether there are fees. Mailing address: #5436 PO Box 25427, Raleigh, NC 27611."
  },
  {
   "name": "NC NAACP – Legal Redress Complaint Form",
@@ -301,7 +304,7 @@
   "access": "Download the form from the website, or call or email info@ncnaacp.org.",
   "cost": "free",
   "source_url": "https://ncnaacp.org/nc-state-legal-redress-form-1/",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "The form page (posted June 2025) doesn't describe the process. Local branch forms say this is not a lawsuit or government complaint and not legal representation. Mailing address: PO Box 27392, Raleigh, NC 27611."
  },
  {
@@ -320,8 +323,8 @@
   "access": "Anyone in NC who thinks they faced housing discrimination. Call the helpline. It doesn't give legal help by email.",
   "cost": "free",
   "source_url": "https://legalaidnc.org/topic/housing/fair-housing/",
-  "checked": "2026-11-10",
-  "notes": "This is separate from Legal Aid's general helpline (1-866-219-5262) and its eviction clinics."
+  "checked": "2027-01-01",
+  "notes": "This is separate from Legal Aid's general helpline (1-866-219-5262)."
  },
  {
   "name": "City of Durham Human Relations – Fair Housing Complaints",
@@ -339,7 +342,7 @@
   "access": "Use the online complaint form, or call or email FairHousing@durhamnc.gov.",
   "cost": "free",
   "source_url": "https://www.durhamnc.gov/4811/Fair-Housing",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Covers race, color, national origin, religion, sex, disability, familial status, military status, protected hairstyles, sexual orientation and 'sexual identity.' The page doesn't state a fee."
  },
  {
@@ -354,7 +357,7 @@
   "address": "306 Revere Rd, Suite B, Hillsborough, NC",
   "url": "https://orangecountync.gov/3376/Civil-Rights-Protections-Enforcement",
   "phone": "(919) 245-2594",
-  "hours": "",
+  "hours": "Mon–Fri 8 am–5 pm",
   "access": "Anyone who faced discrimination in Orange County. Start a complaint online, or call or email civilrights@orangecountync.gov. Language help available.",
   "cost": "free",
   "source_url": "https://www.orangecountync.gov/2155/File-a-Complaint",
@@ -376,7 +379,7 @@
   "access": "Answer a short screening to see if you qualify, then post a question. You get an email when an attorney answers.",
   "cost": "free",
   "source_url": "https://nc.freelegalanswers.org/",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "A project of the American Bar Association. Civil questions only; immigration questions go to the federal Free Legal Answers site."
  }
 ]

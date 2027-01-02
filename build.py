@@ -35,7 +35,7 @@ from markupsafe import Markup, escape
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
-from sources import common, cws, curated, dcia, events, geocode, logos, opendata, orange_ext  # noqa: E402
+from sources import common, cws, curated, dcia, events, geocode, logos, opendata, orange_ext, pages  # noqa: E402
 
 SOURCES = [curated, dcia, cws, orange_ext, opendata.durham, opendata.wake, opendata.chatham]  # curated first: it wins when merging duplicates
 TZ = ZoneInfo("America/New_York")
@@ -44,6 +44,7 @@ EXCLUDE = ROOT / "data" / "exclude.json"
 ALIASES = ROOT / "data" / "aliases.json"
 LGBTQ = ROOT / "data" / "lgbtq_affirming.json"
 OVERRIDES = ROOT / "data" / "overrides.json"
+EVIDENCE = ROOT / "data" / "evidence.json"
 SITE = ROOT / "site"
 
 ORG_TYPE_LABEL = {
@@ -53,7 +54,7 @@ ORG_TYPE_LABEL = {
 }
 COST_LABEL = {
     "free": "Free", "pay_what_you_can": "Pay what you can", "sliding_scale": "Sliding scale",
-    "low_cost_membership": "Low-cost membership", "some_free": "Some services free", "unknown": "Ask about cost",
+    "low_cost_membership": "Low cost", "some_free": "Some services free", "unknown": "Ask about cost",
 }
 _FAITH = (r"church|\bumc\b|\bame\b|\bmbc\b|\bucc\b|\bcme\b|\bsda\b|baptist|methodist|episcopal|presbyterian|lutheran|"
           r"catholic|adventist|pentecost|apostolic|holiness|\bholy\b|\bzion\b|tabernacle|cathedral|fellowship|"
@@ -128,21 +129,14 @@ def _merge(a: dict, b: dict) -> None:
     for c in b["categories"]:
         if c not in a["categories"]:
             a["categories"].append(c)
-    for k in ("description", "address", "url", "phone", "hours", "access"):
-        if not a.get(k) and b.get(k):
-            a[k] = b[k]
-    if a.get("cost") == "unknown" and b.get("cost") not in (None, "unknown"):
-        a["cost"] = b["cost"]
-    if b.get("region_wide") is True:
-        a["region_wide"] = True
-    if b.get("formerly"):
-        a.setdefault("formerly", b["formerly"])
-    if b.get("upcoming"):
-        a.setdefault("upcoming", b["upcoming"])
+    if not a.get("curated_file"):  # a field we left blank stays blank: nobody checked what the list says
+        for k in ("description", "address", "url", "phone", "hours", "access"):
+            if not a.get(k) and b.get(k):
+                a[k] = b[k]
+        if a.get("cost") == "unknown" and b.get("cost") not in (None, "unknown"):
+            a["cost"] = b["cost"]
     if a.get("lat") is None and b.get("lat") is not None:
         a["lat"], a["lon"] = b["lat"], b["lon"]
-    if b.get("checked") and b["checked"] > a.get("checked", ""):
-        a["checked"] = b["checked"]
     for s in b["sources"]:
         if s not in a["sources"]:
             a["sources"].append(s)
@@ -221,6 +215,19 @@ def same_site_names(a: str, b: str) -> bool:
     return bool(ta & tb) or difflib.SequenceMatcher(None, norm_name(a), norm_name(b)).ratio() >= 0.6
 
 
+def separate_places(a: dict, b: dict) -> bool:
+    """Two scraped rows at different street addresses that aren't clearly one program: the names
+    differ, or both give a phone number and the numbers differ. (Researched entries are written
+    knowing what the lists say, so they still absorb a list's old address.)"""
+    if a.get("curated_file") or b.get("curated_file"):
+        return False
+    sa, sb = street_key(a["address"]), street_key(b["address"])
+    if not sa or not sb or sa == sb:
+        return False
+    pa, pb = _phone_key(a), _phone_key(b)
+    return norm_name(a["name"]) != norm_name(b["name"]) or bool(pa and pb and pa != pb)
+
+
 def dedupe(entries: list[dict]) -> list[dict]:
     aliases = {k.lower(): v for k, v in json.loads(ALIASES.read_text()).items() if not k.startswith("_")} if ALIASES.exists() else {}
     out: list[dict] = []
@@ -231,13 +238,14 @@ def dedupe(entries: list[dict]) -> list[dict]:
             if not e.get("curated_file"):
                 e["org_type"] = infer_org_type(e)
         key = norm_name(e["name"])
-        match = None
-        for o in out:
+        # An alias says exactly which listing a row belongs to, so it beats the guesses below.
+        match = next((o for o in out if o["name"] == renamed), None) if renamed else None
+        for o in [] if match else out:
             if o["city"] != e["city"] and "Triangle-wide" not in (o["city"], e["city"]):
                 continue
             ok = norm_name(o["name"])
             both_curated = bool(o.get("curated_file") and e.get("curated_file"))
-            if not same_program_kind(o["name"], e["name"]):
+            if not same_program_kind(o["name"], e["name"]) or separate_places(o, e):
                 continue
             if ok == key or (not both_curated and min(len(ok), len(key)) >= 14 and (ok.startswith(key) or key.startswith(ok))) \
                     or (o["city"] == e["city"] and similar_names(ok, key)):
@@ -262,6 +270,8 @@ def dedupe(entries: list[dict]) -> list[dict]:
             # Scraped rows often carry only a county-level town guess, so let them merge
             # into an entry in another town when the name or the exact page matches.
             for o in out:
+                if separate_places(o, e):
+                    continue
                 if norm_name(o["name"]) == key or (e["url"] and o["url"] and _url_key(o["url"]) == _url_key(e["url"])):
                     match = o
                     break
@@ -291,50 +301,172 @@ def apply_exclusions(entries: list[dict]) -> tuple[list[dict], list[dict]]:
     return kept, dropped
 
 
-# ---------- link health ----------
-_SKIP_CHECK = r"facebook\.com|instagram\.com|docs\.google\.com|linktr\.ee|x\.com|twitter\.com|tiktok\.com"
+# ---------- corrections to scraped listings (data/overrides.json) ----------
+def apply_override(e: dict, o: dict) -> list[str]:
+    """Put our corrections on a scraped listing. Returns the fields the source has changed since.
+
+    `_if` holds the source's values from when we checked. A field that no longer matches keeps the
+    source's new text and is marked unconfirmed, while the rest of our corrections still apply. A field
+    we blanked stays blank, because we took it out on purpose (an old address, a confidential one).
+    When the address and the phone have both changed, it may be another place with the same name, so
+    nothing else applies and the listing goes back to "Not confirmed"."""
+    changed = [f for f, old in o.get("_if", {}).items() if _norm_val(e.get(f, "")) != _norm_val(old)]
+    if {"address", "phone"} <= set(changed):
+        e.update({f: "" for f in changed if o.get(f) == ""})
+        return changed
+    keep_source = {f for f in changed if f not in o or o[f]}
+    # The source may have changed to what we already say, which settles it.
+    doubt = {"services" if f == "description" else f for f in keep_source if f not in o or _norm_val(e.get(f, "")) != _norm_val(o[f])}
+    if doubt & {"address", "hours"} and o.get("notes"):
+        doubt.add("notes")  # we wrote the note about the old address or hours
+    if "name" in o or "city" in o:
+        e["_was"] = seen_key(e["name"], e["city"])  # a rename isn't a new listing
+    for k, v in o.items():
+        if not k.startswith("_") and k not in keep_source:
+            e[k] = v
+    if doubt & set(UNCONFIRMED):
+        e["unconfirmed"] = [f for f in UNCONFIRMED if f in doubt | set(o.get("unconfirmed") or [])]
+    return changed
 
 
-def _check(url: str) -> str:
-    if not url or re.search(_SKIP_CHECK, url):
-        return "skip"
-    try:
-        r = requests.get(url, headers={"User-Agent": common.UA}, timeout=15, allow_redirects=True, stream=True)
-        r.close()
-        if r.status_code in (404, 410):
-            return "broken"
-        return "ok" if r.status_code < 400 else "unknown"
-    except requests.exceptions.ConnectionError as ex:
-        return "broken" if "NameResolution" in repr(ex) or "getaddrinfo" in repr(ex) else "unknown"
-    except Exception:
-        return "unknown"
+# ---------- page checks ----------
+WAIT_DAYS = 3  # days in a row something must be wrong before we say so, so one bad morning doesn't count
+_PROBLEMS = ("dead", "moved", "blocked", "fact_gone")
 
 
-def check_links(entries: list[dict], state: dict) -> None:
-    urls = sorted({e["url"] for e in entries if e["url"]})
-    with ThreadPoolExecutor(max_workers=16) as pool:
-        results = dict(zip(urls, pool.map(_check, urls)))
-    # A dead deep link (moved page) on a live site: fall back to the site's home page.
-    roots = {}
-    for u, res in results.items():
-        if res == "broken":
-            pu = urlparse(u)
-            root = f"{pu.scheme}://{pu.netloc}/"
-            if root != u and _check(root) == "ok":
-                roots[u] = root
-    streaks = state.setdefault("link_fail_streak", {})
-    for u, res in results.items():
-        if res == "broken":
-            streaks[u] = streaks.get(u, 0) + 1
-        elif res == "ok":
-            streaks.pop(u, None)
+def _label(e: dict) -> str:
+    return f"{e['name']} ({e['city']})"
+
+
+class Review:
+    """What needs a person, as {section: [line]}. Crisis lines, domestic violence programs and shelters
+    get a list of their own, which becomes a separate issue."""
+
+    def __init__(self):
+        self.ordinary: dict[str, list[str]] = {}
+        self.urgent: dict[str, list[str]] = {}
+
+    def add(self, section: str, line: str, e: dict | None = None) -> None:
+        lines = (self.urgent if e and is_urgent(e) else self.ordinary).setdefault(section, [])
+        if line not in lines:
+            lines.append(line)
+
+
+def is_urgent(e: dict) -> bool:
+    """Crisis lines, domestic violence programs and shelters: a problem here gets its own issue on the first day."""
+    cats = set(e["categories"])
+    return bool(cats & {"Mental Health & Crisis", "Domestic & Sexual Violence"}) or (
+        "Housing & Shelter" in cats and "shelter" in f"{e['name']} {e['description']}".lower())
+
+
+def _failing_since(state: dict, today: dt.date) -> dict[str, dict[str, str]]:
+    """{problem: {url or fact: first day it was seen}}, dropped as soon as it clears."""
+    since = state.setdefault("failing_since", {})
+    for kind in _PROBLEMS:
+        since.setdefault(kind, {})
+    for u, n in state.pop("link_fail_streak", {}).items():  # older format: a count of failed builds
+        since["dead"].setdefault(u, (today - dt.timedelta(days=min(n, WAIT_DAYS))).isoformat())
+    return since
+
+
+def check_pages(entries: list[dict], state: dict, today: dt.date, review: Review, live: bool = True) -> None:
+    """Test every listing's link, source page and recorded facts. Sets e["link_warning"] for visitors, and adds
+    what needs a person to the review: after WAIT_DAYS, or on the first day for crisis lines and shelters.
+    live=False only repeats what earlier runs found."""
+    evidence = json.loads(EVIDENCE.read_text()) if EVIDENCE.exists() else {}
+    since = _failing_since(state, today)
+    used = []  # (entry, what the page is, url)
+    facts = []  # (entry, url, quote, key)
     for e in entries:
-        if e["url"] in roots:
-            e["url"] = roots[e["url"]]
-            results[e["url"]] = "ok"
-        e["link_status"] = results.get(e["url"], "skip")
-        # Only flag after 3 consecutive daily failures so one blip doesn't scare anyone off.
-        e["link_warning"] = streaks.get(e["url"], 0) >= 3
+        used += [(e, what, e.get(k)) for what, k in (("link", "url"), ("source page", "source_url"))
+                 if e.get(k) and (k == "url" or e.get("curated_file"))]
+        facts += [(e, x["url"], x["quote"], f"{x['url']} {x['quote']}") for x in evidence.get(f"{e['name']}|{e['city']}", [])]
+
+    reported, seen_gone = set(state.get("facts_reported", [])), set()
+    if live:
+        found = pages.fetch_all({u for _, _, u in used} | {u for _, u, _, _ in facts})
+        now = {k: set() for k in _PROBLEMS}
+        for u, p in found.items():
+            if p.status in ("dead", "blocked"):
+                now[p.status].add(u)
+            elif p.status == "ok" and not p.text:
+                now["blocked"].add(u)  # a PDF or an empty shell: the link works, but we couldn't read it
+            if p.status == "ok" and pages.moved_to(u, p.final):
+                now["moved"].add(u)
+                state.setdefault("moved_to", {})[u] = p.final
+        for _, u, quote, key in facts:
+            gone = pages.gone(found[u], quote)
+            if gone:
+                seen_gone.add(key)
+            if gone or (gone is None and key in since["fact_gone"]):
+                now["fact_gone"].add(key)  # can't tell today, so leave it as it was
+        for kind in _PROBLEMS:
+            since[kind] = {k: since[kind].get(k, today.isoformat()) for k in sorted(now[kind])}
+        state["moved_to"] = {u: v for u, v in state.get("moved_to", {}).items() if u in now["moved"]}
+        # A dead page on a site that's still up: link to the site's home page instead.
+        homes = {u: pages.home(u) for u in now["dead"] if pages.home(u) != u}
+        up = pages.fetch_all(homes.values())
+        fallback = {u: h for u, h in homes.items() if up[h].status == "ok"}
+        state["home_instead"] = fallback
+    else:
+        fallback = state.get("home_instead", {})
+
+    def lasted(kind: str, key: str, days: int = WAIT_DAYS) -> bool:
+        first = since[kind].get(key)
+        return bool(first) and (today - dt.date.fromisoformat(first)).days >= days
+
+    if live:
+        # Only reported on a day we saw it gone, so one miss followed by days we couldn't read the page isn't enough.
+        state["facts_reported"] = sorted(k for k in since["fact_gone"] if k in reported or (k in seen_gone and lasted("fact_gone", k)))
+        reported = set(state["facts_reported"])
+
+    for e, what, u in used:
+        wait = 0 if is_urgent(e) else WAIT_DAYS
+        if lasted("dead", u, wait):
+            review.add("Dead pages (find where the page went, or what replaced it)", f"{_label(e)}, {what}: {u}", e)
+        if lasted("moved", u, wait):
+            review.add("Links that now land somewhere else (check it's still the right program)",
+                       f"{_label(e)}, {what}: {u} goes to {state['moved_to'].get(u, '?')}", e)
+        age = checked_age_days(e, today)
+        if lasted("blocked", u) and age is not None and age > STALE_DAYS:
+            review.add(f"Pages the daily check can't read, on listings nobody has checked in {STALE_DAYS} days", f"{_label(e)}, {what}: {u}")
+    for e, u, quote, key in facts:
+        if key in reported:
+            e["facts_gone"] = True
+        if key in (since["fact_gone"] if is_urgent(e) else reported):
+            review.add("Facts that have gone from the page they came from (re-read the page, fix the listing, then update data/evidence.json)",
+                       f"{_label(e)}: \"{quote}\" is no longer on {u}", e)
+    for k in set(evidence) - {f"{e['name']}|{e['city']}" for e in entries}:
+        review.add("Recorded facts that match no listing (renamed or gone; re-key or delete in data/evidence.json)", k)
+
+    for e in entries:
+        u = e.get("url")
+        e["link_status"] = "ok" if u in fallback else "broken" if u in since["dead"] else ""
+        if lasted("dead", u):
+            e["link_warning"] = ("The page we linked to is gone, so this goes to the site's home page." if u in fallback
+                                 else "The website hasn't loaded for several days.")
+        elif e.get("facts_gone"):
+            e["link_warning"] = "The web page we checked this against has changed since."
+        else:
+            e["link_warning"] = ""
+        if u in fallback:
+            e["url"] = fallback[u]
+
+
+# ---------- what we couldn't confirm ----------
+UNCONFIRMED = {"hours": "the hours", "address": "the address", "phone": "the phone number", "access": "who can use it",
+               "cost": "the cost", "services": "everything it offers", "notes": "the note", "all": ""}
+
+
+def confirm_note(e: dict) -> str:
+    """What to tell visitors when a listing hasn't been confirmed with the program itself."""
+    what = e.get("unconfirmed") or []
+    if "all" in what or (not e.get("checked") and not e.get("curated_file")):
+        return "Not confirmed with the program."
+    named = [UNCONFIRMED[f] for f in UNCONFIRMED if f in what]
+    if not named:
+        return ""
+    return f"We couldn't confirm {named[0] if len(named) == 1 else ', '.join(named[:-1]) + ' or ' + named[-1]}."
 
 
 # ---------- render ----------
@@ -473,7 +605,10 @@ def render_sources(e: dict) -> Markup:
         if x["name"] != curated.SOURCE and x["name"] not in seen:
             seen.add(x["name"])
             parts.append(_a(x["url"], x["name"]))
-    label = "Sources" if len(parts) > 1 else "Source"
+    if e.get("checked") and not any(x["name"] == curated.SOURCE for x in links):  # a scraped listing we've since checked
+        part = escape(f"checked with {e.get('confirmed_by') or 'the program’s own page or a newer source'} " + dt.date.fromisoformat(e["checked"]).strftime("%b %Y"))
+        parts.append(part + Markup(' <span class="stale">(may be out of date)</span>') if e.get("stale") else part)
+    label = "Sources" if len(links) > 1 else "Source"
     return Markup(f"{label}: ") + Markup(" · ").join(parts)
 
 
@@ -542,7 +677,7 @@ def render(entries: list[dict], meta: dict) -> None:
         needs=flyer_needs, total=len(entries)), encoding="utf-8")
 
     public_fields = ["name", "city", "categories", "org_type", "cost", "description", "address", "phone",
-                     "url", "hours", "access", "notes", "sources", "source_urls", "checked", "first_seen", "lat", "lon", "lgbtq", "serves_region"]
+                     "url", "hours", "access", "notes", "sources", "source_urls", "checked", "unconfirmed", "confirmed_by", "first_seen", "lat", "lon", "lgbtq", "serves_region"]
     for e in entries:
         e["source_urls"] = [x["url"] for x in e["source_links"] if x["url"]]
     rows = [{k: e.get(k, "") for k in public_fields} for e in entries]
@@ -581,27 +716,18 @@ def main() -> int:
     entries = dedupe(entries)
 
     # Field corrections for scraped listings (data/overrides.json).
-    # An override with "_if" applies only while the source still shows those old values, so a
-    # fix made at the source wins over ours.
     overrides = json.loads(OVERRIDES.read_text()) if OVERRIDES.exists() else {}
-    used, outdated = set(), []
+    review, used = Review(), set()
     for e in entries:
         key = f"{e['name']}|{e['city']}"
         o = overrides.get(key)
         if not o:
             continue
         used.add(key)
-        changed = [f for f, old in o.get("_if", {}).items() if _norm_val(e.get(f, "")) != _norm_val(old)]
+        changed = apply_override(e, o)
         if changed:
-            outdated.append(f"{key} ({', '.join(changed)})")
-            continue
-        if "name" in o or "city" in o:
-            e["_was"] = seen_key(e["name"], e["city"])  # a rename isn't a new listing
-        for k, v in o.items():
-            if not k.startswith("_"):
-                e[k] = v
-    if outdated:
-        print(f"  {len(outdated)} overrides skipped because the source changed (review them): " + "; ".join(outdated[:10]))
+            review.add("Corrections where the source has changed a field since (the card shows the source's new text and says we couldn't "
+                       "confirm it; check it, then update data/overrides.json)", f"{key} ({', '.join(changed)})", e)
     unused = [k for k in overrides if not k.startswith("_") and k not in used]
     if unused:
         print(f"  {len(unused)} overrides match no listing (renamed or gone?): " + "; ".join(unused[:10]))
@@ -621,12 +747,11 @@ def main() -> int:
 
     # Event dates: show the ones still to come. Prose that promises a date already past can't be
     # fixed automatically, so it goes on the review list.
-    past_dates = []
     for e in entries:
-        label = f"{e['name']} ({e['city']})"
-        if events.add_upcoming(e, now.date()):
-            past_dates.append(f"{label}: every date in its `upcoming` list has passed")
-        past_dates += [f"{label}: \"{s}\"" for s in events.expired(e, now.date())]
+        passed = ["every date in its `upcoming` list has passed"] if events.add_upcoming(e, now.date()) else []
+        for x in passed + [f'"{s}"' for s in events.expired(e, now.date())]:
+            review.add("Dates that have passed but still read as upcoming (update the entry in data/curated/ or data/overrides.json; "
+                       "list event dates under `upcoming`)", f"{_label(e)}: {x}", e)
 
     # Coordinates: from the source feed when it has them, else the Census geocoder (cached).
     for e in entries:
@@ -671,12 +796,15 @@ def main() -> int:
         e["first_seen"] = first_seen[k]
         e["is_new"] = e["first_seen"] > launch and (now.date() - dt.date.fromisoformat(e["first_seen"])).days <= 7
 
-    if not args.no_links:
-        check_links(entries, state)
-    else:
-        for e in entries:
-            e.setdefault("link_status", "skip")
-            e["link_warning"] = state.get("link_fail_streak", {}).get(e["url"], 0) >= 3
+    check_pages(entries, state, now.date(), review, live=not args.no_links)
+    for e in entries:
+        for s in events.look_again(e, now.date()):
+            review.add("Details that weren't out yet when we last checked (look again)", f'{_label(e)}: "{s}"')
+        bad = [x for x in e.get("unconfirmed") or [] if x not in UNCONFIRMED]
+        if bad:
+            print(f"  unknown `unconfirmed` value {bad} (use {', '.join(UNCONFIRMED)}): {_label(e)}")
+        e["confirm_note"] = confirm_note(e)
+        e["unconfirmed"] = ["all"] if e["confirm_note"].startswith("Not confirmed") else list(e.get("unconfirmed") or [])
 
     prev_total = state.get("last_total")
     if prev_total and len(entries) < 0.6 * prev_total and not args.force:
@@ -701,8 +829,11 @@ def main() -> int:
     STATE.write_text(json.dumps(state, indent=1, sort_keys=True))
 
     stale_day = any(m.get("stale_parts") or m.get("error") for m in source_meta)
-    review = review_items(entries, dropped, source_names, outdated, unused, state, launch, now.date(), stale_day, past_dates)
-    write_review(review)
+    review.ordinary |= review_items(entries, dropped, source_names, unused, state, launch, now.date(), stale_day)
+    write_review(REVIEW_FILE, "The daily build found things that need a person's judgment.", review.ordinary)
+    write_review(URGENT_FILE, "The daily build found a problem with a crisis line, a domestic violence program or a shelter. It reports "
+                 "these on the first day, so a site that was only down for a while can show up here. Visitors see a warning after "
+                 f"{WAIT_DAYS} days.", review.urgent)
     STATE.write_text(json.dumps(state, indent=1, sort_keys=True))  # review_items records excluded names
 
     print(f"{len(entries)} resources ({len(raw)} raw, {len(dropped)} excluded) -> {SITE / 'index.html'}")
@@ -722,15 +853,16 @@ def main() -> int:
     broken = [e for e in entries if e.get("link_status") == "broken"]
     if broken:
         print(f"  {len(broken)} links failing today:", *[f"    {e['name']}: {e['url']}" for e in broken], sep="\n")
-    for section, lines in review.items():
+    for section, lines in [*review.urgent.items(), *review.ordinary.items()]:
         print(f"::warning::Needs review: {section} ({len(lines)})" if gha else f"  NEEDS REVIEW: {section}", *[f"    {x}" for x in lines], sep="\n")
     # A failed source still publishes (with cached data and a footer note) rather than taking the page down.
     return 0
 
 
 # ---------- things a person should look at ----------
-# The daily workflow turns build_review.md into one GitHub issue (opened, updated, or closed when clear).
+# The daily workflow turns each of these into a GitHub issue (opened, updated, or closed when clear).
 REVIEW_FILE = ROOT / "build_review.md"
+URGENT_FILE = ROOT / "build_review_urgent.md"  # crisis lines, domestic violence programs and shelters
 NEW_DAYS = 7  # how long a new listing stays on the review list
 
 
@@ -809,12 +941,8 @@ def exclusion_items(entries, dropped, state, today, stale_day) -> dict[str, list
     return out
 
 
-def review_items(entries, dropped, source_names, outdated, unused, state, launch, today, stale_day=False, past_dates=()) -> dict[str, list[str]]:
+def review_items(entries, dropped, source_names, unused, state, launch, today, stale_day=False) -> dict[str, list[str]]:
     out: dict[str, list[str]] = exclusion_items(entries, dropped, state, today, stale_day)
-    if past_dates:
-        out["Dates that have passed but still read as upcoming (update the entry in data/curated/ or data/overrides.json; list event dates under `upcoming`)"] = list(past_dates)
-    if outdated:
-        out["Corrections skipped because the source changed (check whether ours is still needed, then update or delete it in data/overrides.json)"] = outdated
     if unused:
         out["Corrections that match no listing (renamed or gone at the source; re-key or delete in data/overrides.json)"] = unused
     aliases = json.loads(ALIASES.read_text()) if ALIASES.exists() else {}
@@ -852,17 +980,16 @@ def review_items(entries, dropped, source_names, outdated, unused, state, launch
     return out
 
 
-def write_review(review: dict[str, list[str]]) -> None:
+def write_review(path: Path, intro: str, review: dict[str, list[str]]) -> None:
     if not review:
-        REVIEW_FILE.write_text("")
+        path.write_text("")
         return
-    body = ["The daily build found things that need a person's judgment. This issue updates itself after each "
-            "build and closes when the list is empty.", ""]
+    body = [f"{intro} This issue updates itself after each build and closes when the list is empty.", ""]
     for section, lines in review.items():
-        body += [f"### {section}", *[f"- {x}" for x in lines], ""]
+        body += [f"### {section}", *[f"- {x}" for x in sorted(lines)], ""]
     text = "\n".join(body)
     digest = hashlib.sha1(text.encode()).hexdigest()[:12]
-    REVIEW_FILE.write_text(f"{text}\n<!-- review-hash: {digest} -->\n")
+    path.write_text(f"{text}\n<!-- review-hash: {digest} -->\n")
 
 
 if __name__ == "__main__":

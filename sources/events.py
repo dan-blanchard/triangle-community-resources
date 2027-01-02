@@ -7,15 +7,16 @@ import re
 
 SHOW_NEXT = 4  # upcoming dates shown per listing
 
-_MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_abbr) if m}
+_MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_abbr) if m} | {"spr": 5, "sum": 8, "fal": 11}  # not winter: it spans two years
 _MONTH = (r"(?P<month>Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|"
-          r"Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b\.?")
+          r"Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?|[Ss]pring|[Ss]ummer|[Ff]all)\b\.?")
 _DATE = re.compile(rf"\b{_MONTH}(?: (?P<day>\d{{1,2}})(?!\d|:| ?[ap]\.?m))?(?:,? (?P<year>20\d\d))?")
 _YEAR = re.compile(r"\b20\d\d\b")
 _RANGE = re.compile(r"\s*(?:to|through|until|[-–])\s*")
 # Words that make a date a promise about the future (or a list of event dates).
 _AHEAD = re.compile(r"\b(?:upcoming|next|remaining|scheduled|lists?|listed|dates?|through|until|will|reopens?|"
-                    r"expects? to|begins?|starts?|closed (?:some|on|until)|available in|including)\b|\be\.g\.|\b20\d\d:", re.I)
+                    r"expects? to|begins?|starts?|ends?|opens|deadline|due|expires?|closes|apply by|"
+                    r"closed (?:some|on|until)|available in|including|starting|before)\b|\be\.g\.|\b20\d\d:", re.I)
 # A month with no day ("May 2025") usually says when a source was published, so it only counts after these.
 _UNTIL = re.compile(r"\b(?:through|until|by|(?:re)?opens? in|starts? in|begins? in)(?: (?:early|mid|late))?[ -]$", re.I)
 # Dates that say when something was checked, published or last changed.
@@ -40,6 +41,20 @@ def add_upcoming(e: dict, today: dt.date) -> bool:
             parts.append(f"{when} ({x['text']})" if x.get("text") else when)
         e["notes"] = f"Upcoming: {'; '.join(parts)}. {e.get('notes') or ''}".strip()
     return bool(events) and not ahead
+
+
+# "The 2027 schedule isn't posted yet": true when written, and worth looking for again later.
+_NOT_YET = re.compile(r"(?:n['’]t|\bnot|\bno)\b[^.;]*\b(?:posted|announced|published|scheduled|set|listed)\b[^.;]*\b(?:yet|as of)\b"
+                      r"|(?:n['’]t|\bnot) yet (?:been )?(?:posted|announced|published|scheduled|set|listed)\b", re.I)
+LOOK_AGAIN_DAYS = 21
+
+
+def look_again(e: dict, today: dt.date) -> list[str]:
+    """Sentences saying something wasn't out yet, once the entry was last checked a few weeks ago."""
+    if e.get("checked") and (today - dt.date.fromisoformat(e["checked"])).days < LOOK_AGAIN_DAYS:
+        return []
+    return [s.strip() for f in ("description", "hours", "access", "notes")
+            for s in _SENTENCE.split(e.get(f) or "") if _NOT_YET.search(s)]
 
 
 def _last_day(m: re.Match, year: int) -> dt.date | None:

@@ -14,7 +14,7 @@
   "access": "Adults 19–64 who qualify for Medicaid or SNAP/EBT, or whose household income is under $35,000. Needs a free Umo account (app) and an online sign-up form.",
   "cost": "free",
   "source_url": "https://gotriangle.org/transit-assistance-pass",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "To sign up: download the Umo app and make an account, then fill out the TAP form on GoTriangle's site using the same email. Call 919-485-RIDE (7433) if you need help activating the pass. The page names GoRaleigh and GoTriangle buses only; GoDurham and GoCary are already fare-free. GoRaleigh's fare page lists the same program."
  },
  {
@@ -32,8 +32,8 @@
   "access": "Free with GoPass: seniors 65+ and youth 13–18 (parent or guardian signs them up). Discount GoPass for riders with a disability. Each needs a free Umo account and an online form.",
   "cost": "some_free",
   "source_url": "https://gotriangle.org/fares-and-passes/",
-  "checked": "2026-11-10",
-  "notes": "To sign up: make a Umo account, then fill out the Senior, Youth or Disability GoPass form on gotriangle.org. Senior and youth GoPasses also cover GoRaleigh buses. Low-income adults: see the Transit Assistance Pass. Call 919-485-RIDE (7433) for trip planning across all Triangle bus systems. Free with a GoPass for seniors 65+, youth 13-18 and Transit Assistance Pass holders; others pay $2.50 ($1.25 discount fare)."
+  "checked": "2027-01-01",
+  "notes": "To sign up: make a Umo account, then fill out the Senior, Youth or Disability GoPass form on gotriangle.org. Senior and youth GoPasses also cover GoRaleigh buses. Low-income adults: see the Transit Assistance Pass. You can also call for help planning a trip."
  },
  {
   "name": "GoRaleigh buses – free & half-fare programs",
@@ -47,11 +47,11 @@
   "url": "https://goraleigh.org/fare-faqs/",
   "phone": "919-485-7433 (919-485-RIDE)",
   "hours": "",
-  "access": "Free after you sign up for a GoPass benefit code: seniors 65+; youth 13–18; children 12 and under with an adult; adults 19–64 on Medicaid or SNAP/EBT or with household income under $35,000 (Transit Assistance Pass). Half fare: people with a disability (GoRaleigh RF ID card) and Medicare card holders.",
+  "access": "Children 12 and under ride free with an adult (bring an ID card if the child is taller than 60 inches). Seniors 65+ ride free: one GoRaleigh page says showing ID is enough, and another says to sign up for a GoPass code, so call if you only have ID. Free after you sign up for a GoPass benefit code: youth 13–18; adults 19–64 on Medicaid or SNAP/EBT or with household income under $35,000 (Transit Assistance Pass). Half fare: people with a disability (GoRaleigh RF ID card) and Medicare card holders.",
   "cost": "some_free",
   "source_url": "https://goraleigh.org/fare-faqs/",
-  "checked": "2026-11-10",
-  "notes": "Medicare card holders get a reduced-fare ID at the GoRaleigh Station information booth. Other passes are set up online through GoTriangle and the Umo app. Without a smartphone you need a GoPass Umo card ($5 in person, $6 by mail). Without a pass: one ride $1.25, day pass $2.50, 7-day pass $12, 31-day pass $40 (reduced: $0.60 / $1.25 / $6 / $20). Free for seniors, youth, kids and income-qualified adults (TAP card); others pay $1.25 a ride or $0.60 reduced."
+  "checked": "2027-01-01",
+  "notes": "Medicare card holders get a reduced-fare ID at the GoRaleigh Station information booth. Other passes are set up online through GoTriangle and the Umo app. Without a smartphone you need a GoPass Umo card ($5 in person, $6 by mail). Without a pass: one ride $1.25, day pass $2.50, 7-day pass $12, 31-day pass $40 (reduced: $0.60 / $1.25 / $6 / $20). If you pay with Umo, you never pay more than $2.50 a day, $10 a week or $40 a month."
  },
  {
   "name": "GoCary – fare-free buses",
@@ -68,7 +68,7 @@
   "access": "Open to everyone; no pass needed.",
   "cost": "free",
   "source_url": "https://gocary.org/fares-and-passes-gocary/",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "GoCary's Ticket Assistance Program helps Cary residents on Medicaid, SSI or SNAP with Door to Door fares; email BetterTransit@GoCary.org."
  },
  {
@@ -104,7 +104,7 @@
   "access": "ADA-eligible people with a disability. Apply with Part A (you) and Part B (signed by a physician or agency official); an in-person interview follows and a decision comes within 21 business days. Eligibility lasts 2 years. Book 1 to 14 days ahead.",
   "cost": "some_free",
   "source_url": "https://raleighnc.gov/go-raleigh-access",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "A trip costs $2.50 one way, paid from an account you load at the call center or in person. Riders on Medicaid or SNAP/EBT, or with household income under $35,000, ride Access free with the Transit Assistance Pass. No service on Thanksgiving or Christmas. Free with a Transit Assistance Pass (Medicaid, SNAP or income under $35,000); otherwise $2.50 each way."
  },
  {
@@ -155,11 +155,11 @@
   "url": "https://www.wake.gov/departments-government/social-services/programs-services/gowake-smartride-ne",
   "phone": "919-212-7005",
   "hours": "Mon–Fri 6 am–7 pm",
-  "access": "Open to the general public. Anyone under 18 riding without a guardian must be registered and show ID.",
+  "access": "Open to the general public, though the county also says riders should live in the service area. Middle and high school students have to register through the county's online survey first, or they'll be refused a ride. Anyone under 18 riding without a guardian must be registered and show ID.",
   "cost": "free",
   "source_url": "https://www.wake.gov/departments-government/social-services/programs-services/gowake-smartride-ne",
-  "checked": "2026-11-10",
-  "notes": "Book in the GoAccess! app or call the GoWake Access call center at 919-212-7005; you don't need a smartphone. You meet the van at a pickup spot and may share the ride. Vehicles are ADA-accessible."
+  "checked": "2027-01-01",
+  "notes": "Book up to 24 hours ahead in the GoAccess! app or call the GoWake Access call center at 919-212-7005; you don't need a smartphone. You meet the van at a pickup spot and may share the ride. Vehicles are ADA-accessible."
  },
  {
   "name": "GoRaleigh MicroLink – Fuquay-Varina (free on-demand rides)",
@@ -176,7 +176,7 @@
   "access": "Open to anyone in the zone. Children 12 and under ride with an adult. On-demand only, with no advance booking.",
   "cost": "free",
   "source_url": "https://www.fuquay-varina.org/508/MicroLinkBus",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "The Town of Fuquay-Varina says it is currently fare-free. Request rides in the MicroLink app or by phone. The service area includes Rex Hospital in Holly Springs. GoRaleigh info: https://goraleigh.org/MicroLink"
  },
  {
@@ -194,7 +194,7 @@
   "access": "Open to anyone in the zone. Children 12 and under ride with an adult. On-demand only, with no advance booking.",
   "cost": "",
   "source_url": "https://goraleigh.org/MicroLink",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Book in the MicroLink app or by phone. GoRaleigh's page still gives an outdated fare-free date (June 30, 2025), so call to confirm the current fare."
  },
  {
@@ -296,11 +296,11 @@
   ],
   "org_type": "public",
   "description": "Free rides for Durham County Medicaid members with no other way to get to medical appointments, including doctors, hospitals, dialysis and dental. Rides may be a bus ticket or a van.",
-  "address": "200 E. Main St., Durham, NC 27701",
+  "address": "414 E. Main St., Durham, NC 27701",
   "url": "https://dconc.gov/county-departments/departments-f-z/social-services/aging-and-adult-services/non-emergency-medicaid-transportation",
   "phone": "919-560-8607 (after 5:30 p.m.: 919-560-8364)",
   "hours": "",
-  "access": "Active Medicaid and a phone assessment by a DSS worker. Covers trips in Durham County, Brier Creek and Chapel Hill; other trips need special approval.",
+  "access": "Active Medicaid and a phone assessment by a DSS worker. Covers trips in Durham County, Brier Creek and Chapel Hill; other trips need special approval. Ask at least 4 days before the appointment. Riders under 18 need an adult with them.",
   "cost": "free",
   "source_url": "https://dconc.gov/county-departments/departments-f-z/social-services/aging-and-adult-services/non-emergency-medicaid-transportation",
   "checked": "2027-01-01",
@@ -337,12 +337,12 @@
   "address": "2121 Umstead Rd., Durham, NC 27712",
   "url": "https://www.agingforwarddurham.org/",
   "phone": "919-489-2217",
-  "hours": "Mon–Fri 8 a.m.–5 p.m., depending on volunteer availability",
+  "hours": "Mon–Fri 8 am–5 pm, depending on volunteers (part of the site says until 6 pm, so ask if you need a late ride)",
   "access": "People 65 or older living independently in Durham County north of I-85 who no longer drive or can't drive to an appointment. Must be able to walk; can't take wheelchair users or rides to procedures after which you can't walk. Up to two family members or caregivers may ride along.",
   "cost": "free",
   "source_url": "https://www.agingforwarddurham.org/faq",
-  "checked": "2026-11-10",
-  "notes": "Request a ride with the 'Sign Up to Ride' form on the website or call 919-489-2217. Health care trips only (no grocery or errand rides yet). Trips over 20 miles are harder to fill. English-only drivers."
+  "checked": "2027-01-01",
+  "notes": "Request a ride with the 'Sign Up to Ride' form on the website or call 919-489-2217. Health care trips only (no grocery or errand rides yet). Trips over 20 miles are harder to fill. Drivers speak English only, so bring someone to interpret if you need it."
  },
  {
   "name": "Orange County Public Transportation – fare-free buses & ADA paratransit",
@@ -359,7 +359,7 @@
   "access": "Buses: open to all. ADA paratransit: people whose disability keeps them from using the buses, within 3/4 mile of an OCPT route. The application must be signed by a doctor, and registration takes about 21 business days.",
   "cost": "free",
   "source_url": "https://orangecountync.gov/261/Transportation",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Fixed routes went fare-free in January 2026 as a one-year pilot. The county still lists them as free and hasn't announced that fares are coming back. Older adults who need rides while an application is pending can call the Department on Aging at 919-717-1853. Same-day OCPT OnDemand rides cost $5 each way (no cash); book in the OnDemand app or at 919-245-2004."
  },
  {
@@ -377,7 +377,7 @@
   "access": "Book at least two business days and up to seven days ahead. Residents travelling to or from a rural part of Orange County, older adults and people with disabilities, and DSS Work First / workforce clients or job seekers. You must first send in a Client Certification / Service Request form; processing takes about a month (21 business days).",
   "cost": "some_free",
   "source_url": "https://orangecountync.gov/1316/Demand-Response-Services",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "EDTAP and rural general public trips are $3 one way. Employment trips (job interviews, work, training, GED classes, child care drop-off for working parents) are $0. Older adults waiting on approval can call the Department on Aging at 919-717-1853. Work and job-training rides are free; senior, disability and rural rides are $3 each way."
  },
  {
@@ -388,16 +388,16 @@
    "Health Care & Harm Reduction"
   ],
   "org_type": "public",
-  "description": "Medicaid rides for Orange County residents, arranged by the Department of Social Services and driven by Orange County Public Transportation.",
+  "description": "Medicaid rides for Orange County residents, arranged by the Department of Social Services. You may ride by bus, van, rideshare or another way Medicaid approves.",
   "address": "",
-  "url": "https://orangecountync.gov/1316/Demand-Response-Services",
+  "url": "https://www.orangecountync.gov/450/Adult-Medicaid",
   "phone": "919-245-2774 (leave a voicemail)",
   "hours": "",
-  "access": "Orange County Medicaid members; DSS pre-qualifies riders.",
+  "access": "Orange County Medicaid members; DSS pre-qualifies riders. Ask at least 4 days before the appointment.",
   "cost": "free",
-  "source_url": "https://orangecountync.gov/1316/Demand-Response-Services",
-  "checked": "2026-11-10",
-  "notes": "Leave a voicemail at 919-245-2774 to set up Medicaid rides. Per NC Medicaid, county DSS handles NC Medicaid Direct members; members of a health plan call their plan (see the NC Medicaid NEMT entry)."
+  "source_url": "https://www.orangecountync.gov/450/Adult-Medicaid",
+  "checked": "2027-01-01",
+  "notes": "Leave a voicemail at 919-245-2774 to set up Medicaid rides. Have your Medicaid number, the appointment date and time, and the address ready. Per NC Medicaid, county DSS handles NC Medicaid Direct members; members of a health plan call their plan (see the NC Medicaid NEMT entry)."
  },
  {
   "name": "Orange County Department on Aging – Volunteer Driver Program",
@@ -414,7 +414,7 @@
   "access": "Older adults in Orange County; register for rides through the Transportation Specialist.",
   "cost": "",
   "source_url": "https://orangecountync.gov/261/Transportation",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Call Brandi Beeker, Transportation Specialist, at 919-717-1853 to register for a ride or get help with options. The department also offers free bus-riding classes and travel training."
  },
  {
@@ -432,7 +432,7 @@
   "access": "People with a permanent or temporary impairment that keeps them from using the buses. The application must be completed by you and your medical provider. Temporary service may be possible; call 919-969-4920. Book 1 to 14 days ahead.",
   "cost": "free",
   "source_url": "https://www.chapelhillnc.gov/Transportation-and-Parking/EZ-Rider",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "The page doesn't list a fare; Chapel Hill Transit's buses are fare-free. Subscription trips are available for regular rides, and will-call returns are for medical trips only. Drivers help with up to 4 shopping bags."
  },
  {
@@ -487,8 +487,8 @@
   "access": "NC Medicaid Standard Plan, Tailored Plan, EBCI Tribal Option or NC Medicaid Direct members. Ask at least 2 days before the appointment (Medicaid Direct: at least 4 days). No advance notice needed for urgent trips such as hospital discharge or the pharmacy.",
   "cost": "free",
   "source_url": "https://medicaid.ncdhhs.gov/nemt",
-  "checked": "2026-11-10",
-  "notes": "Call the number for your health plan; it's on the back of your Medicaid ID card. NC Medicaid Direct members call their county DSS: Wake via GoWake Access 919-212-7005, Durham 919-560-8607, Orange 919-245-2774. Not sure of your plan? NC Medicaid Enrollment Broker: 1-833-870-5500. A caregiver can ride along, and riders under 18 need an adult. Report ride problems to your plan."
+  "checked": "2027-01-01",
+  "notes": "Call the number for your health plan; it's on your health plan ID card. NC Medicaid Direct members call their county DSS: Wake via GoWake Access 919-212-7005, Durham 919-560-8607, Orange 919-245-2774. Wake asks for at least three business days' notice, so call earlier than 4 days ahead if a weekend or holiday falls in between. Durham riders have to finish a transportation assessment before their first ride. Not sure of your plan? NC Medicaid Enrollment Broker: 1-833-870-5500. A caregiver can ride along, and riders under 18 need an adult. Report ride problems to your plan."
  },
  {
   "name": "The Center for Volunteer Caregiving – volunteer rides",
@@ -542,7 +542,7 @@
   "access": "No direct applications: you must be referred by a partner agency after at least 4 months in one of its programs. Also need a valid NC driver's license, proof of a job, and no other vehicle in the household. Must attend an orientation and show proof of insurance.",
   "cost": "low_cost_membership",
   "source_url": "https://wheels4hope.org/apply",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "notes": "Cost to the recipient: $500 plus NC DMV title transfer fees and taxes, sent in with the agency's application. The title transfers to you one year after you get the car. Ask your case worker, or see the list of Triangle partner agencies at https://www.wheels4hope.org/triangleagencies Cars cost $500 plus DMV title fees and taxes."
  }
 ]

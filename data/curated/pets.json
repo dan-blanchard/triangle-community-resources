@@ -26,7 +26,7 @@
       "Domestic & Sexual Violence"
     ],
     "org_type": "nonprofit",
-    "description": "Free Pet Helpline for any pet problem. Its Temporary Pet Housing program places pets in volunteer foster homes during a housing crisis or domestic violence so owners can get them back later.",
+    "description": "Free Pet Helpline for any pet problem. Its Temporary Pet Housing program places pets in volunteer foster homes during a crisis so owners can get them back later.",
     "address": "200 Petfinder Lane, Raleigh, NC 27603",
     "url": "https://spcawake.org/helpline/",
     "phone": "(919) 772-2326",
@@ -34,8 +34,8 @@
     "access": "Start with the online Helpline form and choose 'Temporary Pet Housing'. Temporary housing is offered only on a very limited basis; if they can help, staff contact you within two business days.",
     "cost": "free",
     "source_url": "https://spcawake.org/helpline/",
-    "checked": "2026-11-10",
-    "notes": "The Helpline form also covers pet food, vet care, behavior and rehoming. Spanish is available on the website."
+    "checked": "2027-01-01",
+    "notes": "The Helpline form also covers pet food, vet care, behavior and rehoming. Spanish is available on the website. Pets are taken in by appointment only. The adoption center at the address above is open daily 11 am–6 pm. The page doesn't say what temporary housing costs, so ask."
   },
   {
     "name": "SPCA Wake – Saving Lives Spay/Neuter Clinic",
@@ -198,12 +198,12 @@
     "address": "820 Beacon Lake Dr, Raleigh, NC 27610",
     "url": "https://www.wake.gov/departments-government/animal-services/pet-owners",
     "phone": "(919) 212-7387",
-    "hours": "",
+    "hours": "Office Mon–Fri 8:30 am–6 pm",
     "access": "Euthanasia is for Wake County residents by appointment. Staff need details about the pet first.",
     "cost": "free",
     "source_url": "https://www.wake.gov/departments-government/animal-services/pet-owners",
-    "checked": "2026-11-10",
-    "notes": "The dog-friendly housing list (April 2025, English and Spanish) names apartments with no breed restrictions. The county's events page doesn't list any rabies or microchip clinics right now."
+    "checked": "2027-01-01",
+    "notes": "The dog-friendly housing list (April 2025, in English) names apartments with no breed restrictions. The county's events page doesn't list any rabies or microchip clinics right now."
   },
   {
     "name": "APS of Durham – Community Pet Pantry at The Salvation Army",
@@ -218,11 +218,14 @@
     "url": "https://www.apsofdurham.org/pet-owner-resources/assistance-for-pet-owners/",
     "phone": "(919) 688-7306 ext. 67101",
     "hours": "",
-    "access": "Must live in Durham County. Food is given out as available. Call The Salvation Army number for pickup details.",
+    "access": "Must live in Durham County. Food is given out as available. Pickup hours for pet food aren't posted, so call The Salvation Army number first.",
     "cost": "free",
     "source_url": "https://www.apsofdurham.org/pet-owner-resources/assistance-for-pet-owners/",
-    "checked": "2026-11-10",
-    "notes": ""
+    "checked": "2027-01-01",
+    "notes": "",
+    "unconfirmed": [
+      "cost"
+    ]
   },
   {
     "name": "APS of Durham – Spay & Neuter Community Assistance Program",
@@ -236,11 +239,11 @@
     "url": "https://www.apsofdurham.org/pet-owner-resources/spay-neuter/",
     "phone": "(919) 560-0640",
     "hours": "Shelter: Mon–Tue 11am–5pm, Wed 11am–6pm, Thu–Fri 11am–5pm, Sat 10am–4pm, Sun closed",
-    "access": "Durham County residents only; other restrictions apply. Fill out the online application. APS contacts you with a date if one is available, and appointments each month are limited.",
+    "access": "Durham County residents only; other restrictions apply. The online application puts you on a waiting list, and appointments each month are limited. If you get one, APS emails you a payment link, and paying confirms the appointment.",
     "cost": "",
     "source_url": "https://www.apsofdurham.org/pet-owner-resources/spay-neuter/",
-    "checked": "2026-11-10",
-    "notes": "The price is not listed online. For free help with a dog's behavior, email behaviorhelp@apsofdurham.org."
+    "checked": "2027-01-01",
+    "notes": "The price is not listed online. For free help with a dog's behavior, email behaviorhelp@apsofdurham.org. The shelter also closes on Durham County holidays."
   },
   {
     "name": "Durham County Sheriff's Office Animal Services – $10 Rabies Vaccinations",
@@ -250,15 +253,18 @@
     ],
     "org_type": "public",
     "description": "Low-cost rabies shots for cats and dogs at the Sheriff's Animal Services office.",
-    "address": "Animal Services office, Glenn Rd, Durham, NC",
-    "url": "https://dconc.gov/DurhamCo-News/rabies-foxes.htm",
+    "address": "Animal Services office, 3005 Glenn Rd, Durham, NC",
+    "url": "https://www.durhamsheriff.com/services/animal-services",
     "phone": "(919) 560-0630",
     "hours": "Tuesdays, Wednesdays and Thursdays, by appointment",
-    "access": "Appointment only. Call to schedule.",
+    "access": "Call first. The county says by appointment only. The sheriff's website says you can walk in on Tuesdays and Thursdays, 10 am–noon and 2–4 pm.",
     "cost": "low_cost_membership",
     "source_url": "https://dconc.gov/DurhamCo-News/rabies-foxes.htm",
-    "checked": "2026-11-10",
-    "notes": "$10 per pet (county notice dated Aug 2025). Rabies vaccination is required by NC law. Rabies shots are $10 per pet, by appointment."
+    "checked": "2027-01-01",
+    "notes": "$10 per pet, in cash, exact change only. Pets must be at least 4 months old. Keep dogs on a leash and cats in a carrier. NC law requires rabies shots.",
+    "unconfirmed": [
+      "hours"
+    ]
   },
   {
     "name": "Beyond Fences",
@@ -276,7 +282,7 @@
     "access": "Serves people living in poverty in underserved Durham neighborhoods. Email info@beyondfences.org.",
     "cost": "free",
     "source_url": "https://www.beyondfences.org/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Formerly Coalition to Unchain Dogs. APS of Durham's Safety Net page lists the service area as ZIP codes 27701, 27703 and 27707."
   },
   {
@@ -321,12 +327,7 @@
   },
   {
     "name": "Orange County Animal Services – Low-Cost Vaccine & Microchip Clinic (Chapel Hill)",
-    "upcoming": [
-     {"date": "2027-02-27"},
-     {"date": "2027-04-10"},
-     {"date": "2027-09-18"},
-     {"date": "2027-11-13"}
-    ],
+    "upcoming": [{"date": "2027-02-27"}, {"date": "2027-04-10"}, {"date": "2027-09-18"}, {"date": "2027-11-13"}],
     "city": "Chapel Hill",
     "categories": [
       "Pet Care"
@@ -340,7 +341,7 @@
     "access": "Orange County residency not required. No appointment is mentioned; expect a wait. Dogs on a leash, cats in carriers (one per carrier). Cash or card.",
     "cost": "low_cost_membership",
     "source_url": "https://www.orangecountync.gov/308/Low-Cost-Clinics",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Free distemper vaccines are provided by Petco Love. A 3-year rabies shot requires a previous rabies certificate (a tag alone isn't enough). Dates may change, so check the page. Distemper vaccines are free; rabies shots $10; microchips $35."
   },
   {
@@ -382,12 +383,12 @@
     "address": "1601 Eubanks Road, Chapel Hill, NC 27516",
     "url": "https://www.orangecountync.gov/3647/Housing-Assistance",
     "phone": "(919) 942-7387",
-    "hours": "",
+    "hours": "Mon–Fri 10 am–6 pm; Sat 10 am–5 pm",
     "access": "Email petsupport@orangecountync.gov or call.",
     "cost": "free",
     "source_url": "https://www.orangecountync.gov/3647/Housing-Assistance",
-    "checked": "2026-11-10",
-    "notes": "The page also lists pet-friendly rental searches and national emergency pet-boarding programs for domestic violence survivors and people experiencing homelessness (RedRover Safe Escape, Safe Havens for Pets). The county's Veterinary Care Assistance Program is paused."
+    "checked": "2027-01-01",
+    "notes": "The page also lists pet-friendly rental searches and national emergency pet-boarding programs for domestic violence survivors and people experiencing homelessness (RedRover Safe Escape, Safe Havens for Pets). A domestic violence advocate has to apply to RedRover Safe Escape for you. The county's Veterinary Care Assistance Program is paused."
   },
   {
     "name": "Orange Congregations in Mission (OCIM) – Food Pantry for People and Pets",
@@ -402,10 +403,10 @@
     "url": "https://www.ocimnc.org/",
     "phone": "(919) 732-6194",
     "hours": "Office Mon–Fri 9am–5pm (food pickup ends at 4:30pm)",
-    "access": "The pantry needs a referral from county Social Services, the Health Department (WIC), an Orange County Schools social worker, a mental health case manager or an OCIM member church. Call to ask about pet food and whether it needs a referral too.",
+    "access": "The pantry needs a referral from county Social Services, the Health Department (WIC), an Orange County Schools social worker, a mental health case manager or an OCIM member church. A smaller amount of food, from the federal TEFAP program, needs no referral: pick it up Mon–Fri 9 am–4:30 pm, starting the Wednesday after the 2nd Tuesday of each month, until it runs out. Call to ask about pet food and whether it needs a referral.",
     "cost": "free",
     "source_url": "https://www.orangecountync.gov/2414/Pet-Food-Assistance",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "OCIM's own website doesn't describe the pet food, so call first."
   },
   {
@@ -418,13 +419,13 @@
     "org_type": "nonprofit",
     "description": "Free pet food and supplies delivered to Meals on Wheels clients, plus free or discounted vet care and rabies shots through partner vets and Orange County Animal Services.",
     "address": "",
-    "url": "https://www.mowocnc.org/mowocnc-loves-pets",
+    "url": "https://www.mowocnc.org/kibble-care",
     "phone": "(919) 942-2958 ext. 4",
     "hours": "",
     "access": "For Meals on Wheels Orange County clients (older, homebound or recovering adults). Call the Client Services Coordinator.",
     "cost": "free",
-    "source_url": "https://www.mowocnc.org/mowocnc-loves-pets",
-    "checked": "2026-11-10",
+    "source_url": "https://www.mowocnc.org/kibble-care",
+    "checked": "2027-01-01",
     "notes": "Partners are Paws4Ever, Feeders, Paws at the Corner, DEGA Mobile Veterinary Care and Kindred Heart Animal Hospital."
   },
   {
@@ -442,7 +443,7 @@
     "access": "Chatham County residents with household income of $50,000 or less. Mail the application (English or Spanish) with proof of income and the $20 co-pay. Vouchers are mailed within about 7 days. Up to 10 owned pets per household.",
     "cost": "low_cost_membership",
     "source_url": "https://www.chathamanimalrescue.org/spay-neuter-resources/",
-    "checked": "2026-11-10",
+    "checked": "2027-01-01",
     "notes": "Use the voucher at participating Chatham County vets. CARE covers extra costs for pets in heat or pregnant. When funding allows, it runs no-co-pay campaigns ('3 for FREE'). In 2025, 379 surgeries were done through Lillie's Fund. $20 co-pay per pet covers surgery, vaccines, pain medicine and an optional microchip."
   },
   {

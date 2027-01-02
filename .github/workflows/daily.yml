@@ -37,28 +37,37 @@ jobs:
       - name: Scrape, check links, render
         run: uv run build.py
 
-      # One open "build-review" issue lists what needs a person's judgment (build_review.md).
-      # Opened when something turns up, updated with a comment when the list changes, closed when clear.
-      - name: Open, update or close the review issue
+      # Two issues list what needs a person's judgment: "build-review" for most things, and "urgent-review" for
+      # crisis lines, domestic violence programs and shelters, which mentions the owner on the first day.
+      # Each is opened when something turns up, gets a comment when its list changes, and closes when clear.
+      - name: Open, update or close the review issues
         env:
           GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
         run: |
-          gh label create build-review --color FBCA04 --description "Daily build found something to review" --force >/dev/null
-          num=$(gh issue list --label build-review --state open --json number --jq '.[0].number // empty')
-          if [ -s build_review.md ]; then
-            new=$(grep -o 'review-hash: [0-9a-f]*' build_review.md || true)
-            if [ -z "$num" ]; then
-              gh issue create --title "Daily build: needs review" --label build-review --body-file build_review.md
-            else
-              old=$(gh issue view "$num" --json body --jq .body | grep -o 'review-hash: [0-9a-f]*' || true)
-              if [ "$new" != "$old" ]; then
-                gh issue edit "$num" --body-file build_review.md
-                gh issue comment "$num" --body "The list changed in the $(date -u +%F) build; see the updated description."
+          sync_issue() {  # label, title, file, mention
+            local label=$1 title=$2 file=$3 mention=$4 num old new body
+            num=$(gh issue list --label "$label" --state open --json number --jq '.[0].number // empty')
+            if [ -s "$file" ]; then
+              new=$(grep -o 'review-hash: [0-9a-f]*' "$file" || true)
+              body="${mention:+$mention$'\n\n'}$(cat "$file")"
+              if [ -z "$num" ]; then
+                gh issue create --title "$title" --label "$label" --body "$body"
+              else
+                old=$(gh issue view "$num" --json body --jq .body | grep -o 'review-hash: [0-9a-f]*' || true)
+                if [ "$new" != "$old" ]; then
+                  gh issue edit "$num" --body "$body"
+                  gh issue comment "$num" --body "${mention:+$mention }The list changed in the $(date -u +%F) build; see the updated description."
+                fi
               fi
+            elif [ -n "$num" ]; then
+              gh issue close "$num" --comment "Nothing to review as of the $(date -u +%F) build."
             fi
-          elif [ -n "$num" ]; then
-            gh issue close "$num" --comment "Nothing to review as of the $(date -u +%F) build."
-          fi
+          }
+          gh label create build-review --color FBCA04 --description "Daily build found something to review" --force >/dev/null
+          gh label create urgent-review --color B60205 --description "Problem with a crisis line, domestic violence program or shelter" --force >/dev/null
+          sync_issue urgent-review "Check today: crisis line, domestic violence program or shelter" build_review_urgent.md "@$OWNER"
+          sync_issue build-review "Daily build: needs review" build_review.md ""
 
       - name: Save history (first-seen dates, link-failure streaks, geocode + logo caches)
         run: |

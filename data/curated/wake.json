@@ -9,94 +9,16 @@
    "Mutual Aid & Organizing"
   ],
   "org_type": "mutual_aid",
-  "description": "Volunteer collective sharing free vegan meals, groceries, toiletries and often clothing downtown. Also takes requests for grocery and diaper deliveries.",
+  "description": "Volunteer collective sharing free vegan meals, groceries, toiletries and often clothing downtown. Also delivers diapers by request. Grocery deliveries are on pause.",
   "address": "Moore Square, 201 S Blount St, Raleigh, NC 27601",
   "url": "https://fnbraleigh.neocities.org/",
   "phone": "(919) 346-6028",
   "hours": "Saturdays 3–5 pm; Tuesdays 7:30–9 pm",
-  "access": "Anyone; no ID, no sign-up",
+  "access": "Free to anyone",
   "cost": "free",
   "source_url": "https://linktr.ee/FNBRaleigh",
-  "notes": "Saturday sharing is at the Martin St side across from Moore Square, around 4 E Martin St. In extreme weather it may run only 3–4 pm, and it ends early when food runs out. Clothing usually goes in the first hour. Contact: fnbraleigh@gmail.com, or text the number above.",
-  "checked": "2026-11-10"
- },
- {
-  "name": "Raleigh United Mutual Aid Hub (RUMAH)",
-  "city": "Raleigh",
-  "categories": [
-   "Mutual Aid & Organizing",
-   "Classes, Computers & Wi-Fi",
-   "Gardens & Seeds"
-  ],
-  "org_type": "mutual_aid",
-  "description": "Volunteer-run, community-funded social center (since 2023). Collects and distributes donations for local groups and hosts free community dinners, clothing swaps, mending circles, workshops, a community garden and a coworking space. Keeps a public Triangle resource directory.",
-  "address": "1230 Green St, Raleigh, NC 27603",
-  "url": "https://raleighmutualaid.info/",
-  "phone": "",
-  "hours": "See public calendar on website",
-  "access": "Open to all; sober space",
-  "cost": "free",
-  "source_url": "https://raleighunitedmutualaidhub.substack.com/about",
-  "notes": "RUMAH moved here from Hillsborough St. in 2026. It opens for posted events and open hours, so check the calendar first. Instagram: @raleighunitedmutualaidhub. Email: contact.rumah@gmail.com.",
-  "checked": "2026-11-10"
- },
- {
-  "name": "Raleigh Really Really Free Market",
-  "city": "Raleigh",
-  "categories": [
-   "Free Stuff",
-   "Clothing & Household",
-   "Mutual Aid & Organizing"
-  ],
-  "org_type": "mutual_aid",
-  "description": "Monthly free market where nothing is bought or sold: bring what you can, take what you need. Skill shares too (past markets had free haircuts and bike-repair lessons).",
-  "address": "Eliza Pool Park, 1600 Fayetteville St, Raleigh, NC 27603",
-  "url": "https://raleighrrfm.straw.page",
-  "phone": "",
-  "hours": "2nd Sunday of each month, 11 am–1 pm (rain date: following Sunday)",
-  "access": "No sign-up needed, just show up",
-  "cost": "free",
-  "source_url": "https://raleighrrfm.straw.page",
-  "notes": "Masks encouraged and provided. Please take unclaimed items home. Instagram: @raleighrrfm_; email raleighrrfm0@gmail.com.",
-  "checked": "2026-11-10"
- },
- {
-  "name": "Raleigh Community Kickstand",
-  "city": "Raleigh",
-  "categories": [
-   "Transportation",
-   "Make & Fix"
-  ],
-  "org_type": "cooperative",
-  "description": "All-volunteer community bike co-op (since 2017). Free bike repairs and maintenance lessons, and gives away refurbished bikes, with a focus on people facing housing insecurity.",
-  "address": "Oak City Cares, 1430 S Wilmington St, Raleigh, NC 27603",
-  "url": "https://raleighcommunitykickstand.org/",
-  "phone": "",
-  "hours": "Monthly repair and bike giveaway: 2nd Saturday, 1–3 pm",
-  "access": "Walk up; first come, first served",
-  "cost": "free",
-  "source_url": "https://raleighcommunitykickstand.org/",
-  "notes": "Also runs pop-up repair events around Raleigh (see calendar on site) and community shop hours at its storage space. Email volunteer@raleighcommunitykickstand.org for the gate code. General contact: info@raleighcommunitykickstand.org.",
+  "notes": "Saturday sharing is at the Martin St side across from Moore Square, around 4 E Martin St. In extreme weather it may run only 3–4 pm, and it ends early when food runs out. Clothing usually goes in the first hour. Contact: fnbraleigh@gmail.com, or text the number above. For diapers, sign up by the 1st to get them mid-month. For diaper and clothing requests, text (919) 307-6606.",
   "checked": "2027-01-01"
- },
- {
-  "name": "Triangle Tenant Union",
-  "city": "Triangle-wide",
-  "categories": [
-   "Housing & Shelter",
-   "Mutual Aid & Organizing"
-  ],
-  "org_type": "community_org",
-  "description": "Member-run tenant union, part of the NC Tenants Union, covering Raleigh, Durham and Chapel Hill. Helps tenants form associations in their buildings and neighborhoods to fight rent hikes, displacement and unsafe conditions.",
-  "address": "",
-  "url": "https://triangletenantunion.org",
-  "phone": "",
-  "hours": "",
-  "access": "Any tenant; landlords can't join. Join through the website, or by email if the online form isn't working.",
-  "cost": "low_cost_membership",
-  "source_url": "https://triangletenantunion.org",
-  "notes": "This is organizing, not a service agency, and members pay dues. Email: triangletenantunion@gmail.com; Instagram: @triangletenants.",
-  "checked": "2026-11-10"
  },
  {
   "name": "Oak City Cares",
@@ -113,11 +35,11 @@
   "address": "1430 S Wilmington St, Raleigh, NC 27603",
   "url": "https://oakcitycares.org/",
   "phone": "(984) 344-9599",
-  "hours": "Mon–Fri 9 am–5 pm (last shower 4:30, last laundry 3:30); Sat, Sun and holidays meals at 9 am, 12:30 pm and 3 pm",
+  "hours": "Mon–Fri 9 am–5 pm (last shower 4:30, last laundry 3:30). Sat and Sun meals at 9 am, noon or 12:30, and 3 pm; times can differ on holidays.",
   "access": "Walk-in; no appointment; no fees",
   "cost": "free",
   "source_url": "https://oakcitycares.org/services/",
-  "notes": "GoRaleigh route 21 from downtown. Care Coordinators see people Mon–Fri 9 am–3 pm (until 1 pm on Wednesdays). Shelter referrals are in person only. Amplify Health (formerly Advance Community Health) runs walk-in primary care here Mon, Tue and Thu 9 am–1 pm.",
+  "notes": "GoRaleigh route 21 from downtown. Care Coordinators see people Mon–Fri 9 am–3 pm (until 1 pm on Wednesdays). Shelter referrals are in person only. Amplify Health (formerly Advance Community Health) runs a clinic here, but the two groups post different hours, so call Amplify at (919) 833-3111. For weekend meals, use the side entrance. Oak City Cares doesn't help pay rent, deposits or utility bills.",
   "checked": "2027-01-01"
  },
  {
@@ -140,8 +62,8 @@
   "access": "Unaccompanied women; same-day intake",
   "cost": "free",
   "source_url": "https://wcwc.org/gethelp/",
-  "notes": "From November 1 to March 31 this building is also a White Flag overnight shelter in severe weather; call for details. The Safe Havens for Pets directory lists it as a shelter where people and pets stay together, but its own site doesn't mention pets, so call first. Its medical respite program, Wake Respite, takes women and men by referral at 2200 New Bern Ave.",
-  "checked": "2026-11-10"
+  "notes": "On White Flag nights (severe weather, November 1 to March 31) it's also an overnight shelter for women only, 5 pm–7 am. Call (919) 856-6565 for a recording that says whether White Flag is on. Single women without children can get the county's shelter and housing assessment here Mon–Fri 8:30–11:30 am. The men's and women's drop-in shelter that used to be here has moved to Second Street Place. The Women's Center's site doesn't mention pets, so call first if you have one. Wake Respite, its medical respite program, takes women and men by referral: (984) 238-1152.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Second Street Place – Wake County Drop-In Overnight Shelter",
@@ -178,7 +100,7 @@
   "cost": "free",
   "source_url": "https://www.wake.gov/departments-government/housing-affordability-community-revitalization/find-services/south-wilmington-street-center",
   "notes": "A May 2025 local resource guide lists it as for Wake County residents only. The county page doesn't state requirements, so confirm by phone.",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Healing Transitions",
@@ -193,11 +115,11 @@
   "url": "https://www.healing-transitions.org/",
   "phone": "(919) 838-9800",
   "hours": "Shelter and detox 24 hours a day, every day",
-  "access": "Shelter: adults 18+ experiencing homelessness, first come, first served. Detox: you must be pre-screened first. The long-term recovery program is for Wake County residents 18+.",
+  "access": "Shelter: adults 18+ experiencing homelessness, one night at a time. Its website says first come, first served, but its October 2026 handbook says 15 guests a night, chosen by lottery, with a bed guaranteed on your first visit, so call (919) 838-9800 ext. 230 to ask. Detox: you must be pre-screened first. The long-term recovery program is for Wake County residents 18+.",
   "cost": "free",
   "source_url": "https://www.healing-transitions.org/",
-  "notes": "Detox lines: men (919) 838-9848, women (919) 865-2558. Shelter questions: (919) 838-9800 ext. 230. Local guides say to call ahead for the shelter, and the process differs for men and women.",
-  "checked": "2026-11-10"
+  "notes": "Detox lines: men (919) 838-9848, women (919) 865-2558. The women's campus also has longer-stay beds, with a referral from the Women's Center or Oak City Cares and a wait of 6–8 weeks.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Wrenn House (Haven House youth shelter)",
@@ -209,14 +131,14 @@
   ],
   "org_type": "nonprofit",
   "description": "Crisis line and emergency shelter for youth who have run away, are unhoused, or are in crisis.",
-  "address": "",
-  "url": "",
+  "address": "908 W Morgan St, Raleigh, NC",
+  "url": "https://www.havenhousenc.org/help/",
   "phone": "(919) 832-7866",
   "hours": "24/7",
   "access": "Youth ages 10–17. Young people can call for themselves, or someone who knows them can call, to start a referral.",
   "cost": "free",
   "source_url": "https://www.wake.gov/living-visiting/having-crisis",
-  "notes": "You can also text SAFE to 4HELP (44357). Call for intake.",
+  "notes": "Call first. To find the nearest Safe Place site, text SAFE and your location (address, city and state) to 4HELP (44357).",
   "checked": "2027-01-01"
  },
  {
@@ -230,12 +152,12 @@
   "address": "1390 Capital Blvd, Raleigh, NC 27603",
   "url": "https://urbanmin.org/services/food-pantry",
   "phone": "(919) 746-0088",
-  "hours": "Mon–Thu from 8:30 am until capacity is reached. If you miss it, go to the front desk during business hours Mon–Thu.",
+  "hours": "Curbside Mon–Thu from 8:30 am until they run out. If you miss it, go to the front desk: Mon & Wed 9 am–noon, Tue & Thu 9 am–4 pm.",
   "access": "Any Wake County resident; no referral needed",
   "cost": "free",
   "source_url": "https://urbanmin.org/services/food-pantry",
-  "notes": "One box per household per week. The 919-746-0088 info line has closings and news. The July 2026 Food Shuttle guide says to show ID and arrive early.",
-  "checked": "2026-11-10"
+  "notes": "One box per household per week. The 919-746-0088 info line has closings and news. The Food Shuttle's guides say to show ID and arrive early.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Shepherd's Table Soup Kitchen",
@@ -253,7 +175,7 @@
   "cost": "free",
   "source_url": "https://shepherds-table.org/",
   "notes": "It's in the basement of the Church of the Good Shepherd, entered from the back at Morgan and McDowell Sts. Address and phone are from a May 2025 local resource guide.",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Catholic Parish Outreach Food Pantry",
@@ -271,7 +193,7 @@
   "cost": "free",
   "source_url": "https://www.catholiccharitiesraleigh.org/programs/catholic-parish-outreach-food-pantry/",
   "notes": "Food once a month, served indoors. Spanish line: (919) 873-0094. The 'no referral or ID' detail is from the May 2025 local resource guide (rhanc.gov).",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Wake Relief Food Pantry",
@@ -280,16 +202,16 @@
    "Food"
   ],
   "org_type": "nonprofit",
-  "description": "Downtown indoor food pantry.",
+  "description": "Downtown indoor food pantry where you pick out about a week's worth of groceries.",
   "address": "4 N Blount St, 1st Floor, Raleigh, NC 27601",
-  "url": "",
+  "url": "https://wakerelief.org/",
   "phone": "(919) 307-8748",
   "hours": "Mon & Tue 1–3 pm; Wed 10 am–noon; 4th Saturday 10 am–noon",
   "access": "Wake County residents",
   "cost": "free",
-  "source_url": "https://foodshuttle.org/Find%20Food/August-2026-Food-Resources-Guide.pdf",
-  "notes": "Food once every 30 days.",
-  "checked": "2026-11-10"
+  "source_url": "https://wakerelief.org/gethelp/",
+  "notes": "Food once every 30 days. Bring reusable bags if you can.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Lincoln Park Holiness Church Food Pantry",
@@ -306,8 +228,8 @@
   "access": "Short intake process; walk up to the window",
   "cost": "free",
   "source_url": "https://foodshuttle.org/Find%20Food/August-2026-Food-Resources-Guide.pdf",
-  "notes": "The source lists no ID or religious requirement. Wake County's food map says Saturday ends at 3 pm and gives the address as 13 Heath St, so come early or call first.",
-  "checked": "2026-11-10"
+  "notes": "Call first. Wake County's food map gives other addresses for this church (13 Heath St and 1504 New Bern Ave), another phone number, (919) 880-5065, and a 3 pm closing time on Saturdays.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Open Door Clinic (Urban Ministries of Wake County)",
@@ -322,11 +244,14 @@
   "url": "https://urbanmin.org/services/clinic-pharmacy",
   "phone": "(919) 746-0101",
   "hours": "Mon & Thu 9 am–5 pm; Tue & Wed 9 am–6:30 pm; Fri closed. Pharmacy Mon & Wed 10 am–noon; Tue & Thu 9 am–4 pm",
-  "access": "Uninsured adults",
+  "access": "Uninsured adults. If you're not a patient yet, call and ask first: a May 2026 news guide said the clinic wasn't taking new patients, and its own page doesn't say how to become one.",
   "cost": "free",
   "source_url": "https://urbanmin.org/services/clinic-pharmacy",
-  "notes": "Spanish line: (919) 746-0102. A May 2025 guide adds: 18+, not Medicaid-eligible, and not pregnant (no prenatal care). No urgent care or dental. Call about becoming a new patient.",
-  "checked": "2026-11-10"
+  "notes": "Spanish line: (919) 746-0102. No urgent care, dental care or prenatal care.",
+  "checked": "2027-01-01",
+  "unconfirmed": [
+   "cost"
+  ]
  },
  {
   "name": "NC Harm Reduction Coalition – Raleigh",
@@ -340,10 +265,10 @@
   "url": "https://www.nchrc.org/",
   "phone": "(984) 800-4124 (call or text)",
   "hours": "Wed–Fri noon–5 pm",
-  "access": "No ID; call or text before visiting",
+  "access": "Most staff work in the field, so call or text before you visit.",
   "cost": "free",
   "source_url": "https://www.nchrc.org/locations/wake/",
-  "notes": "Most staff work in the field, so call or text before you visit. On Tuesdays, noon–5 pm, NCHRC delivers supplies in Wake County; ask for a delivery with the form at nchrc.org/locations/wake. The Raleigh site also offers wound care, a food pantry, and free clothing when it has some.",
+  "notes": "On Tuesdays, noon–5 pm, NCHRC delivers supplies in Wake County; ask for a delivery with the form at nchrc.org/locations/wake. The Raleigh site also offers wound care, a food pantry, and free clothing when it has some.",
   "checked": "2027-01-01"
  },
  {
@@ -354,14 +279,14 @@
   ],
   "org_type": "public",
   "description": "Free naloxone kits from the county pharmacy while supplies last.",
-  "address": "200 Swinburne St, Raleigh, NC 27610",
-  "url": "https://www.wake.gov/",
-  "phone": "",
+  "address": "200 Swinburne St, Room 1203, Raleigh, NC 27610",
+  "url": "https://www.wake.gov/departments-government/public-health/health-clinics/wake-county-public-health-pharmacy",
+  "phone": "(919) 250-4418",
   "hours": "Mon–Fri 8:30 am–5 pm (closed 12:30–1:30 pm)",
   "access": "",
   "cost": "free",
   "source_url": "https://www.wake.gov/departments-government/health-human-services/public-health-and-medical-services/health-promotion-and-chronic-disease-prevention/drug-use-and-overdose-prevention/wake-county-drug-overdose-prevention-coalition/access-naloxone-and-syringe-exchange",
-  "notes": "The county also has naloxone vending machines at SouthLight (2101 Garner Rd) and the Wake County Detention Center (3301 Hammond Rd), and newspaper boxes with naloxone around the county through Illuminate NC.",
+  "notes": "No prescription needed. The county also has naloxone vending machines at SouthLight (2101 Garner Rd) and the Wake County Detention Center (3301 Hammond Rd), and newspaper boxes with naloxone around the county through Illuminate NC.",
   "checked": "2027-01-01"
  },
  {
@@ -373,13 +298,13 @@
   "org_type": "nonprofit",
   "description": "Free naloxone vending machine inside SouthLight Healthcare's peer drop-in center.",
   "address": "2101 Garner Rd, Raleigh, NC",
-  "url": "",
-  "phone": "",
+  "url": "https://southlight.org/locations/raleigh-hub/",
+  "phone": "(919) 787-6131",
   "hours": "",
   "access": "",
   "cost": "free",
   "source_url": "https://www.wake.gov/departments-government/health-human-services/public-health-and-medical-services/health-promotion-and-chronic-disease-prevention/drug-use-and-overdose-prevention/wake-county-drug-overdose-prevention-coalition/access-naloxone-and-syringe-exchange",
-  "notes": "Hours aren't listed on the county page.",
+  "notes": "SouthLight runs this as a daytime drop-in center for its clients and doesn't post its hours, so call first to ask when you can use the machine.",
   "checked": "2027-01-01"
  },
  {
@@ -398,8 +323,8 @@
   "access": "Insured and uninsured patients",
   "cost": "sliding_scale",
   "source_url": "https://amplifyhealth.org/locations/",
-  "notes": "It rebranded from Advance Community Health; the old advancechc.org redirects. To get the sliding-fee discount, which is based on family size and income, print and fill out the application at amplifyhealth.org/patients.",
-  "checked": "2026-11-10"
+  "notes": "Departments keep different hours; dental is Mon–Fri 8 am–5 pm (closed 1–2 pm). Only Amplify patients can use the pharmacy. To get the sliding-fee discount, which is based on family size and income, print and fill out the application at amplifyhealth.org/patients, and bring a photo ID and proof of your last 30 days' income.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Wake Recovery Response Center (WakeBrook campus)",
@@ -411,13 +336,13 @@
   "org_type": "nonprofit",
   "description": "Behavioral health urgent care and crisis center for adults in a mental health or substance use crisis, run by RI International (Recovery Innovations). 'No wrong door': walk in alone, with a loved one, or be brought by a provider or first responder.",
   "address": "107 Sunnybrook Rd, Raleigh, NC 27610",
-  "url": "",
+  "url": "https://recoveryinnovations.org/location/wake-crisis-receiving-center/",
   "phone": "(919) 975-5396",
   "hours": "24/7",
   "access": "Adults 18+; walk-ins accepted",
-  "cost": "",
+  "cost": "free",
   "source_url": "https://www.wake.gov/living-visiting/having-crisis",
-  "notes": "Cost isn't stated on the county pages, so ask about fees and insurance. Also see the WakeBrook campus page on wake.gov.",
+  "notes": "",
   "checked": "2027-01-01"
  },
  {
@@ -432,10 +357,10 @@
   "url": "",
   "phone": "(919) 703-2845",
   "hours": "Mon–Thu 8 am–10 pm; Fri 8 am–8 pm; Sat–Sun 8 am–5 pm. The last patients are registered an hour before closing.",
-  "access": "Walk-in; ages 4+",
+  "access": "Walk-in; ages 4+. You can come without insurance if you live in Wake County.",
   "cost": "sliding_scale",
   "source_url": "https://www.wake.gov/living-visiting/having-crisis",
-  "notes": "Monarch takes Medicaid and Blue Cross Blue Shield. Wake County residents with Medicare or other private insurance may be covered by state funds and need to bring ID and a Social Security number. If you can't pay the full rate, you may qualify for its sliding fee scale, based on family size and income.",
+  "notes": "Monarch takes Medicaid and Blue Cross Blue Shield. Wake County residents with Medicare or other private insurance may be covered by state funds and need to bring ID and a Social Security number. If you can't pay the full rate, you may qualify for its sliding fee scale, based on family size and income. It may close on holidays, so call first on one.",
   "checked": "2027-01-01"
  },
  {
@@ -447,14 +372,14 @@
   "org_type": "nonprofit",
   "description": "Mobile crisis team that sends a mental health professional to you instead of EMS or police.",
   "address": "",
-  "url": "",
+  "url": "https://www.mytahome.com/mobile-crisis",
   "phone": "(877) 626-1772",
   "hours": "24/7",
   "access": "Call anytime",
   "cost": "",
   "source_url": "https://www.wake.gov/living-visiting/having-crisis",
-  "notes": "There are no income or insurance restrictions. The site doesn't say whether insurance is billed, so ask about cost. Wake County also lists the Alliance Health crisis line (877-223-4617) and 988 (call or text; text AYUDA for Spanish).",
-  "checked": "2026-11-10",
+  "notes": "There are no age, income or insurance limits, and someone can usually meet you within 2 hours. The site doesn't say whether insurance is billed, so ask about cost. Wake County also lists the Alliance Health crisis line (877-223-4617) and 988 (call or text; text AYUDA for Spanish).",
+  "checked": "2027-01-01",
   "formerly": "Therapeutic Alternatives Mobile Crisis (Wake)|Triangle-wide"
  },
  {
@@ -469,9 +394,9 @@
   "description": "Domestic violence and sexual assault services: 24-hour crisis line, emergency shelter, the Solace Center (sexual assault forensic exams, 7 am–11 pm), court advocacy for protective orders, counseling and housing case management.",
   "address": "1012 Oberlin Rd, Raleigh, NC 27605",
   "url": "https://interactofwake.org/",
-  "phone": "(919) 828-7740",
+  "phone": "(919) 828-7740 (24/7 crisis line); 24/7 sexual assault line (919) 828-3005",
   "hours": "Crisis line 24/7; walk-in Mon–Fri 9 am–5 pm; Solace Center exams 7 am–11 pm, scheduled 24/7",
-  "access": "Confidential; walk-ins welcome during office hours",
+  "access": "Confidential. Walk-ins welcome during office hours. To get into the shelter, start by calling the crisis line.",
   "cost": "free",
   "source_url": "https://interactofwake.org/immediate-support/",
   "notes": "If you stay in the shelter, InterAct can arrange for your pet to be boarded at a confidential location, and you can visit any time. Ask when you call. Spanish line: 844-203-8896. Email gethelp@interactofwake.org (answered weekdays). The Solace Center sees people 16 and older; anyone 15 or younger is referred to WakeMed Children's Emergency Department. Solace Center: call 919-828-3067 to schedule an exam, which has to happen within 5 days of an assault (the sooner the better). You can get support there without an exam. It's free, you don't have to report to police, and they can arrange transportation.",
@@ -513,7 +438,7 @@
   "cost": "",
   "source_url": "https://elcentronc.org/",
   "notes": "A 2025 program list includes legal preparedness forums and clinics, citizenship classes and help with the N-400 citizenship application. Call to confirm current services, hours and any fees.",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "LGBT Center of Raleigh – Community Closet & Pantry",
@@ -551,24 +476,6 @@
   "cost": "free",
   "source_url": "https://diapertrain.org/get-help/",
   "notes": "Once every four weeks. If you can't get a referral, Food Not Bombs Raleigh takes diaper delivery requests through its Linktree.",
-  "checked": "2026-11-10"
- },
- {
-  "name": "Raleigh Tool Share",
-  "city": "Raleigh",
-  "categories": [
-   "Borrow Things"
-  ],
-  "org_type": "public",
-  "description": "City program that lends battery-powered yard tools (mower, string trimmer, leaf blower) for free.",
-  "address": "Raleigh Pathways Center, 900 S Wilmington St, Raleigh, NC 27601",
-  "url": "https://raleighnc.gov/housing/services/raleigh-tool-share",
-  "phone": "(919) 996-6100",
-  "hours": "By confirmed appointment only: pickup Wed 9 am–noon, return Mon 9 am–noon. Closed on City holidays.",
-  "access": "Adults 18+ living in Raleigh city limits, for personal, non-commercial use. Send the online request form, then wait for staff to confirm before you come. Bring a government-issued photo ID and proof of Raleigh residency (such as a utility bill or lease), and sign a loan agreement at pickup.",
-  "cost": "free",
-  "source_url": "https://raleighnc.gov/housing/services/raleigh-tool-share",
-  "notes": "Bring a vehicle that fits the equipment; staff can't load it for you.",
   "checked": "2027-01-01"
  },
  {
@@ -581,16 +488,16 @@
    "Housing & Shelter"
   ],
   "org_type": "public",
-  "description": "County office for food and nutrition benefits (SNAP), Medicaid, emergency assistance, child welfare, and veteran and homeless services. NCWorks Career Center is in the same building.",
+  "description": "County office for food and nutrition benefits (SNAP), Medicaid, energy assistance and child welfare. An NCWorks Career Center is in the same building.",
   "address": "220 Swinburne St, Raleigh, NC 27610",
   "url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/swinburne",
   "phone": "(919) 212-7000",
   "hours": "Mon–Fri 8:30 am–5 pm",
   "access": "",
   "cost": "free",
-  "source_url": "https://rhanc.gov/wp-content/uploads/2025/10/Resource-Guide-5.15.25-ENGLISH-1.pdf",
-  "notes": "Listed in the May 2025 local resource guide.",
-  "checked": "2026-11-10"
+  "source_url": "https://www.wake.gov/departments-government/health-human-services/health-human-services-locations/swinburne",
+  "notes": "The county Veterans Services office isn't here: it's at 4401 Bland Rd, Raleigh 27609, (919) 212-8387. NCWorks is open 9 am–1 pm most days and until 5 pm on Wednesday, (919) 250-3770.",
+  "checked": "2027-01-01"
  },
  {
   "name": "NC 211 (United Way)",
@@ -602,16 +509,16 @@
    "Mental Health & Crisis"
   ],
   "org_type": "nonprofit",
-  "description": "Free 24-hour information and referral line for shelter, food, utilities and other help, including White Flag shelter info.",
+  "description": "Free 24-hour information and referral line for health and human services, such as shelter, food and help with utilities.",
   "address": "",
   "url": "https://nc211.org/",
   "phone": "211",
   "hours": "24/7",
   "access": "Anyone; phone call",
   "cost": "free",
-  "source_url": "https://rhanc.gov/wp-content/uploads/2025/10/Resource-Guide-5.15.25-ENGLISH-1.pdf",
-  "notes": "Toll-free number: 1-888-892-1162. Wake County's crisis page says to dial 211.",
-  "checked": "2026-11-10"
+  "source_url": "https://www.unitedwaync.org/nc-211",
+  "notes": "Toll-free number: 1-888-892-1162. Wake County's crisis page says to dial 211. On freezing nights in Wake County, call the White Flag recording at (919) 856-6565 to hear which shelters are open.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Wake County Public Libraries – free card services",
@@ -631,28 +538,8 @@
   "cost": "free",
   "source_url": "https://www.wake.gov/news/wake-library-cards-unlock-opportunities-beyond-books",
   "notes": "The card page doesn't say how people without a permanent address can register, so ask at a branch. The system has a mobile library card option and new STEAM Labs.",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "formerly": "Wake County Public Libraries – free card services|Triangle-wide"
- },
- {
-  "name": "Cary Really Really Free Market",
-  "city": "Cary",
-  "categories": [
-   "Free Stuff",
-   "Clothing & Household",
-   "Mutual Aid & Organizing"
-  ],
-  "org_type": "mutual_aid",
-  "description": "Monthly free market where nothing is bought or sold. Bring what you can, take what you need.",
-  "address": "Walnut Street Park, 1420 Walnut St, Cary, NC",
-  "url": "",
-  "phone": "",
-  "hours": "4th Saturday of each month, 2–4 pm",
-  "access": "Open to all",
-  "cost": "free",
-  "source_url": "https://triangleonthecheap.com/free-markets-in-the-triangle/",
-  "notes": "From Triangle on the Cheap's free-markets roundup (updated Sept 2026). Check before going.",
-  "checked": "2026-11-10"
  },
  {
   "name": "NeighborUp – Cary (formerly Dorcas Ministries)",
@@ -687,11 +574,11 @@
   "url": "https://mariamclinic.org/",
   "phone": "(919) 824-4672",
   "hours": "Sundays 11 am–5 pm, by appointment only",
-  "access": "Permanent Wake County residents 18+ with income at or below 200% of the federal poverty level who don't qualify for Medicaid, Medicare or other insurance. No walk-ins. Before you can get an appointment, send the intake form, photo ID, three recent paystubs and tax return pages 1–2 by mail or as PDFs to director@mariamclinic.org.",
+  "access": "Permanent Wake County residents 18+ with income at or below 200% of the federal poverty level who don't qualify for Medicaid, Medicare or other insurance. No walk-ins. Before you can get an appointment, send the intake form, photo ID and, for every working person in your household, three recent paystubs and tax return pages 1–2, by mail or as PDFs to director@mariamclinic.org. If someone else supports you, ask for the Letter of Support form. If you don't have all the papers, call and they'll help.",
   "cost": "free",
   "source_url": "https://mariamclinic.org/",
-  "notes": "No emergency, walk-in or prenatal care.",
-  "checked": "2026-11-10"
+  "notes": "No emergency, walk-in or prenatal care. If your ID doesn't show your current address, add a utility bill or other bill that shows you live in Wake County. The clinic closes some Sundays, so confirm before you go.",
+  "checked": "2027-01-01"
  },
  {
   "name": "NeighborUp – Apex (formerly Western Wake Crisis Ministry)",
@@ -728,7 +615,7 @@
   "cost": "sliding_scale",
   "source_url": "https://amplifyhealth.org/locations/",
   "notes": "See the Southeast Raleigh entry for the note on sliding fees. Confirm by phone.",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Morrisville Community Library",
@@ -746,7 +633,7 @@
   "cost": "free",
   "source_url": "https://www.wake.gov/departments-government/libraries/locations",
   "notes": "",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Garner Area Ministries",
@@ -765,7 +652,7 @@
   "cost": "free",
   "source_url": "https://rhanc.gov/wp-content/uploads/2025/10/Resource-Guide-5.15.25-ENGLISH-1.pdf",
   "notes": "The thrift shop at 560–564 Village Ct (919-772-9178; Mon/Wed/Sat 9 am–1 pm, Fri 9 am–3 pm) sells items and isn't free. Pantry food is available once every 60 days, and help with a utility bill once every 12 months.",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Community of Hope Ministries Food Pantry",
@@ -776,14 +663,14 @@
   "org_type": "faith_based",
   "description": "Church food pantry with weekday indoor hours and a monthly evening drive-through.",
   "address": "601 St. Mary's St, Garner, NC 27529",
-  "url": "",
+  "url": "https://communityofhopeministries.org/ministries/food-pantry/",
   "phone": "(919) 779-6679 x231",
-  "hours": "Tue & Thu 11 am–noon; 1st Thu 5:30–7 pm (drive-through); 3rd Thu 6–7 pm (indoor)",
-  "access": "ID required for every family member",
+  "hours": "Tue & Thu 11 am–noon; 1st Thu 5:30–7 pm (drive-through); 3rd Thu 6–7 pm (indoor).",
+  "access": "Drive-through: no ID needed, and you don't have to live in Garner. Indoor pantry: walk in with a photo ID, and bring ID for everyone in the family in case they ask.",
   "cost": "free",
-  "source_url": "https://foodshuttle.org/Find%20Food/August-2026-Food-Resources-Guide.pdf",
-  "notes": "Food up to twice a month. Not low-barrier because of the ID requirement. Each family receives counseling before picking food; the site describes a Christian ministry but doesn't say whether the counseling is religious or optional.",
-  "checked": "2026-11-10"
+  "source_url": "https://communityofhopeministries.org/ministries/food-pantry/",
+  "notes": "You can use the indoor pantry once a month and the drive-through as well. For the drive-through, get in line from Hwy 50 South. Before you pick food indoors, each family receives counseling; the site describes a Christian ministry but doesn't say whether the counseling is religious or optional.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Tri-Area Ministry Food Pantry",
@@ -794,14 +681,14 @@
   "org_type": "faith_based",
   "description": "Drive-through food pantry for the Wake Forest / Rolesville / Youngsville area.",
   "address": "149 E Holding Ave, Wake Forest, NC 27587",
-  "url": "",
+  "url": "https://triareaministry.com/",
   "phone": "(919) 556-7144",
   "hours": "Mon & Wed 10 am–1 pm; 2nd and 3rd Saturday 10 am–1 pm",
-  "access": "Drive-through",
+  "access": "Drive-through, for anyone in need from any county. You don't need an appointment, a referral, proof of address or proof of income. Come in person the first time; after that, someone else can pick up for you.",
   "cost": "free",
-  "source_url": "https://foodshuttle.org/Find%20Food/August-2026-Food-Resources-Guide.pdf",
-  "notes": "Food once a month. The source lists no religious requirement.",
-  "checked": "2026-11-10"
+  "source_url": "https://triareaministry.com/get-assistance/",
+  "notes": "Food once a month. Closed New Year's Day, Memorial Day, July 4, Labor Day and Christmas Day.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Richland Creek Community Church Food Pantry",
@@ -829,7 +716,7 @@
   ],
   "org_type": "nonprofit",
   "description": "Federally funded community health center (formerly Advance Community Health) with primary care.",
-  "address": "110 Capcom Ave, Wake Forest, NC 27587",
+  "address": "110 Capcom Ave, Suite 103, Wake Forest, NC 27587",
   "url": "https://amplifyhealth.org/",
   "phone": "(919) 833-3111",
   "hours": "Mon–Fri 8 am–5 pm (closed 1–2 pm)",
@@ -837,7 +724,7 @@
   "cost": "sliding_scale",
   "source_url": "https://amplifyhealth.org/locations/",
   "notes": "See the Southeast Raleigh entry for the note on sliding fees.",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "CrossPoint Community Church Mobile Food Distribution",
@@ -873,7 +760,7 @@
   "cost": "free",
   "source_url": "https://www.wake.gov/departments-government/libraries/locations",
   "notes": "",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Fuquay-Varina Emergency Food Pantry",
@@ -891,7 +778,7 @@
   "cost": "free",
   "source_url": "https://www.harnett.org/dss/downloads/harnett-county-food-pantry-list-11-25.pdf",
   "notes": "Once every 28 days. Hours are from the Harnett County DSS pantry list updated 1/21/2026. Bring a current utility bill with your name and address. Federal (TEFAP) food is income-based and needs no ID.",
-  "checked": "2026-11-11"
+  "checked": "2027-01-01"
  },
  {
   "name": "Operation Nahyelle",
@@ -900,16 +787,16 @@
    "Food"
   ],
   "org_type": "nonprofit",
-  "description": "Curbside food distribution in downtown Fuquay-Varina.",
+  "description": "Curbside food distribution in Fuquay-Varina. The group also helps with clothes and toiletries.",
   "address": "800 S Main St, Fuquay-Varina, NC 27526",
-  "url": "",
-  "phone": "(919) 432-2423",
+  "url": "https://www.operationnahyelle.org/",
+  "phone": "(919) 504-6633 (cell); (919) 285-2025 (office)",
   "hours": "1st and 3rd Saturday 10 am–noon; 2nd and 4th Thursday 3:30–5:30 pm",
   "access": "Curbside",
   "cost": "free",
   "source_url": "https://foodshuttle.org/Find%20Food/August-2026-Food-Resources-Guide.pdf",
-  "notes": "",
-  "checked": "2026-11-10"
+  "notes": "Wake County's food map also lists 2nd and 4th Tuesdays, 3:30–5:30 pm, so call before you go on a Tuesday. If nobody answers, a food guide lists (919) 432-2423 too.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Amplify Health – Fuquay-Varina",
@@ -927,7 +814,7 @@
   "cost": "sliding_scale",
   "source_url": "https://amplifyhealth.org/locations/",
   "notes": "See the Southeast Raleigh entry for the note on sliding fees.",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Holly Springs Food Cupboard",
@@ -945,7 +832,7 @@
   "cost": "free",
   "source_url": "https://hsfoodcupboard.org/i-need-help/",
   "notes": "You can get food once every 4 weeks. Monday appointments often fill several weeks ahead; new slots open on Mondays.",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Wendell Community Library",
@@ -956,14 +843,14 @@
   "org_type": "public",
   "description": "Free Wake County public library branch. Cardholders can borrow laptops and hotspots and get free tutoring and job-search help (see the countywide library entry).",
   "address": "207 S Hollybrook Rd, Wendell, NC 27591",
-  "url": "https://www.wake.gov/departments-government/libraries/locations",
-  "phone": "(919) 250-1200",
-  "hours": "See branch page",
+  "url": "https://www.wake.gov/departments-government/libraries/locations/wendell-community-library",
+  "phone": "(919) 365-2600",
+  "hours": "Mon–Thu 9 am–9 pm; Fri & Sat 9 am–6 pm; Sun 1–5 pm",
   "access": "Open to the public; free card for Wake residents",
   "cost": "free",
-  "source_url": "https://www.wake.gov/departments-government/libraries/locations",
+  "source_url": "https://www.wake.gov/departments-government/libraries/locations/wendell-community-library",
   "notes": "",
-  "checked": "2026-11-10"
+  "checked": "2027-01-01"
  },
  {
   "name": "Shepherd's Care Medical Clinic",
@@ -978,11 +865,11 @@
   "url": "http://www.shepherdscaremc.com/",
   "phone": "(919) 404-2474",
   "hours": "Clinic office Mon–Fri 8 am–5 pm. Food distribution: 3rd Wednesday of each month, 1 pm (drive-through)",
-  "access": "Clinic: uninsured adults ages 18–64, by appointment only; you must apply first. Food: drive-through.",
+  "access": "Clinic: uninsured adults ages 18–64 with income at or below 200% of the federal poverty level, by appointment only. Call to apply, and bring proof of income, a photo ID and proof of address. Food: drive-through.",
   "cost": "free",
   "source_url": "http://www.shepherdscaremc.com/contact/",
-  "notes": "Services include primary care, behavioral health, specialist referrals and help with prescriptions. Some county and directory pages still list 304 Pony Rd; the clinic's own site gives the Water Plant Rd address. The food schedule is from the July 2026 Food Shuttle guide. Call to ask about appointments.",
-  "checked": "2026-11-10"
+  "notes": "Services include primary care, behavioral health, specialist referrals and help with prescriptions. Some county and directory pages still list 304 Pony Rd; the clinic's own site gives the Water Plant Rd address. The food schedule is from the Food Shuttle's October 2026 guide. Call to ask about appointments.",
+  "checked": "2027-01-01"
  },
  {
   "name": "Bread for Life of America – Zebulon Distribution",
@@ -1013,7 +900,7 @@
   "access": "",
   "notes": "Run by Raleigh Dream Center, a Christian ministry. Groceries are free. Volunteers may offer to pray with you or talk about faith, but nothing we found says you have to take part. Call (919) 867-4446 to confirm days and times.",
   "source_url": "https://raleighdreamcenter.org/resources/",
-  "checked": "2026-11-10",
+  "checked": "2027-01-01",
   "description": "Mobile food pantry run by Raleigh Dream Center: free groceries handed out at this neighborhood stop.",
   "name": "Parrish Manor – Raleigh Dream Center mobile pantry",
   "city": "Garner",

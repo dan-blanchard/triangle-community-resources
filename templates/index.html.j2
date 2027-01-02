@@ -132,10 +132,11 @@ dl.facts dd{margin:0;white-space:pre-line;overflow-wrap:anywhere}
 .morebtn{align-self:flex-start;font-size:.85rem}
 dl.facts dd.morerow{grid-column:2}
 dl.facts dd.key{font-size:1rem;font-weight:600;line-height:1.32}  /* where to go, who to call; same line height as its label */
-.warn{font-size:.8rem;background:var(--warn-bg);color:var(--warn);border-radius:4px;padding:.15rem .45rem}
+.warn{margin:0;font-size:.8rem;background:var(--warn-bg);color:var(--warn);border-radius:4px;padding:.15rem .45rem}
 .src{font-size:.75rem;color:var(--muted);padding-top:.2rem;margin-top:auto}  /* sits at the foot of a stretched card */
 .src a{color:var(--muted)}
 .src a.report{display:inline-block;margin-bottom:.15rem}
+.via{color:var(--muted)}
 .src .stale{color:var(--warn);font-weight:600}
 .empty{padding:2rem;text-align:center;color:var(--muted)}
 footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0 3rem;font-size:.9rem;color:var(--muted)}
@@ -162,6 +163,7 @@ path.pin-faith_based{fill:var(--purple)}
 .pop .rhead,.pop .rw{margin-bottom:.3rem}
 .pop h4 a{color:var(--ink)}
 .pop .needs{margin:.2rem 0 .35rem}
+.pop .warn{margin:.2rem 0 .35rem}
 .pop .need{pointer-events:none}
 .pop dl.facts{font-size:.84rem}
 .pop dl.facts dd{overflow-wrap:break-word}
@@ -234,15 +236,15 @@ article.r.flash{outline:3px solid var(--accent);outline-offset:2px}
           </div>
           <div class="needs">{% for c in e.categories %}<a class="need" href="?need={{ c|urlencode }}" data-need="{{ c }}" role="button" title="{{ cat_help[c] }}"><span aria-hidden="true">{{ emoji[c] }}</span> {{ c }}</a>{% endfor %}</div>
           {% if e.description %}<p{{ cls(e.description, "desc") }}>{{ e.description|linkify }}</p>{% endif %}
+          {% if e.confirm_note or e.link_warning %}<p class="warn">{{ [e.confirm_note, e.link_warning]|select|join(" ") }} {{ "Call" if e.phone else "Check" }} before you go.</p>{% endif %}
           <dl class="facts">
-            {% if e.hours %}<dt>When</dt><dd{{ cls(e.hours) }}>{{ e.hours|linkify }}</dd>{% endif %}
+            {% if e.hours %}<dt>When</dt><dd{{ cls(e.hours) }}>{{ e.hours|linkify }}{% if e.confirmed_by and "hours" not in e.unconfirmed %} <span class="via">(from {{ e.confirmed_by }})</span>{% endif %}</dd>{% endif %}
             {% if e.address %}<dt>Where</dt><dd class="key">{% set m = e|maps %}{% if m %}<a class="act" href="{{ m }}" rel="noopener">{{ e.address }}</a>{% else %}{{ e.address }}{% endif %}</dd>{% endif %}
             {% if e.phone %}<dt>Call</dt><dd class="key">{{ e.phone|phone_links }}</dd>{% endif %}
             {% if e.url %}<dt>Web</dt><dd><a class="act" href="{{ e.url }}" rel="noopener">{{ e.url|domain }}</a></dd>{% endif %}
             {% if e.access %}<dt>Access</dt><dd{{ cls(e.access) }}>{{ e.access|linkify }}</dd>{% endif %}
             {% if e.notes %}<dt>Note</dt><dd{{ cls(e.notes, "note") }}>{{ e.notes|linkify }}</dd>{% endif %}
           </dl>
-          {% if e.link_warning %}<span class="warn">Website hasn't loaded for several days; call before going.</span>{% endif %}
           <div class="src"><a class="report" href="{{ e|report }}" rel="noopener">Report a change</a><br>{{ e|sources }}</div>
         </article>
 {% endmacro %}
@@ -336,7 +338,8 @@ article.r.flash{outline:3px solid var(--accent);outline-offset:2px}
 <footer><div class="wrap">
   <h2>About this page</h2>
   <p>How to use it: pick one or more needs to see places that meet any of them. Each town is listed A–Z. Services that cover every town stay in view whichever towns you pick: those with a place you can visit are under its town, tagged "Also serves the whole Triangle", and the rest are under "Serves the whole Triangle". Green tags mark community-run groups. If something looks off, check the source link or use "Report a change".</p>
-  <p>Rebuilt every morning. Each day it re-pulls these live sources, merges them with a researched list of mutual aid, sharing and making spaces (found by web search and re-checked monthly), and tests every website link:</p>
+  <p>Rebuilt every morning. Each day it re-pulls these live sources, merges them with a researched list of mutual aid, sharing and making spaces found by web search, and tests the website links. Some sites, like Facebook and Instagram, can't be tested automatically.</p>
+  <p>A person or an AI assistant compares listings with the programs' own pages from time to time, and each listing shows the month that last happened. "Not confirmed" means we copied it from one of the lists below and haven't been able to check it with the program, so call first. Even a checked listing can be out of date.</p>
   <ul>
     {% for s in meta.sources %}<li>{% if s.url %}<a href="{{ s.url }}">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}: {{ s.count }} entries{% if s.stale_parts %} <em>(source unreachable today; showing the last copy we got)</em>{% endif %}</li>{% endfor %}
   </ul>
@@ -612,7 +615,7 @@ article.r.flash{outline:3px solid var(--accent);outline-offset:2px}
   function popupFor(a) {
     const div = document.createElement('div');
     div.className = 'pop';
-    div.append(...['.rhead', '.rw', '.needs'].map(sel => a.querySelector(sel)).filter(Boolean).map(n => n.cloneNode(true)));
+    div.append(...['.rhead', '.rw', '.warn', '.needs'].map(sel => a.querySelector(sel)).filter(Boolean).map(n => n.cloneNode(true)));
     const facts = a.querySelector('dl.facts').cloneNode(true);
     // popups stay short whatever the card shows; "Full details" has the rest
     facts.querySelectorAll('.morerow').forEach(n => n.remove());
