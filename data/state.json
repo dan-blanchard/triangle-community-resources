@@ -1,4 +1,80 @@
 {
+ "calendars": {
+  "https://grace-cod.org/events/?ical=1": {
+   "found": [],
+   "programs": {
+    "Mom and Pop's Giving Closet|Durham": {
+     "Mom & Pops Food Pantry": {
+      "days": {
+       "2027-01-05": "on",
+       "2027-01-09": "on",
+       "2027-01-12": "on",
+       "2027-01-19": "on",
+       "2027-01-26": "on"
+      },
+      "not_on": [],
+      "quiet_since": null,
+      "seen": true
+     }
+    }
+   }
+  },
+  "https://hillsboroughadventist.org/events/?ical=1": {
+   "found": [],
+   "programs": {
+    "Hillsborough Seventh-day Adventist Church \u2013 Monthly Food Distribution|Hillsborough": {
+     "Food Distribution": {
+      "days": {
+       "2027-01-18": "on",
+       "2027-02-15": "on"
+      },
+      "not_on": [],
+      "quiet_since": null,
+      "seen": true
+     }
+    }
+   }
+  },
+  "https://the-way.church/events.ics": {
+   "found": [],
+   "programs": {
+    "The Way Church|Garner": {
+     "Food Truck Distribution": {
+      "days": {
+       "2027-01-11": "on",
+       "2027-01-25": "on"
+      },
+      "not_on": [],
+      "quiet_since": null,
+      "seen": true
+     }
+    }
+   }
+  },
+  "https://whiterockbaptistchurch.org/events/?ical=1": {
+   "found": [],
+   "programs": {
+    "White Rock Baptist Church|Durham": {
+     "COMMUNITY FOOD DISTRIBUTION": {
+      "days": {
+       "2027-01-09": "on"
+      },
+      "not_on": [],
+      "quiet_since": null,
+      "seen": true
+     },
+     "EMERGENCY ASSISTANCE - MS. PHYLLIS THOMAS-THORPE & COMMITTEE": {
+      "days": {
+       "2027-01-19": "on"
+      },
+      "not_on": [],
+      "quiet_since": null,
+      "seen": true
+     }
+    }
+   }
+  }
+ },
  "excluded_names": [
   "Care Pantry - Apex The Point Church",
   "Carolina Cupboard Community Food Pantry",
@@ -281,6 +357,7 @@
    "https://foodshuttle.org/Find%20Food/August-2026-Food-Resources-Guide.pdf": "2027-01-02",
    "https://hispanicliaison.org/contact/": "2027-01-02",
    "https://kramden.org/kramden-tech-scholars/": "2027-01-02",
+   "https://med.unc.edu/shac/programs/syringe-services-program": "2027-01-02",
    "https://nami-wake.org/": "2027-01-02",
    "https://nami-wake.org/contact/": "2027-01-02",
    "https://nami-wake.org/support-and-education/support-groups/": "2027-01-02",
@@ -313,7 +390,6 @@
    "https://www.alliancehealthplan.org/": "2027-01-02",
    "https://www.apsofdurham.org/pet-owner-resources/assistance-for-pet-owners/": "2027-01-02",
    "https://www.apsofdurham.org/pet-owner-resources/spay-neuter/": "2027-01-02",
-   "https://www.chathamcountync.gov/government/departments-programs-a-h/aging-services": "2027-01-02",
    "https://www.chathamcountync.gov/government/departments-programs-a-h/aging-services/services/volunteer-income-tax-assistance-vita": "2027-01-02",
    "https://www.chathamcountync.gov/government/departments-programs-a-h/diversion-advocacy-programs/reentry-program": "2027-01-02",
    "https://www.chathamcountync.gov/government/departments-programs-i-z/veteran-services": "2027-01-02",
@@ -329,7 +405,6 @@
    "https://www.harnett.org/dss/downloads/harnett-county-food-pantry-list-11-25.pdf": "2027-01-02",
    "https://www.hawriverbaptistchurch.org/": "2027-01-02",
    "https://www.immanueltemplechurch.com/service-times/": "2027-01-02",
-   "https://www.med.unc.edu/shac/programs/dental-clinic/": "2027-01-02",
    "https://www.med.unc.edu/shac/programs/medical-clinic/": "2027-01-02",
    "https://www.raleighchurchofchrist.org/ministries/": "2027-01-02",
    "https://www.self-help.org/personal/services-support/financial-wellness/free-financial-coaching": "2027-01-02",
@@ -1091,7 +1166,7 @@
   "Wake County Food Finder map": 255,
   "Web search": 350
  },
- "last_run": "2027-01-02T00:29:52-05:00",
+ "last_run": "2027-01-02T01:08:24-05:00",
  "last_total": 605,
  "moved_to": {}
 }
