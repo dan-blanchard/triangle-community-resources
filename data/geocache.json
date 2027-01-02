@@ -120,6 +120,16 @@
 "lon": -78.660336,
 "checked": "2026-11-10"
 },
+"103 meadowlands dr|hillsborough|": {
+"lat": 36.062925,
+"lon": -79.077494,
+"checked": "2027-01-02"
+},
+"103 s. driver st|durham|": {
+"lat": 35.985746,
+"lon": -78.877881,
+"checked": "2027-01-02"
+},
 "105 conner dr|chapel hill|27514": {
 "lat": 35.929268,
 "lon": -79.029131,
@@ -311,6 +321,11 @@
 "lon": -78.640486,
 "checked": "2026-11-10"
 },
+"1212 s. main st|wake forest|27587": {
+"lat": 35.963404,
+"lon": -78.518099,
+"checked": "2027-01-02"
+},
 "1212 south main street|wake forest|": {
 "lat": 35.963404,
 "lon": -78.518099,
@@ -320,6 +335,21 @@
 "lat": 35.924954,
 "lon": -79.037817,
 "checked": "2026-11-10"
+},
+"123 w main st|durham|27701": {
+"lat": 35.995153,
+"lon": -78.901001,
+"checked": "2027-01-02"
+},
+"123 w. main st|durham|27701": {
+"lat": 35.995153,
+"lon": -78.901001,
+"checked": "2027-01-02"
+},
+"1230 green st|raleigh|27603": {
+"lat": 35.763353,
+"lon": -78.648069,
+"checked": "2027-01-02"
 },
 "125 w. main st|carrboro|27510": {
 "lat": 35.910158,
@@ -452,6 +482,11 @@
 "lon": -79.100219,
 "checked": "2026-11-10"
 },
+"139 w. main st|garner|27529": {
+"lat": 35.706957,
+"lon": -78.605803,
+"checked": "2027-01-02"
+},
 "1390 capital blvd|raleigh|27603": {
 "lat": 35.799978,
 "lon": -78.634362,
@@ -461,6 +496,11 @@
 "lat": 35.781144,
 "lon": -78.617546,
 "checked": "2026-11-10"
+},
+"1401 boyer st|raleigh|27610": {
+"lat": 35.781144,
+"lon": -78.617546,
+"checked": "2027-01-02"
 },
 "1402 e williams st|apex|27539": {
 "lat": 35.713425,
@@ -591,6 +631,11 @@
 "lon": -78.894321,
 "checked": "2026-11-10"
 },
+"1615a oberlin rd|raleigh|27608": {
+"lat": 35.804692,
+"lon": -78.657253,
+"checked": "2027-01-02"
+},
 "1621 white oak church rd|apex|27523": {
 "lat": 35.780483,
 "lon": -78.919438,
@@ -616,6 +661,13 @@
 "lon": -79.069985,
 "checked": "2026-11-10",
 "nominatim": "2026-11-10",
+"via": "osm"
+},
+"1710 old nc 10|hillsborough|27278": {
+"lat": 36.04998,
+"lon": -79.069985,
+"checked": "2027-01-02",
+"nominatim": "2027-01-02",
 "via": "osm"
 },
 "1712 e millbrook rd|raleigh|27609": {
@@ -650,6 +702,11 @@
 "lon": -78.66074,
 "checked": "2026-11-10"
 },
+"1801 hillsborough st|raleigh|27605": {
+"lat": 35.785375,
+"lon": -78.66074,
+"checked": "2027-01-02"
+},
 "1802 james st|durham|27707": {
 "lat": 35.979398,
 "lon": -78.926311,
@@ -670,10 +727,20 @@
 "lon": -78.62106,
 "checked": "2026-11-10"
 },
+"1815 glen school rd|durham|27704": {
+"lat": 36.035316,
+"lon": -78.845272,
+"checked": "2027-01-02"
+},
 "1815 glen school road|durham|": {
 "lat": 36.035316,
 "lon": -78.845272,
 "checked": "2026-11-10"
+},
+"1820 james st|durham|27707": {
+"lat": 35.979056,
+"lon": -78.926358,
+"checked": "2027-01-02"
 },
 "1823 chapel hill rd|durham|27707": {
 "lat": 35.989527,
@@ -700,6 +767,11 @@
 "lon": -78.921113,
 "checked": "2026-11-10"
 },
+"1902 w. main st|durham|27705": {
+"lat": 36.006413,
+"lon": -78.921113,
+"checked": "2027-01-02"
+},
 "1904 s. wilmington st|raleigh|27603": {
 "lat": 35.756254,
 "lon": -78.640829,
@@ -720,6 +792,11 @@
 "lon": -79.109184,
 "checked": "2026-11-10"
 },
+"1925 yearby ave|durham|27705": {
+"lat": 36.005135,
+"lon": -78.929135,
+"checked": "2027-01-02"
+},
 "1929 piney grove rd|hillsborough|27278": {
 "lat": 36.053598,
 "lon": -79.053329,
@@ -729,6 +806,11 @@
 "lat": 35.78338,
 "lon": -78.798793,
 "checked": "2026-11-10"
+},
+"195 torain st|hillsborough|": {
+"lat": 36.090751,
+"lon": -79.109304,
+"checked": "2027-01-02"
 },
 "195 torian st|hillsborough|": {
 "lat": 36.090751,
@@ -835,6 +917,11 @@
 "lat": 35.90957,
 "lon": -79.072357,
 "checked": "2026-11-10"
+},
+"202 s. greensboro st|carrboro|27510": {
+"lat": 35.90957,
+"lon": -79.072357,
+"checked": "2027-01-02"
 },
 "2020 chapel hill rd|durham|27707": {
 "lat": 35.986989,
@@ -961,6 +1048,11 @@
 "lon": -79.082191,
 "checked": "2026-11-10"
 },
+"2501 clark ave|raleigh|27607": {
+"lat": 35.789476,
+"lon": -78.666735,
+"checked": "2027-01-02"
+},
 "2501 clark ave|raleigh|27617": {
 "lat": 35.789476,
 "lon": -78.666735,
@@ -990,6 +1082,11 @@
 "lat": 35.992511,
 "lon": -78.854532,
 "checked": "2026-11-10"
+},
+"2522 ross rd|durham|27703": {
+"lat": 35.992511,
+"lon": -78.854532,
+"checked": "2027-01-02"
 },
 "2525 atlantic st|durham|": {
 "lat": 35.969388,
@@ -1036,10 +1133,20 @@
 "lon": -78.937383,
 "checked": "2026-11-10"
 },
+"2809 e. millbrook rd|raleigh|27604": {
+"lat": 35.849509,
+"lon": -78.586447,
+"checked": "2027-01-02"
+},
 "2809 spring forest rd #5|raleigh|27616": {
 "lat": 35.85736,
 "lon": -78.593997,
 "checked": "2026-11-10"
+},
+"2809 spring forest rd|raleigh|27616": {
+"lat": 35.85736,
+"lon": -78.593997,
+"checked": "2027-01-02"
 },
 "2901 holston ln|raleigh|27610": {
 "lat": 35.7844,
@@ -1105,6 +1212,11 @@
 "nominatim": "2026-11-10",
 "via": "osm"
 },
+"3005 glenn rd|durham|": {
+"lat": 36.025827,
+"lon": -78.855914,
+"checked": "2027-01-02"
+},
 "3009 rosinburg rd|zebulon|27597": {
 "lat": 35.860745,
 "lon": -78.295279,
@@ -1134,6 +1246,11 @@
 "lat": 35.817845,
 "lon": -78.591506,
 "checked": "2026-11-10"
+},
+"3029 stony brook dr|raleigh|27604": {
+"lat": 35.817845,
+"lon": -78.591506,
+"checked": "2027-01-02"
 },
 "3032 ligon street|raleigh|27607": {
 "lat": 35.789188,
@@ -1249,6 +1366,11 @@
 "lon": -78.941283,
 "checked": "2026-11-10"
 },
+"3209 gresham lake rd|raleigh|27615": {
+"lat": 35.88484,
+"lon": -78.582344,
+"checked": "2027-01-02"
+},
 "3209 gresham lake road|raleigh|27615": {
 "lat": 35.88484,
 "lon": -78.582344,
@@ -1308,6 +1430,11 @@
 "lat": 35.980554,
 "lon": -78.50043,
 "checked": "2026-11-10"
+},
+"334 n. allen rd|wake forest|27587": {
+"lat": 35.980554,
+"lon": -78.50043,
+"checked": "2027-01-02"
 },
 "350 e holding ave|wake forest|27587": {
 "lat": 35.970829,
@@ -1430,6 +1557,11 @@
 "lon": -78.63637,
 "checked": "2026-11-10"
 },
+"40 east chatham st|pittsboro|27312": {
+"lat": 35.718917,
+"lon": -79.177306,
+"checked": "2027-01-02"
+},
 "400 jones ferry rd|carrboro|27510": {
 "lat": 35.908331,
 "lon": -79.079681,
@@ -1481,6 +1613,11 @@
 "lat": 35.999256,
 "lon": -78.899867,
 "checked": "2026-11-10"
+},
+"410 liberty st|durham|27701": {
+"lat": 35.993792,
+"lon": -78.895816,
+"checked": "2027-01-02"
 },
 "411 e. durham rd|cary|27511": {
 "lat": 35.790365,
@@ -1557,6 +1694,11 @@
 "lon": -79.109383,
 "checked": "2026-11-10"
 },
+"423 morris st|durham|27701": {
+"lat": 36.000687,
+"lon": -78.903623,
+"checked": "2027-01-02"
+},
 "4301 louisburg rd|raleigh|27604": {
 "lat": 35.841975,
 "lon": -78.576001,
@@ -1610,6 +1752,11 @@
 "lat": 35.853606,
 "lon": -78.512753,
 "checked": "2026-11-10"
+},
+"4720 forestville rd|raleigh|27616": {
+"lat": 35.853606,
+"lon": -78.512753,
+"checked": "2027-01-02"
 },
 "4730 archean way|raleigh|27616": {
 "lat": 35.882432,
@@ -1669,6 +1816,11 @@
 "checked": "2026-11-10",
 "nominatim": "2026-11-10",
 "via": "osm"
+},
+"502a n greensboro st|carrboro|27510": {
+"lat": 35.914728,
+"lon": -79.072141,
+"checked": "2027-01-02"
 },
 "503 culpepper hill ct|cary|27513": {
 "lat": 35.794523,
@@ -1791,6 +1943,11 @@
 "lat": 35.780543,
 "lon": -78.361031,
 "checked": "2026-11-10"
+},
+"601 w. 3rd st|wendell|27591": {
+"lat": 35.780543,
+"lon": -78.361031,
+"checked": "2027-01-02"
 },
 "605 bridge st|fuquay-varina|27526": {
 "lat": 35.59178,
@@ -1921,6 +2078,11 @@
 "lon": -78.910268,
 "checked": "2026-11-10"
 },
+"701 william vickers ave|durham|27701": {
+"lat": 35.995446,
+"lon": -78.910268,
+"checked": "2027-01-02"
+},
 "706 gilbert st|durham|27701": {
 "lat": 35.995804,
 "lon": -78.890642,
@@ -2029,6 +2191,11 @@
 "lon": -78.737642,
 "checked": "2026-11-10"
 },
+"8210 creedmoor rd|raleigh|27613": {
+"lat": 35.898646,
+"lon": -78.680635,
+"checked": "2027-01-02"
+},
 "8225 mitchell mill rd|zebulon|27597": {
 "lat": 35.909899,
 "lon": -78.394584,
@@ -2038,6 +2205,11 @@
 "lat": 35.790925,
 "lon": -78.632318,
 "checked": "2026-11-10"
+},
+"824 n. bloodworth st|raleigh|27604": {
+"lat": 35.790925,
+"lon": -78.632318,
+"checked": "2027-01-02"
 },
 "825 n estes dr|chapel hill|27514": {
 "lat": 35.935127,
@@ -2086,6 +2258,11 @@
 "lon": -78.267461,
 "checked": "2026-11-10"
 },
+"8924 buffaloe rd|knightdale|27545": {
+"lat": 35.831277,
+"lon": -78.462668,
+"checked": "2027-01-02"
+},
 "8924 buffaloe rd|raleigh|27545": {
 "lat": 35.831277,
 "lon": -78.462668,
@@ -2106,6 +2283,11 @@
 "lon": -78.658177,
 "checked": "2026-11-10"
 },
+"908 w morgan st|raleigh|": {
+"lat": 35.781154,
+"lon": -78.655665,
+"checked": "2027-01-02"
+},
 "909 liberty street|durham|27701": {
 "lat": 35.992789,
 "lon": -78.885799,
@@ -2125,6 +2307,11 @@
 "lat": 35.775435,
 "lon": -78.723353,
 "checked": "2026-11-10"
+},
+"918 malaby's church dr|knightdale|27545": {
+"lat": 35.800459,
+"lon": -78.488264,
+"checked": "2027-01-02"
 },
 "918 malby's church|knightdale|27545": {
 "lat": 35.800459,

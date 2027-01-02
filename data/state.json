@@ -1,17 +1,23 @@
 {
  "excluded_names": [
+  "Care Pantry - Apex The Point Church",
   "Carolina Cupboard Community Food Pantry",
+  "Carolina Pantry Network",
   "Church of the Apostolic Revival",
   "Concilio Penecostal en Las Manos de Alfarero",
   "Covenant Life Church",
   "Cristo La Solucion",
   "DHIC",
   "Dream Seeker - Church of the Apostolic Revival Intl",
+  "Durham Community Fridge at Omie's Coffee Shop",
+  "Durham Community Fridge at Part & Parcel",
   "Durham Rescue Mission",
   "Durham Rescue Missions",
   "Executive Office for Immigration Review (EOIR)",
+  "Fayetteville St Elementary- #Durham EATS",
   "Federally Subsidized Housing Lynnhaven Apartments",
   "Federally Subsidized Housing Rochelle Manor Apartments",
+  "Focus Church Food Pantry",
   "Goodwill Industries",
   "Habitat for Humanity - Raleigh ReStore",
   "Hope Community Church",
@@ -20,16 +26,25 @@
   "Kings Park Church",
   "L.W. Reid/ New Bethel Apartment Homes",
   "Lincoln Park Food Distribution Ministry",
+  "More in my Basket Food Program (NC State University",
   "NC Childcare Association",
   "NC Homeowners Assistance Fund",
   "NCCU Food Pantry- FOR NCCU STUDENTS & STAFF ONLY",
   "New Fellowship Ministry Food Pantry",
   "PachaYaku Therapy",
+  "Pleasant Grove Missionary",
   "Poplar Springs Christian",
   "Praise Temple Multi-Cultural Mobile Market",
   "Raleigh Immigration Law Firm",
   "Rescue Missions Ministries Thrift Store",
+  "South Raleigh Inwood Care Pantry",
   "St. Augustine's University",
+  "St. Philip Lutheran Church",
+  "The Nest - Beltline Center Wake Technical Community College",
+  "The Nest - Health Sciences Campus Wake Technical Community College advocacy/the-nest",
+  "The Nest - North Campus Wake Technical Community College",
+  "The Nest - South Campus",
+  "The Stone Chapel",
   "Upper Room Church of God",
   "Wake Relief"
  ],
@@ -39,10 +54,20 @@
    "reappeared_on": "",
    "zero_days": 0
   },
-  "^Cary Repair Caf\u00e9$": {
-   "last_zero_day": "2027-01-01",
+  "^Care Pantry - Apex The Point Church$": {
+   "last_zero_day": "",
    "reappeared_on": "",
-   "zero_days": 50
+   "zero_days": 0
+  },
+  "^Carolina Pantry Network$": {
+   "last_zero_day": "",
+   "reappeared_on": "",
+   "zero_days": 0
+  },
+  "^Cary Repair Caf\u00e9$": {
+   "last_zero_day": "2027-01-02",
+   "reappeared_on": "",
+   "zero_days": 51
   },
   "^Covenant\\ Life\\ Church$": {
    "last_zero_day": "",
@@ -55,6 +80,26 @@
    "zero_days": 0
   },
   "^DHIC$": {
+   "last_zero_day": "",
+   "reappeared_on": "",
+   "zero_days": 0
+  },
+  "^Durham Community Fridge at Omie's Coffee Shop$": {
+   "last_zero_day": "",
+   "reappeared_on": "",
+   "zero_days": 0
+  },
+  "^Durham Community Fridge at Part & Parcel$": {
+   "last_zero_day": "",
+   "reappeared_on": "",
+   "zero_days": 0
+  },
+  "^Fayetteville St Elementary- #Durham EATS$": {
+   "last_zero_day": "",
+   "reappeared_on": "",
+   "zero_days": 0
+  },
+  "^Focus Church Food Pantry$": {
    "last_zero_day": "",
    "reappeared_on": "",
    "zero_days": 0
@@ -74,15 +119,25 @@
    "reappeared_on": "",
    "zero_days": 0
   },
+  "^More\\ in\\ my\\ Basket\\ Food\\ Program\\ \\(NC\\ State\\ University$": {
+   "last_zero_day": "",
+   "reappeared_on": "",
+   "zero_days": 0
+  },
   "^New\\ Fellowship\\ Ministry\\ Food\\ Pantry$": {
    "last_zero_day": "",
    "reappeared_on": "",
    "zero_days": 0
   },
   "^Orange County Repair Caf\u00e9( \\(Hillsborough\\))?$": {
-   "last_zero_day": "2027-01-01",
+   "last_zero_day": "2027-01-02",
    "reappeared_on": "",
-   "zero_days": 50
+   "zero_days": 51
+  },
+  "^Pleasant\\ Grove\\ Missionary$": {
+   "last_zero_day": "",
+   "reappeared_on": "",
+   "zero_days": 0
   },
   "^Poplar\\ Springs\\ Christian$": {
    "last_zero_day": "",
@@ -95,19 +150,39 @@
    "zero_days": 0
   },
   "^Repair Caf\u00e9 NC \u2013 Cary$": {
-   "last_zero_day": "2027-01-01",
+   "last_zero_day": "2027-01-02",
    "reappeared_on": "",
-   "zero_days": 50
+   "zero_days": 51
+  },
+  "^South Raleigh Inwood Care Pantry$": {
+   "last_zero_day": "",
+   "reappeared_on": "",
+   "zero_days": 0
   },
   "^St\\. Augustine's University$": {
    "last_zero_day": "",
    "reappeared_on": "",
    "zero_days": 0
   },
-  "^The Hope Center for Youth and Family Crisis$": {
-   "last_zero_day": "2027-01-01",
+  "^St\\.\\ Philip\\ Lutheran\\ Church$": {
+   "last_zero_day": "",
    "reappeared_on": "",
-   "zero_days": 50
+   "zero_days": 0
+  },
+  "^The Hope Center for Youth and Family Crisis$": {
+   "last_zero_day": "2027-01-02",
+   "reappeared_on": "",
+   "zero_days": 51
+  },
+  "^The Nest - ": {
+   "last_zero_day": "",
+   "reappeared_on": "",
+   "zero_days": 0
+  },
+  "^The Stone Chapel$": {
+   "last_zero_day": "",
+   "reappeared_on": "",
+   "zero_days": 0
   },
   "^Upper Room Church of God$": {
    "last_zero_day": "",
@@ -125,14 +200,14 @@
    "zero_days": 0
   },
   "^feed the pack": {
-   "last_zero_day": "2027-01-01",
+   "last_zero_day": "2027-01-02",
    "reappeared_on": "",
-   "zero_days": 50
+   "zero_days": 51
   },
   "carolina cupboard": {
-   "last_zero_day": "2027-01-01",
+   "last_zero_day": "2027-01-02",
    "reappeared_on": "",
-   "zero_days": 28
+   "zero_days": 29
   },
   "concilio pen[te]costal": {
    "last_zero_day": "",
@@ -165,9 +240,9 @@
    "zero_days": 0
   },
   "neighborhealth": {
-   "last_zero_day": "2027-01-01",
+   "last_zero_day": "2027-01-02",
    "reappeared_on": "",
-   "zero_days": 50
+   "zero_days": 51
   },
   "pachayaku|a new life service": {
    "last_zero_day": "",
@@ -175,9 +250,9 @@
    "zero_days": 0
   },
   "pregnancy (support|resource|care|help|medical|services|center|clinic)|crisis pregnancy|\\bcare ?net\\b|heartbeat (international|of)|birthright|gateway women|women'?s (care|resource|pregnancy) (center|clinic)|life ?choices|pregnancy center|abortion pill reversal|\\bpro-?life\\b|right to life": {
-   "last_zero_day": "2027-01-01",
+   "last_zero_day": "2027-01-02",
    "reappeared_on": "",
-   "zero_days": 50
+   "zero_days": 51
   },
   "restore\\b": {
    "last_zero_day": "",
@@ -195,6 +270,78 @@
    "zero_days": 0
   }
  },
+ "facts_reported": [],
+ "failing_since": {
+  "blocked": {
+   "https://5520.sites.ecatholic.com/financial-assistance-ministry": "2027-01-02",
+   "https://civileats.com/?p=61730": "2027-01-02",
+   "https://cwsdurham.org/immigration-legal-services/": "2027-01-02",
+   "https://cwsdurham.org/isf/": "2027-01-02",
+   "https://firstcary.com/outreach/": "2027-01-02",
+   "https://foodshuttle.org/Find%20Food/August-2026-Food-Resources-Guide.pdf": "2027-01-02",
+   "https://hispanicliaison.org/contact/": "2027-01-02",
+   "https://kramden.org/kramden-tech-scholars/": "2027-01-02",
+   "https://nami-wake.org/": "2027-01-02",
+   "https://nami-wake.org/contact/": "2027-01-02",
+   "https://nami-wake.org/support-and-education/support-groups/": "2027-01-02",
+   "https://nami-wake.org/support-and-education/support-groups/connection-support-group/": "2027-01-02",
+   "https://nami-wake.org/support-and-education/support-groups/family-support-group/": "2027-01-02",
+   "https://nami-wake.org/support-and-education/support-groups/stress-and-anxiety/": "2027-01-02",
+   "https://oakcitycares.org/services/": "2027-01-02",
+   "https://preservehome.org/how-to-apply": "2027-01-02",
+   "https://publuu.com/flip-book/510031/2682740/page/30": "2027-01-02",
+   "https://raleighnc.gov/community/services/raleigh-tool-share": "2027-01-02",
+   "https://raleighnc.gov/go-raleigh-access": "2027-01-02",
+   "https://raleighnc.gov/housing/homeowner-rehab-and-repair-programs": "2027-01-02",
+   "https://raleighnc.gov/parks-and-recreation/services/gardens-and-urban-agriculture/raleigh-parks-community-garden-program": "2027-01-02",
+   "https://raleighnc.gov/services/parks/cultural-program": "2027-01-02",
+   "https://raleighnc.gov/water-and-sewer/services/payment-assistance-utility-customers": "2027-01-02",
+   "https://raleighunitedmutualaidhub.substack.com": "2027-01-02",
+   "https://raleighunitedmutualaidhub.substack.com/about": "2027-01-02",
+   "https://refugeesupportcenter.org/immigration-legal-assistance/": "2027-01-02",
+   "https://rhanc.gov/wp-content/uploads/2025/10/Resource-Guide-5.15.25-ENGLISH-1.pdf": "2027-01-02",
+   "https://southlight.org/locations/raleigh-hub/": "2027-01-02",
+   "https://ssidecoc.onechurchsoftware.com/public/events/8193": "2027-01-02",
+   "https://triangleonthecheap.com/carrboro-really-really-free-market/": "2027-01-02",
+   "https://triangleonthecheap.com/durham-really-really-free-market/": "2027-01-02",
+   "https://triangleonthecheap.com/free-markets-in-the-triangle/": "2027-01-02",
+   "https://triangleonthecheap.com/raleigh-really-really-free-market/": "2027-01-02",
+   "https://triareaministry.com/get-assistance/": "2027-01-02",
+   "https://volunteercaregiving.org/programs/": "2027-01-02",
+   "https://wakerelief.org/gethelp/": "2027-01-02",
+   "https://wpumc.com/get-involved/serving-our-community/food-pantry-support/": "2027-01-02",
+   "https://www.alliancehealthplan.org/": "2027-01-02",
+   "https://www.apsofdurham.org/pet-owner-resources/assistance-for-pet-owners/": "2027-01-02",
+   "https://www.apsofdurham.org/pet-owner-resources/spay-neuter/": "2027-01-02",
+   "https://www.chathamcountync.gov/government/departments-programs-a-h/aging-services": "2027-01-02",
+   "https://www.chathamcountync.gov/government/departments-programs-a-h/aging-services/services/volunteer-income-tax-assistance-vita": "2027-01-02",
+   "https://www.chathamcountync.gov/government/departments-programs-a-h/diversion-advocacy-programs/reentry-program": "2027-01-02",
+   "https://www.chathamcountync.gov/government/departments-programs-i-z/veteran-services": "2027-01-02",
+   "https://www.dpfc.net/imaginationlibrary/": "2027-01-02",
+   "https://www.durhamnaacp.org/#/resources": "2027-01-02",
+   "https://www.durhamnc.gov/4811/Fair-Housing": "2027-01-02",
+   "https://www.durhamnc.gov/489/Home-Repair-Rehabilitation": "2027-01-02",
+   "https://www.durhamnc.gov/4990/Entry-Point": "2027-01-02",
+   "https://www.durhamnc.gov/5460/Welcome-Home-Program": "2027-01-02",
+   "https://www.durhamnc.gov/5464/Utility-Bill-Assistance": "2027-01-02",
+   "https://www.durhamnc.gov/572/NCWorks-Career-Center": "2027-01-02",
+   "https://www.durhamnc.gov/HEART": "2027-01-02",
+   "https://www.harnett.org/dss/downloads/harnett-county-food-pantry-list-11-25.pdf": "2027-01-02",
+   "https://www.harnett.org/health/?btid=7&bid=2764": "2027-01-02",
+   "https://www.hawriverbaptistchurch.org/": "2027-01-02",
+   "https://www.immanueltemplechurch.com/service-times/": "2027-01-02",
+   "https://www.med.unc.edu/shac/programs/dental-clinic/": "2027-01-02",
+   "https://www.med.unc.edu/shac/programs/medical-clinic/": "2027-01-02",
+   "https://www.nchousingsearch.com/About.html": "2027-01-02",
+   "https://www.nchousingsearch.com/index.html": "2027-01-02",
+   "https://www.raleighchurchofchrist.org/ministries/": "2027-01-02",
+   "https://www.self-help.org/personal/services-support/financial-wellness/free-financial-coaching": "2027-01-02",
+   "https://www.tablenc.org/request-food/": "2027-01-02"
+  },
+  "dead": {},
+  "fact_gone": {},
+  "moved": {}
+ },
  "first_seen": {
   "211|Triangle-wide": "2026-11-10",
   "a place called hope|Raleigh": "2026-11-10",
@@ -204,6 +351,7 @@
   "aarp foundation tax aide|Triangle-wide": "2026-11-10",
   "abundant life cathedral|Raleigh": "2026-11-10",
   "aclu|Triangle-wide": "2026-11-10",
+  "affordable community residence association|Durham": "2026-11-10",
   "agape christian church|Durham": "2026-11-10",
   "aging forward durham|Durham": "2026-11-10",
   "aids community residence association|Durham": "2026-11-10",
@@ -211,6 +359,7 @@
   "alliance aids services|Raleigh": "2026-11-10",
   "alliance behavioral health|Durham": "2026-11-10",
   "alliance disability advocates|Raleigh": "2026-11-10",
+  "alliance health|Durham": "2026-11-10",
   "alliance medical ministry|Raleigh": "2026-11-10",
   "alpha pie community kitchen|Chapel Hill": "2026-12-18",
   "american cancer society road to recovery|Triangle-wide": "2026-11-10",
@@ -226,6 +375,7 @@
   "assistive technology program raleigh center|Raleigh": "2026-11-10",
   "asylum seeker advocacy project|Triangle-wide": "2026-11-10",
   "asylum seekers advocacy project|Triangle-wide": "2026-11-10",
+  "baggingit4kids saturday walk up food table|Durham": "2027-01-02",
   "baptist grove|Raleigh": "2026-11-10",
   "beacon light missionary baptist church|Durham": "2026-11-10",
   "believers united for progress|Durham": "2026-11-10",
@@ -260,6 +410,7 @@
   "calvary faith center father s table food pantry|Wendell": "2026-11-10",
   "calvary umc|Durham": "2026-11-10",
   "campbell law veterans legal clinic|Raleigh": "2026-11-10",
+  "capital church food pantry|Garner": "2026-11-10",
   "capital pentacostal church|Garner": "2026-11-10",
   "care lillie s fund spay neuter|Pittsboro": "2026-11-10",
   "care pantry apex point church|Apex": "2026-11-10",
@@ -279,6 +430,7 @@
   "celebration church|Raleigh": "2026-11-10",
   "center for volunteer caregiving volunteer rides|Cary": "2026-11-10",
   "centro christiano emanuel|Raleigh": "2026-11-10",
+  "centro cristiano emanuel|Raleigh": "2026-11-10",
   "centro para familias hispanas|Raleigh": "2026-11-10",
   "changed paths durham|Durham": "2026-11-10",
   "chapel hill fire department free car seat checks|Chapel Hill": "2026-11-10",
@@ -411,6 +563,7 @@
   "entry point durham|Durham": "2026-11-10",
   "extended hands mobile market at st john united holy church|Zebulon": "2026-11-10",
   "fair housing project legal aid housing discrimination helpline|Triangle-wide": "2026-11-10",
+  "fairmont umc little food pantry|Raleigh": "2026-11-10",
   "fairmont umc|Raleigh": "2026-11-10",
   "faith gospel tabernacle|Durham": "2026-11-10",
   "faith in action|Garner": "2026-11-10",
@@ -427,6 +580,7 @@
   "feed well fridge cora food pantry|Pittsboro": "2026-11-10",
   "feed well fridge evergreen united methodist church|Chapel Hill": "2026-11-10",
   "first calvary baptist church|Durham": "2026-11-10",
+  "first cary united methodist church|Cary": "2026-11-10",
   "first cosmopolitan mbc|Raleigh": "2026-11-10",
   "first presbyterian church|Raleigh": "2026-11-10",
   "first united methodist church|Cary": "2026-11-10",
@@ -466,6 +620,7 @@
   "gowake access|Raleigh": "2026-11-10",
   "gowake smartride ne|Wendell": "2026-11-10",
   "grace a m e church|Raleigh": "2026-11-10",
+  "grace ame zion church|Raleigh": "2026-11-10",
   "grace christian church|Raleigh": "2026-11-10",
   "grace outreach ministry|Durham": "2026-11-10",
   "grace within transitions foundation|Raleigh": "2026-11-10",
@@ -508,6 +663,7 @@
   "hope community church|Raleigh": "2026-11-10",
   "hope house friendship chapel church|Wake Forest": "2026-11-10",
   "hope house|Wake Forest": "2026-11-10",
+  "hope pantry at love hope fellowship church|Garner": "2026-11-10",
   "hope renovations aging in place repairs construction trades training|Carrboro": "2026-11-10",
   "house mercy celebracion cristiana|Durham": "2026-11-10",
   "house mercy|Durham": "2026-11-10",
@@ -515,6 +671,7 @@
   "housing for new hope supportive housing|Durham": "2026-11-10",
   "housing search|Durham": "2026-11-10",
   "icna food relief pantry aka durham neighborhood pantry|Durham": "2026-11-10",
+  "icna relief food pantry|Durham": "2026-11-10",
   "ifc community house|Chapel Hill": "2026-11-10",
   "ifc community kitchen|Carrboro": "2026-11-10",
   "ifc community market|Carrboro": "2026-11-10",
@@ -533,8 +690,10 @@
   "inter faith food shuttle gardens for everyone learning gardens|Triangle-wide": "2026-11-10",
   "interact wake county|Raleigh": "2026-11-10",
   "islamic association raleigh food pantry|Raleigh": "2026-11-10",
+  "jewels feeding friends hot meals at oakwood park|Durham": "2027-01-02",
   "jewels feeding friends|Durham": "2026-11-10",
   "jewish family services|Durham": "2026-11-10",
+  "jewish for good food pantry|Durham": "2026-11-10",
   "jewish for good|Durham": "2026-11-10",
   "jones grove missionary baptist church food pantry distribution|Hillsborough": "2026-11-10",
   "juniper level|Raleigh": "2026-11-10",
@@ -560,6 +719,7 @@
   "lgbt center raleigh trans youth family support groups|Raleigh": "2026-11-10",
   "lgbtq center durham|Durham": "2026-11-10",
   "lgbtq youth center|Durham": "2026-11-10",
+  "life harvest food pantry at baptist grove church|Raleigh": "2026-11-10",
   "life house durham|Durham": "2026-11-10",
   "life point church storehouse|Hillsborough": "2026-11-10",
   "lincoln community health center health care for homeless clinic|Durham": "2026-11-10",
@@ -581,6 +741,7 @@
   "medassist|Triangle-wide": "2026-11-10",
   "medicaid free rides to medical appointments|Triangle-wide": "2026-11-10",
   "millbrook united methodist|Raleigh": "2026-11-10",
+  "mini pantries around raleigh|Raleigh": "2026-11-10",
   "ministerios guerreros de jesus cristo international|Durham": "2026-11-10",
   "ministros guerreros de jesus christo|Durham": "2026-11-10",
   "mom pop s giving closet|Durham": "2026-11-10",
@@ -630,15 +791,18 @@
   "new freedom christian fellowship food pantry|Raleigh": "2026-11-10",
   "new freedom christian|Raleigh": "2026-11-10",
   "new home durham baptist assocation|Durham": "2026-11-10",
+  "new home durham baptist association tefap food pantry|Durham": "2026-11-10",
   "new home durham baptist association tefap|Durham": "2026-11-10",
   "new hope village 1 raleigh dream center mobile pantry|Wake Forest": "2026-11-10",
   "new hope village 1|Wake Forest": "2026-11-10",
   "new hope village 2 raleigh dream center mobile pantry|Wake Forest": "2026-11-10",
   "new hope village 2|Wake Forest": "2026-11-10",
   "new hope village apartments|Wake Forest": "2026-11-10",
+  "new light baptist church community food pantry|Wake Forest": "2026-11-10",
   "new providence missionary|Fuquay-Varina": "2026-11-10",
   "north haven ministries|Raleigh": "2026-11-10",
   "north raleigh ministries|Raleigh": "2026-11-10",
+  "northern regional center mini pantry|Wake Forest": "2026-11-10",
   "northern regional center|Wake Forest": "2026-11-10",
   "o neal revival tabernacle|Zebulon": "2026-11-10",
   "oak city baptist church|Raleigh": "2026-11-10",
@@ -648,9 +812,13 @@
   "oaks|Raleigh": "2026-11-10",
   "obedience to word church|Durham": "2026-11-10",
   "obedience to word pantry|Durham": "2026-11-10",
+  "oberlin road churches drive through food pantry|Raleigh": "2026-11-10",
+  "one love christian church|Durham": "2026-11-10",
   "one love ministries|Durham": "2026-11-10",
   "open door baptist church|Raleigh": "2026-11-10",
+  "open door church food pantry|Raleigh": "2026-11-10",
   "open door clinic|Raleigh": "2026-11-10",
+  "open market at open table united methodist church|Raleigh": "2026-11-10",
   "open table ministry free store|Durham": "2026-11-10",
   "open table|Raleigh": "2026-11-10",
   "operation nahyelle|Fuquay-Varina": "2026-11-10",
@@ -662,6 +830,7 @@
   "orange county animal services rabies microchip clinic|Hillsborough": "2026-11-10",
   "orange county animal services spay neuter assistance|Chapel Hill": "2026-11-10",
   "orange county cold weather shelter|Chapel Hill": "2026-12-30",
+  "orange county department on aging passmore center|Hillsborough": "2027-01-02",
   "orange county department on aging seymour center|Chapel Hill": "2026-11-10",
   "orange county department on aging volunteer driver program|Hillsborough": "2026-11-10",
   "orange county dss energy assistance|Hillsborough": "2026-11-10",
@@ -696,6 +865,7 @@
   "owasa care to share water bill assistance|Carrboro": "2026-11-10",
   "oxford house|Durham": "2026-11-10",
   "parktown food hub with appointment con cita|Durham": "2026-11-10",
+  "parktown food hub|Durham": "2026-11-10",
   "parrish manor raleigh dream center mobile pantry|Garner": "2026-11-10",
   "peer warm line|Triangle-wide": "2026-11-10",
   "piedmont health carrboro community health center|Carrboro": "2026-11-10",
@@ -723,6 +893,7 @@
   "promise resource network raleigh recovery hub recovery caf|Raleigh": "2026-11-10",
   "pullen memorial baptist church|Raleigh": "2026-11-10",
   "raleigh apex naacp legal redress committee|Raleigh": "2026-11-10",
+  "raleigh cary jewish family services food pantry|Raleigh": "2027-01-02",
   "raleigh church christ|Raleigh": "2026-11-10",
   "raleigh city farm pay what you can farmstand|Raleigh": "2026-11-10",
   "raleigh community kickstand|Raleigh": "2026-11-10",
@@ -745,6 +916,7 @@
   "revelation missionary baptist church|Raleigh": "2026-11-10",
   "richland creek community church food pantry|Wake Forest": "2026-11-10",
   "riley hill family life center|Wendell": "2026-11-10",
+  "river raleigh church raleigh dream center mobile pantry|Knightdale": "2026-11-10",
   "river raleigh church raleigh dream center mobile pantry|Raleigh": "2026-11-10",
   "river raleigh church|Raleigh": "2026-11-10",
   "rogers eubanks neighborhood association food pantry distribution|Chapel Hill": "2026-11-10",
@@ -829,6 +1001,7 @@
   "triangle mutual aid|Triangle-wide": "2026-11-10",
   "triangle self advocacy network|Raleigh": "2026-11-10",
   "triangle tenant union|Durham": "2026-11-10",
+  "triangle tenant union|Triangle-wide": "2026-11-10",
   "trosa|Durham": "2026-11-10",
   "troy house|Durham": "2026-11-10",
   "u s committee for refugees immigrants raleigh|Raleigh": "2026-11-10",
@@ -842,6 +1015,7 @@
   "uplift laundry truck free laundry assistance monthly laundry events|Triangle-wide": "2026-12-29",
   "upper room church god|Raleigh": "2026-11-10",
   "urban ministries durham community caf pantry clothing closet|Durham": "2026-11-10",
+  "urban ministries durham shelter|Durham": "2027-01-02",
   "urban ministries wake county food pantry|Raleigh": "2026-11-10",
   "veterans bridge home triangle|Triangle-wide": "2026-11-10",
   "victory gospel chapel|Raleigh": "2026-11-10",
@@ -880,6 +1054,7 @@
   "waketech community college|Raleigh": "2026-11-10",
   "walltown clinic lincoln community health center|Durham": "2026-11-10",
   "walltown neighborhod ministries|Durham": "2026-11-10",
+  "walltown neighborhood clinic|Durham": "2026-11-10",
   "walltown neighborhood ministries|Durham": "2026-11-10",
   "washington terrace raleigh dream center mobile pantry|Raleigh": "2026-11-10",
   "washington terrace|Raleigh": "2026-11-10",
@@ -907,6 +1082,7 @@
   "zebulon united methodist|Zebulon": "2026-11-10",
   "zina christian church pantry|Raleigh": "2026-11-10"
  },
+ "home_instead": {},
  "initialized": true,
  "initialized_on": "2026-11-10",
  "last_counts": {
@@ -916,25 +1092,9 @@
   "Durham Open Data food resources": 65,
   "Orange County Extension food resource list": 38,
   "Wake County Food Finder map": 255,
-  "Web search": 367
+  "Web search": 350
  },
- "last_run": "2027-01-01T23:26:48-05:00",
- "last_total": 612,
- "link_fail_streak": {
-  "https://celebracioncristiana.org/house-of-mercy/": 122,
-  "https://dfstrianglenc.org/services#signup": 122,
-  "https://fpcraleigh.org/missions/": 118,
-  "https://gocary.org/about-gocary-door-door-service": 2,
-  "https://gocary.org/fares-passes-gocary": 2,
-  "https://lincolnchc.org/?page_id=6453": 116,
-  "https://northraleighministries.com/foodassistance/": 122,
-  "https://richlandcreek.com/event/2019179-2022-06-25-community-food-pantry/": 120,
-  "https://soduco.org/parktown-food-hub": 121,
-  "https://www.caare-inc.org/": 122,
-  "https://www.chathamcountync.gov/government/departments-programs-a-h/aging-services/aging-services-home": 100,
-  "https://www.dpi.nc.gov/districts-schools/district-operations/school-nutrition/how-find-nc-summer-meals": 122,
-  "https://www.greystonechurch.com/2nd-mile": 45,
-  "https://www.straighttalksupportgroup.org/transitional-housing.html": 35,
-  "https://www.voachesapeake.org/locations/maple-court-veterans-apartments/": 34
- }
+ "last_run": "2027-01-02T00:25:04-05:00",
+ "last_total": 605,
+ "moved_to": {}
 }

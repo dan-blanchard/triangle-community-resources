@@ -3,6 +3,12 @@
 "file": null,
 "checked": "2026-12-11"
 },
+"aas-c.org": {
+"file": "aas-c.org.png",
+"fp": "f8c6a595c745bc27436066a631968c2ca9d6b345",
+"src": "https://static.wixstatic.com/media/38d030_8259d9b9e2c7468a964f9b115c287539~mv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/38d030_8259d9b9e2c7468a964f9b115c287539~mv2.png",
+"checked": "2027-01-02"
+},
 "acluofnorthcarolina.org": {
 "file": "acluofnorthcarolina.org.png",
 "fp": "a98b8d4cd4bc1ca1c21ded8fee1a03273f26636e",
@@ -16,6 +22,12 @@
 "adanc.org": {
 "file": null,
 "checked": "2026-12-11"
+},
+"afatherforever.com": {
+"file": "afatherforever.com.png",
+"fp": "4355a2d9d0c3965782a449c7f94469cae7dbf8df",
+"src": "https://images.squarespace-cdn.com/content/v1/61403246d74b5b4548239573/e0e38b54-9b4d-4dc2-9d76-b51b613bf3c2/favicon.ico?format=100w",
+"checked": "2027-01-02"
 },
 "agingforwarddurham.org": {
 "file": "agingforwarddurham.org.png",
@@ -59,6 +71,12 @@
 "src": "https://amplifyhealth.org/wp-content/uploads/2026/07/cropped-site-icon-180x180.png",
 "checked": "2026-11-10"
 },
+"antiochdurham.org": {
+"file": "antiochdurham.org.png",
+"fp": "46aea9e6bc8830f5e893c2d30d4ee6720d879822",
+"src": "https://antiochdurham.org/content/v1/54f936c8e4b0db83c306e85f/1437348955630-UQJ8ST8YGHK37LH83YR1/favicon_format-100w.ico",
+"checked": "2027-01-02"
+},
 "apeximm.org": {
 "file": null,
 "checked": "2026-12-11"
@@ -79,11 +97,27 @@
 "src": "https://asaptogether.org/favicon.ico?favicon.137b4b50.ico",
 "checked": "2026-11-10"
 },
+"asburyunitedmethodist.com": {
+"file": "asburyunitedmethodist.com.png",
+"fp": "4e01204006b46f91fe461971cd44adc24398a1ee",
+"src": "https://images.squarespace-cdn.com/content/v1/5e2ce8a830f06f29ce14ef93/ff076713-2f46-4e90-9a18-ab7a26e72a02/favicon.ico?format=100w",
+"checked": "2027-01-02"
+},
 "asylumadvocacy.org": {
 "file": "asylumadvocacy.org.png",
 "fp": "c985cd7ef63ed57df9089a1b4c669757260d0305",
 "src": "https://asaptogether.org/favicon.ico?favicon.137b4b50.ico",
 "checked": "2026-11-10"
+},
+"baggingit4kids.wixsite.com": {
+"file": null,
+"checked": "2027-01-02"
+},
+"baptistgrovechurch.org": {
+"file": "baptistgrovechurch.org.png",
+"fp": "3363393430a4c60c7b255cadf202081e48f90561",
+"src": "https://baptistgrovechurch.org/wp-content/uploads/2025/04/favicon.png",
+"checked": "2027-01-02"
 },
 "basicneeds.unc.edu": {
 "file": "basicneeds.unc.edu.png",
@@ -94,6 +128,10 @@
 "believersunitedforprogress.org": {
 "file": null,
 "checked": "2026-12-11"
+},
+"beulahchristianbaptist.org": {
+"file": null,
+"checked": "2027-01-02"
 },
 "beyondfences.org": {
 "file": "beyondfences.org.png",
@@ -134,6 +172,10 @@
 "caare-inc.org": {
 "file": null,
 "checked": "2026-12-11"
+},
+"cadurham.org": {
+"file": null,
+"checked": "2027-01-02"
 },
 "calvaryfaith.com": {
 "file": "calvaryfaith.com.png",
@@ -177,6 +219,12 @@
 "src": "https://www.catholiccharitiesraleigh.org/wp-content/uploads/2017/03/cropped-favicon-chapel-512-180x180.png",
 "checked": "2026-11-10"
 },
+"catholicste.org": {
+"file": "catholicste.org.png",
+"fp": "8e95c3c1e2850bbfff2fbb29c12ce7f75ae20325",
+"src": "https://irp.cdn-website.com/65f22bfb/dms3rep/multi/StEugeneCatholicChurch_HSI_57x57.jpg",
+"checked": "2027-01-02"
+},
 "ccfhnc.org": {
 "file": null,
 "checked": "2026-12-11"
@@ -186,6 +234,12 @@
 "fp": "791e98ecd09dbd2bc3e3304b940b3cf70436f120",
 "src": "https://storage1.snappages.site/CGTSXT/assets/favicon.png",
 "checked": "2026-11-10"
+},
+"celebrationchurchnc.com": {
+"file": "celebrationchurchnc.com.png",
+"fp": "95855403d8c265f240d1d13869be0fe7f2a60e7b",
+"src": "https://media.thechurchcoassets.com/accounts/308/742cd697-fde1-49bc-8ac1-3ffacdaa80fd-fde135_09b49f95b94f4cb2bcbe8605ffe3bba9~mv2.jpg",
+"checked": "2027-01-02"
 },
 "cgumc.org": {
 "file": null,
@@ -257,11 +311,39 @@
 "src": "https://images.squarespace-cdn.com/content/v1/5eb83aa6694aa05df3bdff53/6a477c1c-437a-49d6-9f07-7b9ada6ea2c1/favicon.ico",
 "checked": "2026-11-10"
 },
+"cirnc.org": {
+"file": null,
+"checked": "2027-01-02"
+},
+"clf-church.churchcenter.com": {
+"file": "clf-church.churchcenter.com.png",
+"fp": "616deec78b3c78df88cd27525394c26bec6abe5b",
+"src": "https://clf-church.churchcenter.com/apple-touch-icon.png",
+"checked": "2027-01-02"
+},
+"communitiesinpartnership.org": {
+"file": "communitiesinpartnership.org.png",
+"fp": "123a5b8101dea95c6e42814750aec8a049bc5872",
+"src": "https://communitiesinpartnership.org/favicon.png",
+"checked": "2027-01-02"
+},
 "communityempowermentfund.org": {
 "file": "communityempowermentfund.org.png",
 "fp": "26131acc0c683ca47f3fd4c18bfb43a2689b9028",
 "src": "https://communityempowermentfund.org/wp-content/uploads/2023/11/CEF-LOGO-Plain200.png",
 "checked": "2026-11-10"
+},
+"communityhealthcoalition.com": {
+"file": "communityhealthcoalition.com.png",
+"fp": "f618f92471c8b78b85ab138ec16fab8da1291d07",
+"src": "https://static.wixstatic.com/media/127e4c_bf3f5272f6e44ed3863367354ed974cc~mv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/127e4c_bf3f5272f6e44ed3863367354ed974cc~mv2.png",
+"checked": "2027-01-02"
+},
+"communityofhopeministries.org": {
+"file": "communityofhopeministries.org.png",
+"fp": "08085a1e740c10c129f995b8fcea051bfae8d732",
+"src": "https://i0.wp.com/communityofhopeministries.org/wp-content/uploads/2017/01/cropped-dove.jpg?fit=180%2C180&ssl=1",
+"checked": "2027-01-02"
 },
 "compassctr.org": {
 "file": "compassctr.org.png",
@@ -269,11 +351,31 @@
 "src": "https://static.wixstatic.com/media/056c9a_8dc5bc39b96a49bbbcad15e0aea9cddf~mv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/056c9a_8dc5bc39b96a49bbbcad15e0aea9cddf~mv2.jpg",
 "checked": "2026-11-10"
 },
+"compassfv.com": {
+"file": "compassfv.com.png",
+"fp": "7d4eaa4c541e8319bcda6d3736afc26cbdefe797",
+"src": "https://res.cloudinary.com/thechurchcoproduction/image/fetch/f_auto/https://thechurchco-production.s3.amazonaws.com/uploads/sites/5899/2022/06/cropped-Compass-Main-Circle-Orange-1-180x180.png",
+"checked": "2027-01-02"
+},
 "corafoodpantry.org": {
 "file": "corafoodpantry.org.png",
 "fp": "4172b69f3b628c08c29655163bf3d62906ad2e0e",
 "src": "https://www.corafoodpantry.org/wp-content/uploads/2025/10/cropped-cropped-Untitled-design-90-180x180.webp",
 "checked": "2026-11-10"
+},
+"covenantlf.org": {
+"file": "covenantlf.org.png",
+"fp": "9f510d6f8fa7656818d14e612a5691f7626d6b72",
+"src": "https://irp.cdn-website.com/cd810789/site_favicon_16_1790724782707.ico",
+"checked": "2027-01-02"
+},
+"crabtreevalleybaptist.org": {
+"file": null,
+"checked": "2027-01-02"
+},
+"crosslinkcommunitygarden.org": {
+"file": null,
+"checked": "2027-01-02"
 },
 "cvm.ncsu.edu": {
 "file": "cvm.ncsu.edu.png",
@@ -304,6 +406,12 @@
 "dconc.gov": {
 "file": null,
 "checked": "2026-12-11"
+},
+"dcslnc.org": {
+"file": "dcslnc.org.png",
+"fp": "6eb85c1cb9910e670ffe6a71e5b68ba61f6c3935",
+"src": "https://dcslnc.org/wp-content/uploads/2020/07/cropped-Clear-Logo-Small-1-180x180.png",
+"checked": "2027-01-02"
 },
 "dfstrianglenc.org": {
 "file": "dfstrianglenc.org.png",
@@ -397,6 +505,12 @@
 "file": null,
 "checked": "2026-12-11"
 },
+"durhamsheriff.com": {
+"file": "durhamsheriff.com.png",
+"fp": "b82520c688ad245d01d0a952b4f512ef332241d1",
+"src": "https://www.durhamsheriff.com/apple-touch-icon.png",
+"checked": "2027-01-02"
+},
 "durhamspanishnc.adventistchurch.org": {
 "file": "durhamspanishnc.adventistchurch.org.png",
 "fp": "c2e8a3e650cf5677df3e9789e38693d7c9319598",
@@ -463,6 +577,18 @@
 "src": "https://www.fairhousingnc.org/wp-content/uploads/2014/05/cropped-logo-180x180.jpg",
 "checked": "2026-11-10"
 },
+"fairmontumc.org": {
+"file": "fairmontumc.org.png",
+"fp": "6d0edd86e58bc01e1b899bc5a301282cd2f41c66",
+"src": "https://www.fairmontumc.org/favicon.ico",
+"checked": "2027-01-02"
+},
+"faithmissionarybc.org": {
+"file": "faithmissionarybc.org.png",
+"fp": "31cc488d1bd543913b977fc3a4bf79f7498e72c1",
+"src": "https://img1.wsimg.com/isteam/ip/dcaa7a4c-b752-4dec-a0c8-4915711791fa/faith-missionary-baptist-church-high-resolutio.png/:/rs=w:72,h:72,m",
+"checked": "2027-01-02"
+},
 "fcbcdurham.org": {
 "file": "fcbcdurham.org.png",
 "fp": "00d9a80e1a54868cc6f12407d8387237e1d5da8c",
@@ -481,6 +607,10 @@
 "src": "https://images.squarespace-cdn.com/content/v1/64a84d1b549d226a46e2f876/9c8b127c-4b04-4029-8156-677f1e35fc7d/favicon.ico",
 "checked": "2026-11-10"
 },
+"firstcary.com": {
+"file": null,
+"checked": "2027-01-02"
+},
 "fivecountyspayneuter.com": {
 "file": null,
 "checked": "2026-12-11"
@@ -490,6 +620,10 @@
 "fp": "7d2cf7cce241f904b1c22ef6fecbe0b074241a8a",
 "src": "https://images.squarespace-cdn.com/content/v1/5603ebede4b008bd0ada10ad/1496867203390-RODSYR7FG32OVONNSLVA/favicon.ico?format=100w",
 "checked": "2026-11-10"
+},
+"fns.usda.gov": {
+"file": null,
+"checked": "2027-01-02"
 },
 "foodshuttle.org": {
 "file": "foodshuttle.org.png",
@@ -509,6 +643,12 @@
 "src": "https://freedomhouserecovery.org/wp-content/uploads/2026/05/cropped-FHRC-Colors-and-Fonts-1-180x180.png",
 "checked": "2026-11-10"
 },
+"freshstartdurham.com": {
+"file": "freshstartdurham.com.png",
+"fp": "0d48722383c727f7720fef31321abe95790e0f19",
+"src": "https://img1.wsimg.com/isteam/ip/static/pwa-app/logo-default.png/:/rs=w:72,h:72,m",
+"checked": "2027-01-02"
+},
 "friendsofwakeanimals.org": {
 "file": "friendsofwakeanimals.org.png",
 "fp": "6e062342a99bf783e03622482eb6feacc1c46d83",
@@ -520,6 +660,12 @@
 "fp": "8110fe03c6bee0eee80e9ebed6e92a71cdbd2a61",
 "src": "https://www.fuquay-varina.org/favicon.ico",
 "checked": "2026-11-10"
+},
+"fvfoodpantry.com": {
+"file": "fvfoodpantry.com.png",
+"fp": "0f444209a76b41e31687b1adbd051a492764a241",
+"src": "https://www.fvfoodpantry.com/wp-content/uploads/2017/09/Fuquay-Varina-Emergency-Food-Pantry-240X250.jpg",
+"checked": "2027-01-02"
 },
 "gam-nc.org": {
 "file": "gam-nc.org.png",
@@ -569,6 +715,18 @@
 "src": "https://gotriangle.org/wp-content/uploads/2025/09/cropped-GOTriangle__Mark-FC-180x180.png",
 "checked": "2026-11-10"
 },
+"grace-cod.org": {
+"file": "grace-cod.org.png",
+"fp": "b965099da6cf4a839d6be903d0a9fdd57812d6d1",
+"src": "https://grace-cod.org/wp-content/uploads/2024/03/cropped-gcod-site-icon-1-180x180.png",
+"checked": "2027-01-02"
+},
+"gracechristianchurchnc.org": {
+"file": "gracechristianchurchnc.org.png",
+"fp": "634ba91a023819ebc98964035493b77822b8a73a",
+"src": "https://static.wixstatic.com/media/31a5c6_94536907b05a4aae940e870bd257517b~mv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/31a5c6_94536907b05a4aae940e870bd257517b~mv2.jpg",
+"checked": "2027-01-02"
+},
 "gracewithintransitions.org": {
 "file": "gracewithintransitions.org.png",
 "fp": "10c6cf6f2ca0d2de8fee4fc58042483358c3f3d4",
@@ -580,6 +738,12 @@
 "fp": "b4750d87fd54610fa098c3f2c9d08b2551482d19",
 "src": "https://greaterwaltownuhc.org/icons/apple-icon-76x76.png",
 "checked": "2026-11-10"
+},
+"greenpines.org": {
+"file": "greenpines.org.png",
+"fp": "8bbecdadd320bae1aa9947820635e1924afea262",
+"src": "http://greenpines.org/wp-content/uploads/2018/04/logo-graphic1.png",
+"checked": "2027-01-02"
 },
 "greystonechurch.com": {
 "file": "greystonechurch.com.png",
@@ -619,6 +783,10 @@
 "src": "https://healing-transitions.org/wp-content/uploads/2018/11/favicon-76.png",
 "checked": "2026-11-10"
 },
+"helpinghandmission.com": {
+"file": null,
+"checked": "2027-01-02"
+},
 "hillsboroughadventist.org": {
 "file": null,
 "checked": "2026-12-11"
@@ -655,9 +823,25 @@
 "src": "https://housingfornewhope.org/wp-content/uploads/2022/09/HNH-Logo-Blue-Transparent-2.png",
 "checked": "2026-11-10"
 },
+"hsfoodcupboard.org": {
+"file": "hsfoodcupboard.org.png",
+"fp": "31c3058ccb9ffa61b1cfc5eb27c2bd6cd8239d00",
+"src": "https://hsfoodcupboard.org/wp-content/uploads/2020/01/cropped-HSFC_Logo_Final-Emblem-more-space-1-180x180.png",
+"checked": "2027-01-02"
+},
+"icnarelief.org": {
+"file": "icnarelief.org.png",
+"fp": "54c22c1d91fed509c4cc0c6071882bcfd9146e96",
+"src": "https://icnarelief.org/wp-content/uploads/2023/01/cropped-IR-logo_Emblem_2500px-300x300.png",
+"checked": "2027-01-02"
+},
 "ifcweb.org": {
 "file": null,
 "checked": "2026-12-11"
+},
+"immanueltemplechurch.com": {
+"file": null,
+"checked": "2027-01-02"
 },
 "immigrationadvocates.org": {
 "file": null,
@@ -685,11 +869,23 @@
 "src": "https://jacksoncenter.info/wp-content/uploads/2017/10/cropped-mcjc_logo-180x180.png",
 "checked": "2026-11-10"
 },
+"jewelsoutreach.com": {
+"file": "jewelsoutreach.com.png",
+"fp": "d07821cf2b4f7dbc9d45470c4684743e3df92fa7",
+"src": "https://jewelsoutreach.com/wp-content/uploads/2025/05/cropped-image-2-180x180.jpg",
+"checked": "2027-01-02"
+},
 "jewishforgood.org": {
 "file": "jewishforgood.org.png",
 "fp": "f765448c11d829dde58a06040ee4454275ab8631",
 "src": "https://images.squarespace-cdn.com/content/v1/5f15c0bf4c179f0f83f2adc1/1595271470777-RNV2CQ3WTK4CJ56NATBK/favicon.ico?format=100w",
 "checked": "2026-11-10"
+},
+"juniperlevel.org": {
+"file": "juniperlevel.org.png",
+"fp": "6dafc6b1e8cf1ab6a261a180facd3393d3953169",
+"src": "https://juniperlevel.org/favicon.ico",
+"checked": "2027-01-02"
 },
 "justacleanhouse.com": {
 "file": null,
@@ -779,6 +975,16 @@
 "file": null,
 "checked": "2026-12-11"
 },
+"loveandhopefc.org": {
+"file": null,
+"checked": "2027-01-02"
+},
+"macedonianewlife.org": {
+"file": "macedonianewlife.org.png",
+"fp": "f2a8795f904fa479e63920d824641b8ede380a0a",
+"src": "https://static.wixstatic.com/media/71d963_e5ea9b9f49b649d4a479de9ecc445a8d~mv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/71d963_e5ea9b9f49b649d4a479de9ecc445a8d~mv2.png",
+"checked": "2027-01-02"
+},
 "mapping.littlefreepantry.org": {
 "file": "mapping.littlefreepantry.org.png",
 "fp": "5ce15ad308e2a3f8620f40019566b05c576b1fc6",
@@ -807,6 +1013,12 @@
 "src": "https://files.nc.gov/medicaid/FAVICON.png?VersionId=0.D4FUxHNoKgY_l0PeRQLWRzTvkGlyzN",
 "checked": "2026-11-10"
 },
+"milkweedmutualaid.org": {
+"file": "milkweedmutualaid.org.png",
+"fp": "90aa88f47220c0dcf749c2ffa7fd9554f0aaa5b0",
+"src": "https://milkweedmutualaid.org/favicon.png",
+"checked": "2027-01-02"
+},
 "morefood.org": {
 "file": null,
 "checked": "2026-12-11"
@@ -816,6 +1028,24 @@
 "fp": "945e2d20cd5836cdeadf0f1265993604d048a388",
 "src": "https://www.morrisvillenc.gov/files/ocfavicon/Town/apple-touch-icon.png",
 "checked": "2026-12-11"
+},
+"mountbethelumc.com": {
+"file": "mountbethelumc.com.png",
+"fp": "8884c1ae8acc9cf3c21dbcde7f868ca8f57b6653",
+"src": "https://dq5pwpg1q8ru0.cloudfront.net/2026/02/06/15/56/49/304dfd39-b66c-4bad-baf2-f7fb68c71167/CrossFlame_CLR.png",
+"checked": "2027-01-02"
+},
+"mountcalvaryucc.org": {
+"file": "mountcalvaryucc.org.png",
+"fp": "204c3e5164f264b1fbbda8a4eef1283c291da948",
+"src": "https://irp.cdn-website.com/80e064ba/dms3rep/multi/png_20211224_165104_0000.png",
+"checked": "2027-01-02"
+},
+"mountzionchristianchurch.com": {
+"file": "mountzionchristianchurch.com.png",
+"fp": "5c7a572b46133b3fbf4a81d623c1d556ea6ece44",
+"src": "https://images.squarespace-cdn.com/content/v1/58e66d6515d5db0a844b549b/6c6cfa73-d429-4032-b46c-0fbd86a7f89a/favicon.ico?format=100w",
+"checked": "2027-01-02"
 },
 "mowdurham.org": {
 "file": "mowdurham.org.png",
@@ -832,6 +1062,18 @@
 "mtzionamehillsborough.org": {
 "file": null,
 "checked": "2026-12-11"
+},
+"mytahome.com": {
+"file": "mytahome.com.png",
+"fp": "c167d505bacab7154d21dfc98cdfa8a09d0e63f3",
+"src": "https://static.wixstatic.com/media/75aa21_d5f5a0cdef9c433997145e6cfa13fc4c~mv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/75aa21_d5f5a0cdef9c433997145e6cfa13fc4c~mv2.png",
+"checked": "2027-01-02"
+},
+"myzbc.org": {
+"file": "myzbc.org.png",
+"fp": "6348f2c1a7ed63330f44bb082a50c74eaef9313d",
+"src": "https://images.squarespace-cdn.com/content/v1/6607247b98156072cb3dbdcb/0a3c3e07-ff6b-4d87-8372-c19b26399ef7/favicon.ico?format=100w",
+"checked": "2027-01-02"
 },
 "nami-wake.org": {
 "file": "nami-wake.org.png",
@@ -929,11 +1171,39 @@
 "file": null,
 "checked": "2026-12-11"
 },
+"newbethelrolesville.org": {
+"file": null,
+"checked": "2027-01-02"
+},
+"newhomeanddurhamassociation.com": {
+"file": null,
+"checked": "2027-01-02"
+},
+"newprovidencebaptist.com": {
+"file": null,
+"checked": "2027-01-02"
+},
+"nlbcwf.com": {
+"file": null,
+"checked": "2027-01-02"
+},
+"northhavenministries.org": {
+"file": "northhavenministries.org.png",
+"fp": "a73308060270d058043f3774a8e4336074e4cbeb",
+"src": "https://irp.cdn-website.com/2f765126/site_favicon_16_1675399135684.ico",
+"checked": "2027-01-02"
+},
 "northraleighministries.com": {
 "file": "northraleighministries.com.png",
 "fp": "e503a68b463afaf6ed59659179888d6115ce8880",
 "src": "https://northraleighministries.com/wp-content/uploads/2025/05/cropped-NRM-Logo_Cross-Teal-scaled-1-180x180.jpg",
 "checked": "2026-11-10"
+},
+"northwake.com": {
+"file": "northwake.com.png",
+"fp": "f6913d67c98dce9b6f1ee5e5b100f95dc985240e",
+"src": "https://northwake.com/wp-content/uploads/2020/07/NW_icon_separate.png",
+"checked": "2027-01-02"
 },
 "oakcitycares.org": {
 "file": null,
@@ -949,9 +1219,25 @@
 "src": "https://ocrcc.org/wp-content/uploads/2019/11/OCRCC-icon-02.png",
 "checked": "2026-11-10"
 },
+"opendoorlife.com": {
+"file": "opendoorlife.com.png",
+"fp": "2a5a42597f98141dd9c2b9c178a9558d9f67087d",
+"src": "https://irp.cdn-website.com/9a2d4ee5/dms3rep/multi/OD_Icon_57px.png",
+"checked": "2027-01-02"
+},
 "opentableministry.org": {
 "file": null,
 "checked": "2026-12-11"
+},
+"opentableumc.org": {
+"file": "opentableumc.org.png",
+"fp": "1776977eb2632c80909fc51e4c2a737f6d9d430e",
+"src": "https://s3.amazonaws.com/media.cloversites.com/21/21f73675-290b-48f9-9035-685520964c58/favicons/1519439490-favicon.ico",
+"checked": "2027-01-02"
+},
+"operationnahyelle.org": {
+"file": null,
+"checked": "2027-01-02"
 },
 "orange.ces.ncsu.edu": {
 "file": "orange.ces.ncsu.edu.png",
@@ -985,6 +1271,12 @@
 "file": null,
 "checked": "2026-12-11"
 },
+"parktownfoodhub.org": {
+"file": "parktownfoodhub.org.png",
+"fp": "419d1663f1a3b0b27d9e8ef7b030a14789d33725",
+"src": "https://img1.wsimg.com/isteam/ip/37b27324-10a2-421c-83fe-7d8d760fa11d/favicon/71550145-a3d1-45d2-84c9-009f7afc8d64/5852280e-5e19-475b-ab8e-cd2b616d9d7b.png/:/rs=w:72,h:72,m",
+"checked": "2027-01-02"
+},
 "piedmonthealth.org": {
 "file": "piedmonthealth.org.png",
 "fp": "1967524f44d4f30717c65e91132e1255944fe4b3",
@@ -996,6 +1288,18 @@
 "fp": "b6203899dea3b7b74992c61dfb5bc51d55150304",
 "src": "https://www.plannedparenthood.org/static/assets/favicons/blue-pp-favicon.19574a0cbf8f.png",
 "checked": "2026-11-10"
+},
+"pleasantgrovewendell.org": {
+"file": "pleasantgrovewendell.org.png",
+"fp": "acf335f991a36cb0074e22c7d28acc9ffd210d4f",
+"src": "https://www.pleasantgrovewendell.org/wp-content/uploads/2021/05/cropped-finalLogo-180x180.png",
+"checked": "2027-01-02"
+},
+"pointchurch.com": {
+"file": "pointchurch.com.png",
+"fp": "a263f5810f27b60ab8ec739baf53d6b96ad6e71e",
+"src": "https://pointchurch.com/wp-content/uploads/2025/09/cropped-cropped-Point-Icon_white-32x32.png",
+"checked": "2027-01-02"
 },
 "porchcommunities.org": {
 "file": "porchcommunities.org.png",
@@ -1017,11 +1321,27 @@
 "src": "https://promiseresourcenetwork.org/wp-content/uploads/cropped-PRN_favicon-1-180x180.png",
 "checked": "2026-11-10"
 },
+"pullen.org": {
+"file": "pullen.org.png",
+"fp": "106af0e1721201f697fa16dff07ba17c1209515e",
+"src": "https://images.squarespace-cdn.com/content/v1/61099387f63400691d9864b0/657e2129-f8e0-40d2-b8c7-0258fc406baf/favicon.ico?format=100w",
+"checked": "2027-01-02"
+},
 "raleighapexnaacp.org": {
 "file": "raleighapexnaacp.org.png",
 "fp": "af6e6d3a79697bed47a157dc0052e479147cdb2b",
 "src": "https://raleighapexnaacp.org/wp-content/uploads/2025/10/NAACP_seal_2-color_LG.webp",
 "checked": "2026-11-10"
+},
+"raleighcaryjfs.org": {
+"file": "raleighcaryjfs.org.png",
+"fp": "293105c1e74854340c866517521726c4704fda0a",
+"src": "https://images.squarespace-cdn.com/content/v1/5b168fe025bf0270b8b64119/f81ccea1-8964-4b17-a222-25c8bfe44bc2/favicon.ico?format=100w",
+"checked": "2027-01-02"
+},
+"raleighchurchofchrist.org": {
+"file": null,
+"checked": "2027-01-02"
 },
 "raleighcityfarm.org": {
 "file": "raleighcityfarm.org.png",
@@ -1040,6 +1360,12 @@
 "fp": "102b342a3754443da8f62de8d289c3e5ad4cb772",
 "src": "https://raleighdreamcenter.org/wp-content/uploads/2018/10/cropped-RDC-Logo_Badge-Blue-180x180.png",
 "checked": "2026-11-10"
+},
+"raleighmasjid.org": {
+"file": "raleighmasjid.org.png",
+"fp": "938478c0d4cfdf28b41f22bfca8ebe64095a46a0",
+"src": "https://raleighmasjid.org/wp-content/uploads/2021/07/cropped-iar-favicon-new-180x180.png",
+"checked": "2027-01-02"
 },
 "raleighnc.gov": {
 "file": null,
@@ -1121,6 +1447,12 @@
 "src": "https://www.safehavenforcats.org/wp-content/uploads/2018/05/cropped-favicon1-180x180.jpg",
 "checked": "2026-11-10"
 },
+"salvationarmyusa.org": {
+"file": "salvationarmyusa.org.png",
+"fp": "4d0bf1e9e644334176822acfdedb0def7d5ac070",
+"src": "https://8hxvw8tw.media.zestyio.com/The-Salvation-Army-Favicon.png",
+"checked": "2027-01-02"
+},
 "samaritanhealthcenter.org": {
 "file": "samaritanhealthcenter.org.png",
 "fp": "fcaeadcbbdd2e30b501c7a5e26dbed0f4433f147",
@@ -1157,6 +1489,12 @@
 "src": "https://shepherds-table.org/wp-content/uploads/2016/07/cropped-soup-300x300.png",
 "checked": "2026-11-10"
 },
+"shepherdscaremc.com": {
+"file": "shepherdscaremc.com.png",
+"fp": "12830c3d9a39cae9a7df410a127870e7ba54d407",
+"src": "http://www.shepherdscaremc.com/favicon.png?1",
+"checked": "2027-01-02"
+},
 "shininglightindarkness.org": {
 "file": "shininglightindarkness.org.png",
 "fp": "b74e33f7ad13d0791b968542a40bf774aeeb51ad",
@@ -1175,6 +1513,12 @@
 "src": "https://i0.wp.com/simplegiftsgarden.org/wp-content/uploads/2023/06/f2ef7-logo-word-outside-jpeg-10_16.jpg?fit=180%2C111&ssl=1",
 "checked": "2026-11-10"
 },
+"smartstart.org": {
+"file": "smartstart.org.png",
+"fp": "89c17a41169c739f35f362c205bfc032eb3a92b8",
+"src": "https://www.smartstart.org/wp-content/uploads/2017/02/favicon.png",
+"checked": "2027-01-02"
+},
 "soduco.org": {
 "file": "soduco.org.png",
 "fp": "0d48722383c727f7720fef31321abe95790e0f19",
@@ -1186,6 +1530,10 @@
 "fp": "4d0bf1e9e644334176822acfdedb0def7d5ac070",
 "src": "https://8hxvw8tw.media.zestyio.com/The-Salvation-Army-Favicon.png",
 "checked": "2026-11-10"
+},
+"southlight.org": {
+"file": null,
+"checked": "2027-01-02"
 },
 "spcawake.org": {
 "file": "spcawake.org.png",
@@ -1199,9 +1547,21 @@
 "src": "https://www.splatspace.org/wp-content/uploads/2023/11/cropped-splatlogo2-180x180.png",
 "checked": "2026-11-10"
 },
+"springfieldbaptistchurch.com": {
+"file": "springfieldbaptistchurch.com.png",
+"fp": "90950abd21b9c21954dddf7f7d1583d3cb7697bb",
+"src": "https://www.springfieldbaptistchurch.com/favicon.ico",
+"checked": "2027-01-02"
+},
 "ssidecoc.onechurchsoftware.com": {
 "file": null,
 "checked": "2027-01-01"
+},
+"statestreetcommunitychurch.org": {
+"file": "statestreetcommunitychurch.org.png",
+"fp": "ec69405bf52787186bf9ef23ae097264c0222d1e",
+"src": "https://statestreetcommunitychurch.org/wp-content/uploads/2017/03/cropped-favicon-300x300.png",
+"checked": "2027-01-02"
 },
 "stbnc.net": {
 "file": "stbnc.net.png",
@@ -1221,6 +1581,18 @@
 "src": "https://images.squarespace-cdn.com/content/v1/64aed7763fd84666887c08f8/6b8a6ab1-ee43-4ac8-9b3f-800dd632df57/favicon.ico?format=100w",
 "checked": "2026-11-10"
 },
+"stjamesraleigh.org": {
+"file": "stjamesraleigh.org.png",
+"fp": "006acb8a28f7aa03d02df5554077aa5fccf8fe55",
+"src": "https://images.squarespace-cdn.com/content/v1/6a899d0de8e0ed22ea8873e9/e5b1106d-ca7b-4bd2-9ea1-5a2a2a6fe110/favicon.ico",
+"checked": "2027-01-02"
+},
+"stjosephame.org": {
+"file": "stjosephame.org.png",
+"fp": "2b7f02338536d47f2fb6998ab51f1667df3ad1ec",
+"src": "https://irp-cdn.multiscreensite.com/f9cf75ef/dms3rep/multi/St_JosephLogo_57x57.png",
+"checked": "2027-01-02"
+},
 "stjosephsdurham.org": {
 "file": "stjosephsdurham.org.png",
 "fp": "b4a8d242734b7d9bcbf61ccefe557f2c2a7a534d",
@@ -1235,6 +1607,12 @@
 "file": null,
 "checked": "2026-12-11"
 },
+"surepromisechurch.org": {
+"file": "surepromisechurch.org.png",
+"fp": "83c645f56a7891bb9457cd3e8c3bb4c685df8fa3",
+"src": "https://storage1.snappages.site/QHV6RD/assets/favicon.PNG",
+"checked": "2027-01-02"
+},
 "tablenc.org": {
 "file": null,
 "checked": "2026-12-11"
@@ -1246,6 +1624,18 @@
 "tfsnc.org": {
 "file": null,
 "checked": "2026-12-11"
+},
+"the-way.church": {
+"file": "the-way.church.png",
+"fp": "f79d3156c6d5eb867c27ac1700050053c68afe40",
+"src": "https://dq5pwpg1q8ru0.cloudfront.net/2024/08/08/14/12/56/84207754-1ce5-49a4-abe8-6c6b4fcfc617/The-Way-Favicon.png",
+"checked": "2027-01-02"
+},
+"thecapitalchurch.org": {
+"file": "thecapitalchurch.org.png",
+"fp": "b2f300b768907ee72bf645a09ee3ab0e5322b66f",
+"src": "https://static.wixstatic.com/media/a0bb7b_2d4edcb4770f4c9ca97f5dab096df560~mv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/a0bb7b_2d4edcb4770f4c9ca97f5dab096df560~mv2.jpg",
+"checked": "2027-01-02"
 },
 "thedcrc.org": {
 "file": null,
@@ -1262,6 +1652,12 @@
 "trianglemutualaid.org": {
 "file": null,
 "checked": "2026-12-11"
+},
+"triangletenantunion.org": {
+"file": "triangletenantunion.org.png",
+"fp": "53ebf81ca14f8f883d3fac4b3365190e8d646a00",
+"src": "https://i0.wp.com/triangletenantunion.org/wp-content/uploads/2024/12/cropped-ttu_logonew_transparent.png?fit=180%2C180&ssl=1",
+"checked": "2027-01-02"
 },
 "triareaministry.com": {
 "file": null,
@@ -1309,6 +1705,10 @@
 "src": "https://veteransbridgehome.org/wp-content/uploads/2026/04/cropped-Screenshot-2026-04-15-at-00.57.35-180x180.png",
 "checked": "2026-11-10"
 },
+"visitonelove.live": {
+"file": null,
+"checked": "2027-01-02"
+},
 "voachesapeake.org": {
 "file": "voachesapeake.org.png",
 "fp": "861dbd5b4b4754e2c02ac06bd52a5d29ec7f3347",
@@ -1330,6 +1730,10 @@
 "fp": "066c2882e87b7246d1e7d5dfe9a4c7b048175a69",
 "src": "https://www.wake.gov/themes/custom/paladin/images/favicon/favicon-180.png",
 "checked": "2026-11-10"
+},
+"wakecrossroads.com": {
+"file": null,
+"checked": "2027-01-02"
 },
 "wakeforestnc.gov": {
 "file": "wakeforestnc.gov.png",
@@ -1355,6 +1759,10 @@
 "src": "https://wakenc507.org/wp-content/uploads/2020/10/cropped-WAKE-COUNTY-COC-Revised-180x180.png",
 "checked": "2027-01-01"
 },
+"wakerelief.org": {
+"file": null,
+"checked": "2027-01-02"
+},
 "wakesmartstart.org": {
 "file": null,
 "checked": "2026-12-11"
@@ -1371,6 +1779,10 @@
 "src": "https://www.waketech.edu/themes/custom/talon/apple-touch-icon.png",
 "checked": "2026-11-10"
 },
+"walltownneighborhoodministries.org": {
+"file": null,
+"checked": "2027-01-02"
+},
 "wcwc.org": {
 "file": "wcwc.org.png",
 "fp": "11f898b8a31ae7610b3fe068197f0a63e1304142",
@@ -1382,6 +1794,18 @@
 "fp": "616d3eac411e8d852334466ded3ef19587b2764e",
 "src": "https://welcomebaby.org/images/favicon-180.png",
 "checked": "2026-11-10"
+},
+"wendellbaptistchurch.com": {
+"file": "wendellbaptistchurch.com.png",
+"fp": "0693ace7d56f2e7a95653398eecd88d0ed779871",
+"src": "https://img1.wsimg.com/isteam/ip/2f9cfbc2-f2c9-4d58-adbc-4114be2114ea/cross%20logo%20wds-01.jpg/:/rs=w:72,h:72,m",
+"checked": "2027-01-02"
+},
+"wendellumc.org": {
+"file": "wendellumc.org.png",
+"fp": "c20075189f8910c49b06f69e56fbda83be24db20",
+"src": "https://d2114hmso7dut1.cloudfront.net/customers/c1949dbc-2a9c-11f0-9f00-0614187498c1/sites/c1bd8ae2-2a9c-11f0-bfb2-0614187498c1/files/d106cb30-987e-11f0-87af-d5a6a85cdeea/_thumbnails/180.png?t=1758633092&original_extension=png",
+"checked": "2027-01-02"
 },
 "wheels4hope.org": {
 "file": "wheels4hope.org.png",
@@ -1395,8 +1819,34 @@
 "src": "https://whiterockbaptistchurch.org/wp-content/uploads/2023/10/cropped-WRBC-180x180.png",
 "checked": "2026-11-10"
 },
+"williamsgrovebaptist.org": {
+"file": null,
+"checked": "2027-01-02"
+},
+"wilsontempleumc.org": {
+"file": null,
+"checked": "2027-01-02"
+},
+"withlovefromjesus.org": {
+"file": null,
+"checked": "2027-01-02"
+},
+"wofnc.org": {
+"file": null,
+"checked": "2027-01-02"
+},
+"worldrelief.org": {
+"file": "worldrelief.org.png",
+"fp": "6cb2fdf8f31eb06b057e908ffcd0002deae6de1d",
+"src": "https://worldrelief.org/wp-content/uploads/2020/02/favicon.png",
+"checked": "2027-01-02"
+},
 "wpumc.com": {
 "file": null,
 "checked": "2026-12-11"
+},
+"zebulonumc.org": {
+"file": null,
+"checked": "2027-01-02"
 }
 }
